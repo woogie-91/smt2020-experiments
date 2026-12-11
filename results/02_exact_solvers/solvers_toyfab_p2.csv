@@ -1,0 +1,28 @@
+name,jobs,operations,toolgroups_used,machines_used,solver,status,makespan,bound,gap_pct,improvement_vs_best_rule_pct,seconds,vars,constraints
+toyfab_l6_p2_g10_r8_s0,6,48,9,28,HiGHS,optimal,882.9,882.9,0.0,0.0,0.52,477,804
+toyfab_l6_p2_g10_r8_s0,6,48,9,28,OR-Tools SCIP,optimal,882.9,882.9,0.0,0.0,0.2,477,804
+toyfab_l6_p2_g10_r8_s0,6,48,9,28,OR-Tools CP-SAT,optimal,882.9,882.9,0.0,0.0,0.01,228,301
+toyfab_l6_p2_g10_r8_s1,6,48,8,22,HiGHS,optimal,929.3,929.3,0.0,1.46,1.94,437,651
+toyfab_l6_p2_g10_r8_s1,6,48,8,22,OR-Tools SCIP,optimal,929.3,929.3,0.0,1.46,0.61,437,651
+toyfab_l6_p2_g10_r8_s1,6,48,8,22,OR-Tools CP-SAT,optimal,929.3,929.3,0.0,1.46,0.02,203,271
+toyfab_l6_p2_g10_r8_s2,6,48,6,11,HiGHS,optimal,1335.0,1335.0,0.0,0.0,0.0,402,663
+toyfab_l6_p2_g10_r8_s2,6,48,6,11,OR-Tools SCIP,optimal,1335.0,1335.0,0.0,0.0,0.0,402,663
+toyfab_l6_p2_g10_r8_s2,6,48,6,11,OR-Tools CP-SAT,optimal,1335.0,1335.0,0.0,0.0,0.0,180,238
+toyfab_l10_p2_g10_r12_s0,10,120,10,32,HiGHS,time_limit,1438.9,1169.7,18.71,0.11,30.01,2346,5034
+toyfab_l10_p2_g10_r12_s0,10,120,10,32,OR-Tools SCIP,time_limit,1440.5,1114.0,22.67,0.0,30.0,2346,5034
+toyfab_l10_p2_g10_r12_s0,10,120,10,32,OR-Tools CP-SAT,time_limit,1389.3,1384.1,0.37,3.55,30.0,616,767
+toyfab_l10_p2_g10_r12_s1,10,120,10,26,HiGHS,time_limit,1545.3,1068.2,30.88,0.0,30.02,2082,3947
+toyfab_l10_p2_g10_r12_s1,10,120,10,26,OR-Tools SCIP,time_limit,1545.3,1036.6,32.92,0.0,30.01,2082,3947
+toyfab_l10_p2_g10_r12_s1,10,120,10,26,OR-Tools CP-SAT,optimal,1524.1,1524.1,0.0,1.37,7.84,537,682
+toyfab_l10_p2_g10_r12_s2,10,120,7,14,HiGHS,time_limit,3108.0,2825.0,9.11,0.0,30.01,2426,4595
+toyfab_l10_p2_g10_r12_s2,10,120,7,14,OR-Tools SCIP,time_limit,3108.0,2825.0,9.11,0.0,30.01,2426,4595
+toyfab_l10_p2_g10_r12_s2,10,120,7,14,OR-Tools CP-SAT,optimal,3079.3,3079.3,0.0,0.92,29.01,466,599
+toyfab_l20_p2_g10_r20_s0,20,400,10,32,HiGHS,time_limit,3843.9,2949.0,23.28,0.0,30.03,19306,47308
+toyfab_l20_p2_g10_r20_s0,20,400,10,32,OR-Tools SCIP,time_limit,3843.9,2949.0,23.28,0.0,30.06,19306,47308
+toyfab_l20_p2_g10_r20_s0,20,400,10,32,OR-Tools CP-SAT,time_limit,3843.9,2949.0,23.28,0.0,30.0,2071,2502
+toyfab_l20_p2_g10_r20_s1,20,400,10,26,HiGHS,time_limit,3860.3,3530.0,8.56,0.0,30.04,20257,43722
+toyfab_l20_p2_g10_r20_s1,20,400,10,26,OR-Tools SCIP,time_limit,3860.3,3530.0,8.56,0.0,31.09,20257,43722
+toyfab_l20_p2_g10_r20_s1,20,400,10,26,OR-Tools CP-SAT,time_limit,3860.3,3530.0,8.56,0.0,30.04,1832,2257
+toyfab_l20_p2_g10_r20_s2,20,400,9,17,HiGHS,time_limit,8715.3,7947.0,8.82,0.0,30.03,19435,40774
+toyfab_l20_p2_g10_r20_s2,20,400,9,17,OR-Tools SCIP,time_limit,8715.3,7947.0,8.82,0.0,30.07,19435,40774
+toyfab_l20_p2_g10_r20_s2,20,400,9,17,OR-Tools CP-SAT,time_limit,8715.3,7947.0,8.82,0.0,30.0,1580,1996

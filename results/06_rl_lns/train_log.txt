@@ -1,0 +1,10 @@
+validation sweep: 0.9798 (final makespan / start)
+validation random: 0.9819 (final makespan / start)
+  ppo start eval 0.9973
+  ppo iter   4 group mean/best 1.0022 eval 0.9956
+  ppo iter   9 group mean/best 1.0007 eval 0.9956
+  ppo iter  14 group mean/best 1.0023 eval 0.9956
+  ppo iter  19 group mean/best 1.0000 eval 0.9956
+  ppo iter  24 group mean/best 1.0005 eval 0.9956
+  ppo iter  29 group mean/best 1.0000 eval 0.9956
+PPO done in 669s (960 training episodes)

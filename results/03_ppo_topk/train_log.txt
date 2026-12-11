@@ -1,0 +1,56 @@
+lot rule: MWKR-PT (mean makespan / teacher 1.0396 on training set)
+imitation: 5140 machine decisions from 80 teacher schedules
+  imitation epoch   0 loss 0.8571 acc 0.680
+  imitation epoch  10 loss 0.6837 acc 0.735
+  imitation epoch  20 loss 0.6761 acc 0.736
+  imitation epoch  29 loss 0.6699 acc 0.737
+DAgger: 10280 decisions after one round with the policy
+  imitation epoch   0 loss 0.7100 acc 0.704
+  imitation epoch  10 loss 0.7043 acc 0.705
+  imitation epoch  20 loss 0.7019 acc 0.705
+  imitation epoch  29 loss 0.7025 acc 0.703
+imitation done in 8s, validation 1.0367 (greedy / best rule)
+  ppo start eval 1.0367
+  ppo iter   4 group mean/best 1.0349 eval 1.0379
+  ppo iter   9 group mean/best 1.0137 eval 1.0379
+  ppo iter  14 group mean/best 1.0179 eval 1.0379
+  ppo iter  19 group mean/best 1.0072 eval 1.0379
+  ppo iter  24 group mean/best 1.0136 eval 1.0379
+  ppo iter  29 group mean/best 1.0119 eval 1.0388
+  ppo iter  34 group mean/best 1.0134 eval 1.0388
+  ppo iter  39 group mean/best 1.0114 eval 1.0388
+  ppo iter  44 group mean/best 1.0121 eval 1.0388
+  ppo iter  49 group mean/best 1.0054 eval 1.0388
+  ppo iter  54 group mean/best 1.0126 eval 1.0388
+  ppo iter  59 group mean/best 1.0102 eval 1.0388
+  ppo iter  64 group mean/best 1.0045 eval 1.0388
+  ppo iter  69 group mean/best 1.0053 eval 1.0384
+  ppo iter  74 group mean/best 1.0036 eval 1.0388
+  ppo iter  79 group mean/best 1.0055 eval 1.0388
+  ppo iter  84 group mean/best 1.0040 eval 1.0384
+  ppo iter  89 group mean/best 1.0041 eval 1.0391
+  ppo iter  94 group mean/best 1.0077 eval 1.0391
+  ppo iter  99 group mean/best 1.0046 eval 1.0384
+  ppo start eval 1.6711
+  ppo iter   4 group mean/best 1.0612 eval 1.0356
+  ppo iter   9 group mean/best 1.0187 eval 1.0356
+  ppo iter  14 group mean/best 1.0178 eval 1.0356
+  ppo iter  19 group mean/best 1.0096 eval 1.0356
+  ppo iter  24 group mean/best 1.0117 eval 1.0356
+  ppo iter  29 group mean/best 1.0061 eval 1.0356
+  ppo iter  34 group mean/best 1.0049 eval 1.0356
+  ppo iter  39 group mean/best 1.0048 eval 1.0356
+  ppo iter  44 group mean/best 1.0043 eval 1.0356
+  ppo iter  49 group mean/best 1.0070 eval 1.0356
+  ppo iter  54 group mean/best 1.0035 eval 1.0356
+  ppo iter  59 group mean/best 1.0134 eval 1.0356
+  ppo iter  64 group mean/best 1.0018 eval 1.0356
+  ppo iter  69 group mean/best 1.0005 eval 1.0356
+  ppo iter  74 group mean/best 1.0013 eval 1.0356
+  ppo iter  79 group mean/best 1.0013 eval 1.0356
+  ppo iter  84 group mean/best 1.0029 eval 1.0356
+  ppo iter  89 group mean/best 1.0025 eval 1.0356
+  ppo iter  94 group mean/best 1.0018 eval 1.0356
+  ppo iter  99 group mean/best 1.0009 eval 1.0356
+PPO: fine-tune 126s, from scratch 123s
+IL+PPO kept the imitation weights (no PPO checkpoint beat it on validation), so it is not listed

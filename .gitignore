@@ -1,0 +1,7 @@
+# SMT2020 원본과 변환 데이터는 커밋하지 않음
+data/raw/
+data/processed/
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/

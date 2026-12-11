@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fabsched"
+version = "0.1.0"
+description = "Makespan scheduling experiments on the SMT2020 semiconductor fab testbed"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "openpyxl>=3.1",   # SMT2020 Excel files
+]
+
+[project.optional-dependencies]
+milp = ["highspy>=1.7", "ortools>=9.10"]    # experiment 02
+rl = ["torch>=2.2"]                         # experiments 03-06
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

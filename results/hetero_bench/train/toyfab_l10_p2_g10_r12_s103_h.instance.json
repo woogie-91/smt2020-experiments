@@ -1,0 +1,980 @@
+{
+ "name": "toyfab_l10_p2_g10_r12_s103_h",
+ "meta": {
+  "source": "toyfab",
+  "seed": 103,
+  "hetero": true
+ },
+ "machines": {
+  "DIFF_00": [
+   "DIFF_00#0",
+   "DIFF_00#1",
+   "DIFF_00#2",
+   "DIFF_00#3"
+  ],
+  "LITHO_01": [
+   "LITHO_01#0",
+   "LITHO_01#1"
+  ],
+  "ETCH_02": [
+   "ETCH_02#0"
+  ],
+  "IMP_03": [
+   "IMP_03#0"
+  ],
+  "CMP_04": [
+   "CMP_04#0",
+   "CMP_04#1",
+   "CMP_04#2",
+   "CMP_04#3"
+  ],
+  "MET_05": [
+   "MET_05#0",
+   "MET_05#1",
+   "MET_05#2",
+   "MET_05#3"
+  ],
+  "DIFF_06": [
+   "DIFF_06#0",
+   "DIFF_06#1",
+   "DIFF_06#2"
+  ],
+  "LITHO_07": [
+   "LITHO_07#0"
+  ],
+  "ETCH_08": [
+   "ETCH_08#0",
+   "ETCH_08#1",
+   "ETCH_08#2",
+   "ETCH_08#3"
+  ],
+  "IMP_09": [
+   "IMP_09#0"
+  ]
+ },
+ "speed": {
+  "DIFF_00#0": 1.2,
+  "DIFF_00#1": 1.4,
+  "DIFF_00#2": 0.7,
+  "DIFF_00#3": 1.0,
+  "LITHO_01#0": 0.85,
+  "LITHO_01#1": 1.2,
+  "CMP_04#0": 0.85,
+  "CMP_04#1": 0.85,
+  "CMP_04#2": 1.0,
+  "CMP_04#3": 1.0,
+  "MET_05#0": 0.85,
+  "MET_05#1": 0.7,
+  "MET_05#2": 1.0,
+  "MET_05#3": 1.2,
+  "DIFF_06#0": 1.0,
+  "DIFF_06#1": 1.4,
+  "DIFF_06#2": 0.85,
+  "ETCH_08#0": 0.85,
+  "ETCH_08#1": 1.0,
+  "ETCH_08#2": 0.85,
+  "ETCH_08#3": 1.0
+ },
+ "jobs": [
+  {
+   "id": 0,
+   "product": "P1",
+   "ops": [
+    {
+     "job": 0,
+     "index": 0,
+     "toolgroup": "IMP_09",
+     "proc_time": 115.6,
+     "step_id": "P1-1"
+    },
+    {
+     "job": 0,
+     "index": 1,
+     "toolgroup": "DIFF_06",
+     "proc_time": 71.9,
+     "step_id": "P1-2"
+    },
+    {
+     "job": 0,
+     "index": 2,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.6,
+     "step_id": "P1-3"
+    },
+    {
+     "job": 0,
+     "index": 3,
+     "toolgroup": "IMP_09",
+     "proc_time": 95.4,
+     "step_id": "P1-4"
+    },
+    {
+     "job": 0,
+     "index": 4,
+     "toolgroup": "MET_05",
+     "proc_time": 78.5,
+     "step_id": "P1-5"
+    },
+    {
+     "job": 0,
+     "index": 5,
+     "toolgroup": "IMP_03",
+     "proc_time": 28.8,
+     "step_id": "P1-6"
+    },
+    {
+     "job": 0,
+     "index": 6,
+     "toolgroup": "IMP_09",
+     "proc_time": 106.5,
+     "step_id": "P1-7"
+    },
+    {
+     "job": 0,
+     "index": 7,
+     "toolgroup": "CMP_04",
+     "proc_time": 126.0,
+     "step_id": "P1-8"
+    },
+    {
+     "job": 0,
+     "index": 8,
+     "toolgroup": "IMP_03",
+     "proc_time": 26.9,
+     "step_id": "P1-9"
+    },
+    {
+     "job": 0,
+     "index": 9,
+     "toolgroup": "ETCH_08",
+     "proc_time": 109.2,
+     "step_id": "P1-10"
+    },
+    {
+     "job": 0,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 49.9,
+     "step_id": "P1-11"
+    },
+    {
+     "job": 0,
+     "index": 11,
+     "toolgroup": "ETCH_08",
+     "proc_time": 86.9,
+     "step_id": "P1-12"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "product": "P2",
+   "ops": [
+    {
+     "job": 1,
+     "index": 0,
+     "toolgroup": "LITHO_07",
+     "proc_time": 55.9,
+     "step_id": "P2-1"
+    },
+    {
+     "job": 1,
+     "index": 1,
+     "toolgroup": "ETCH_02",
+     "proc_time": 113.5,
+     "step_id": "P2-2"
+    },
+    {
+     "job": 1,
+     "index": 2,
+     "toolgroup": "CMP_04",
+     "proc_time": 135.7,
+     "step_id": "P2-3"
+    },
+    {
+     "job": 1,
+     "index": 3,
+     "toolgroup": "LITHO_07",
+     "proc_time": 57.7,
+     "step_id": "P2-4"
+    },
+    {
+     "job": 1,
+     "index": 4,
+     "toolgroup": "LITHO_01",
+     "proc_time": 89.0,
+     "step_id": "P2-5"
+    },
+    {
+     "job": 1,
+     "index": 5,
+     "toolgroup": "LITHO_01",
+     "proc_time": 72.2,
+     "step_id": "P2-6"
+    },
+    {
+     "job": 1,
+     "index": 6,
+     "toolgroup": "LITHO_01",
+     "proc_time": 93.6,
+     "step_id": "P2-7"
+    },
+    {
+     "job": 1,
+     "index": 7,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.4,
+     "step_id": "P2-8"
+    },
+    {
+     "job": 1,
+     "index": 8,
+     "toolgroup": "LITHO_01",
+     "proc_time": 84.9,
+     "step_id": "P2-9"
+    },
+    {
+     "job": 1,
+     "index": 9,
+     "toolgroup": "CMP_04",
+     "proc_time": 93.9,
+     "step_id": "P2-10"
+    },
+    {
+     "job": 1,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 51.3,
+     "step_id": "P2-11"
+    },
+    {
+     "job": 1,
+     "index": 11,
+     "toolgroup": "DIFF_06",
+     "proc_time": 76.9,
+     "step_id": "P2-12"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "product": "P1",
+   "ops": [
+    {
+     "job": 2,
+     "index": 0,
+     "toolgroup": "IMP_09",
+     "proc_time": 115.6,
+     "step_id": "P1-1"
+    },
+    {
+     "job": 2,
+     "index": 1,
+     "toolgroup": "DIFF_06",
+     "proc_time": 71.9,
+     "step_id": "P1-2"
+    },
+    {
+     "job": 2,
+     "index": 2,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.6,
+     "step_id": "P1-3"
+    },
+    {
+     "job": 2,
+     "index": 3,
+     "toolgroup": "IMP_09",
+     "proc_time": 95.4,
+     "step_id": "P1-4"
+    },
+    {
+     "job": 2,
+     "index": 4,
+     "toolgroup": "MET_05",
+     "proc_time": 78.5,
+     "step_id": "P1-5"
+    },
+    {
+     "job": 2,
+     "index": 5,
+     "toolgroup": "IMP_03",
+     "proc_time": 28.8,
+     "step_id": "P1-6"
+    },
+    {
+     "job": 2,
+     "index": 6,
+     "toolgroup": "IMP_09",
+     "proc_time": 106.5,
+     "step_id": "P1-7"
+    },
+    {
+     "job": 2,
+     "index": 7,
+     "toolgroup": "CMP_04",
+     "proc_time": 126.0,
+     "step_id": "P1-8"
+    },
+    {
+     "job": 2,
+     "index": 8,
+     "toolgroup": "IMP_03",
+     "proc_time": 26.9,
+     "step_id": "P1-9"
+    },
+    {
+     "job": 2,
+     "index": 9,
+     "toolgroup": "ETCH_08",
+     "proc_time": 109.2,
+     "step_id": "P1-10"
+    },
+    {
+     "job": 2,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 49.9,
+     "step_id": "P1-11"
+    },
+    {
+     "job": 2,
+     "index": 11,
+     "toolgroup": "ETCH_08",
+     "proc_time": 86.9,
+     "step_id": "P1-12"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "product": "P2",
+   "ops": [
+    {
+     "job": 3,
+     "index": 0,
+     "toolgroup": "LITHO_07",
+     "proc_time": 55.9,
+     "step_id": "P2-1"
+    },
+    {
+     "job": 3,
+     "index": 1,
+     "toolgroup": "ETCH_02",
+     "proc_time": 113.5,
+     "step_id": "P2-2"
+    },
+    {
+     "job": 3,
+     "index": 2,
+     "toolgroup": "CMP_04",
+     "proc_time": 135.7,
+     "step_id": "P2-3"
+    },
+    {
+     "job": 3,
+     "index": 3,
+     "toolgroup": "LITHO_07",
+     "proc_time": 57.7,
+     "step_id": "P2-4"
+    },
+    {
+     "job": 3,
+     "index": 4,
+     "toolgroup": "LITHO_01",
+     "proc_time": 89.0,
+     "step_id": "P2-5"
+    },
+    {
+     "job": 3,
+     "index": 5,
+     "toolgroup": "LITHO_01",
+     "proc_time": 72.2,
+     "step_id": "P2-6"
+    },
+    {
+     "job": 3,
+     "index": 6,
+     "toolgroup": "LITHO_01",
+     "proc_time": 93.6,
+     "step_id": "P2-7"
+    },
+    {
+     "job": 3,
+     "index": 7,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.4,
+     "step_id": "P2-8"
+    },
+    {
+     "job": 3,
+     "index": 8,
+     "toolgroup": "LITHO_01",
+     "proc_time": 84.9,
+     "step_id": "P2-9"
+    },
+    {
+     "job": 3,
+     "index": 9,
+     "toolgroup": "CMP_04",
+     "proc_time": 93.9,
+     "step_id": "P2-10"
+    },
+    {
+     "job": 3,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 51.3,
+     "step_id": "P2-11"
+    },
+    {
+     "job": 3,
+     "index": 11,
+     "toolgroup": "DIFF_06",
+     "proc_time": 76.9,
+     "step_id": "P2-12"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "product": "P1",
+   "ops": [
+    {
+     "job": 4,
+     "index": 0,
+     "toolgroup": "IMP_09",
+     "proc_time": 115.6,
+     "step_id": "P1-1"
+    },
+    {
+     "job": 4,
+     "index": 1,
+     "toolgroup": "DIFF_06",
+     "proc_time": 71.9,
+     "step_id": "P1-2"
+    },
+    {
+     "job": 4,
+     "index": 2,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.6,
+     "step_id": "P1-3"
+    },
+    {
+     "job": 4,
+     "index": 3,
+     "toolgroup": "IMP_09",
+     "proc_time": 95.4,
+     "step_id": "P1-4"
+    },
+    {
+     "job": 4,
+     "index": 4,
+     "toolgroup": "MET_05",
+     "proc_time": 78.5,
+     "step_id": "P1-5"
+    },
+    {
+     "job": 4,
+     "index": 5,
+     "toolgroup": "IMP_03",
+     "proc_time": 28.8,
+     "step_id": "P1-6"
+    },
+    {
+     "job": 4,
+     "index": 6,
+     "toolgroup": "IMP_09",
+     "proc_time": 106.5,
+     "step_id": "P1-7"
+    },
+    {
+     "job": 4,
+     "index": 7,
+     "toolgroup": "CMP_04",
+     "proc_time": 126.0,
+     "step_id": "P1-8"
+    },
+    {
+     "job": 4,
+     "index": 8,
+     "toolgroup": "IMP_03",
+     "proc_time": 26.9,
+     "step_id": "P1-9"
+    },
+    {
+     "job": 4,
+     "index": 9,
+     "toolgroup": "ETCH_08",
+     "proc_time": 109.2,
+     "step_id": "P1-10"
+    },
+    {
+     "job": 4,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 49.9,
+     "step_id": "P1-11"
+    },
+    {
+     "job": 4,
+     "index": 11,
+     "toolgroup": "ETCH_08",
+     "proc_time": 86.9,
+     "step_id": "P1-12"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "product": "P2",
+   "ops": [
+    {
+     "job": 5,
+     "index": 0,
+     "toolgroup": "LITHO_07",
+     "proc_time": 55.9,
+     "step_id": "P2-1"
+    },
+    {
+     "job": 5,
+     "index": 1,
+     "toolgroup": "ETCH_02",
+     "proc_time": 113.5,
+     "step_id": "P2-2"
+    },
+    {
+     "job": 5,
+     "index": 2,
+     "toolgroup": "CMP_04",
+     "proc_time": 135.7,
+     "step_id": "P2-3"
+    },
+    {
+     "job": 5,
+     "index": 3,
+     "toolgroup": "LITHO_07",
+     "proc_time": 57.7,
+     "step_id": "P2-4"
+    },
+    {
+     "job": 5,
+     "index": 4,
+     "toolgroup": "LITHO_01",
+     "proc_time": 89.0,
+     "step_id": "P2-5"
+    },
+    {
+     "job": 5,
+     "index": 5,
+     "toolgroup": "LITHO_01",
+     "proc_time": 72.2,
+     "step_id": "P2-6"
+    },
+    {
+     "job": 5,
+     "index": 6,
+     "toolgroup": "LITHO_01",
+     "proc_time": 93.6,
+     "step_id": "P2-7"
+    },
+    {
+     "job": 5,
+     "index": 7,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.4,
+     "step_id": "P2-8"
+    },
+    {
+     "job": 5,
+     "index": 8,
+     "toolgroup": "LITHO_01",
+     "proc_time": 84.9,
+     "step_id": "P2-9"
+    },
+    {
+     "job": 5,
+     "index": 9,
+     "toolgroup": "CMP_04",
+     "proc_time": 93.9,
+     "step_id": "P2-10"
+    },
+    {
+     "job": 5,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 51.3,
+     "step_id": "P2-11"
+    },
+    {
+     "job": 5,
+     "index": 11,
+     "toolgroup": "DIFF_06",
+     "proc_time": 76.9,
+     "step_id": "P2-12"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "product": "P1",
+   "ops": [
+    {
+     "job": 6,
+     "index": 0,
+     "toolgroup": "IMP_09",
+     "proc_time": 115.6,
+     "step_id": "P1-1"
+    },
+    {
+     "job": 6,
+     "index": 1,
+     "toolgroup": "DIFF_06",
+     "proc_time": 71.9,
+     "step_id": "P1-2"
+    },
+    {
+     "job": 6,
+     "index": 2,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.6,
+     "step_id": "P1-3"
+    },
+    {
+     "job": 6,
+     "index": 3,
+     "toolgroup": "IMP_09",
+     "proc_time": 95.4,
+     "step_id": "P1-4"
+    },
+    {
+     "job": 6,
+     "index": 4,
+     "toolgroup": "MET_05",
+     "proc_time": 78.5,
+     "step_id": "P1-5"
+    },
+    {
+     "job": 6,
+     "index": 5,
+     "toolgroup": "IMP_03",
+     "proc_time": 28.8,
+     "step_id": "P1-6"
+    },
+    {
+     "job": 6,
+     "index": 6,
+     "toolgroup": "IMP_09",
+     "proc_time": 106.5,
+     "step_id": "P1-7"
+    },
+    {
+     "job": 6,
+     "index": 7,
+     "toolgroup": "CMP_04",
+     "proc_time": 126.0,
+     "step_id": "P1-8"
+    },
+    {
+     "job": 6,
+     "index": 8,
+     "toolgroup": "IMP_03",
+     "proc_time": 26.9,
+     "step_id": "P1-9"
+    },
+    {
+     "job": 6,
+     "index": 9,
+     "toolgroup": "ETCH_08",
+     "proc_time": 109.2,
+     "step_id": "P1-10"
+    },
+    {
+     "job": 6,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 49.9,
+     "step_id": "P1-11"
+    },
+    {
+     "job": 6,
+     "index": 11,
+     "toolgroup": "ETCH_08",
+     "proc_time": 86.9,
+     "step_id": "P1-12"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "product": "P2",
+   "ops": [
+    {
+     "job": 7,
+     "index": 0,
+     "toolgroup": "LITHO_07",
+     "proc_time": 55.9,
+     "step_id": "P2-1"
+    },
+    {
+     "job": 7,
+     "index": 1,
+     "toolgroup": "ETCH_02",
+     "proc_time": 113.5,
+     "step_id": "P2-2"
+    },
+    {
+     "job": 7,
+     "index": 2,
+     "toolgroup": "CMP_04",
+     "proc_time": 135.7,
+     "step_id": "P2-3"
+    },
+    {
+     "job": 7,
+     "index": 3,
+     "toolgroup": "LITHO_07",
+     "proc_time": 57.7,
+     "step_id": "P2-4"
+    },
+    {
+     "job": 7,
+     "index": 4,
+     "toolgroup": "LITHO_01",
+     "proc_time": 89.0,
+     "step_id": "P2-5"
+    },
+    {
+     "job": 7,
+     "index": 5,
+     "toolgroup": "LITHO_01",
+     "proc_time": 72.2,
+     "step_id": "P2-6"
+    },
+    {
+     "job": 7,
+     "index": 6,
+     "toolgroup": "LITHO_01",
+     "proc_time": 93.6,
+     "step_id": "P2-7"
+    },
+    {
+     "job": 7,
+     "index": 7,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.4,
+     "step_id": "P2-8"
+    },
+    {
+     "job": 7,
+     "index": 8,
+     "toolgroup": "LITHO_01",
+     "proc_time": 84.9,
+     "step_id": "P2-9"
+    },
+    {
+     "job": 7,
+     "index": 9,
+     "toolgroup": "CMP_04",
+     "proc_time": 93.9,
+     "step_id": "P2-10"
+    },
+    {
+     "job": 7,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 51.3,
+     "step_id": "P2-11"
+    },
+    {
+     "job": 7,
+     "index": 11,
+     "toolgroup": "DIFF_06",
+     "proc_time": 76.9,
+     "step_id": "P2-12"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "product": "P1",
+   "ops": [
+    {
+     "job": 8,
+     "index": 0,
+     "toolgroup": "IMP_09",
+     "proc_time": 115.6,
+     "step_id": "P1-1"
+    },
+    {
+     "job": 8,
+     "index": 1,
+     "toolgroup": "DIFF_06",
+     "proc_time": 71.9,
+     "step_id": "P1-2"
+    },
+    {
+     "job": 8,
+     "index": 2,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.6,
+     "step_id": "P1-3"
+    },
+    {
+     "job": 8,
+     "index": 3,
+     "toolgroup": "IMP_09",
+     "proc_time": 95.4,
+     "step_id": "P1-4"
+    },
+    {
+     "job": 8,
+     "index": 4,
+     "toolgroup": "MET_05",
+     "proc_time": 78.5,
+     "step_id": "P1-5"
+    },
+    {
+     "job": 8,
+     "index": 5,
+     "toolgroup": "IMP_03",
+     "proc_time": 28.8,
+     "step_id": "P1-6"
+    },
+    {
+     "job": 8,
+     "index": 6,
+     "toolgroup": "IMP_09",
+     "proc_time": 106.5,
+     "step_id": "P1-7"
+    },
+    {
+     "job": 8,
+     "index": 7,
+     "toolgroup": "CMP_04",
+     "proc_time": 126.0,
+     "step_id": "P1-8"
+    },
+    {
+     "job": 8,
+     "index": 8,
+     "toolgroup": "IMP_03",
+     "proc_time": 26.9,
+     "step_id": "P1-9"
+    },
+    {
+     "job": 8,
+     "index": 9,
+     "toolgroup": "ETCH_08",
+     "proc_time": 109.2,
+     "step_id": "P1-10"
+    },
+    {
+     "job": 8,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 49.9,
+     "step_id": "P1-11"
+    },
+    {
+     "job": 8,
+     "index": 11,
+     "toolgroup": "ETCH_08",
+     "proc_time": 86.9,
+     "step_id": "P1-12"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "product": "P2",
+   "ops": [
+    {
+     "job": 9,
+     "index": 0,
+     "toolgroup": "LITHO_07",
+     "proc_time": 55.9,
+     "step_id": "P2-1"
+    },
+    {
+     "job": 9,
+     "index": 1,
+     "toolgroup": "ETCH_02",
+     "proc_time": 113.5,
+     "step_id": "P2-2"
+    },
+    {
+     "job": 9,
+     "index": 2,
+     "toolgroup": "CMP_04",
+     "proc_time": 135.7,
+     "step_id": "P2-3"
+    },
+    {
+     "job": 9,
+     "index": 3,
+     "toolgroup": "LITHO_07",
+     "proc_time": 57.7,
+     "step_id": "P2-4"
+    },
+    {
+     "job": 9,
+     "index": 4,
+     "toolgroup": "LITHO_01",
+     "proc_time": 89.0,
+     "step_id": "P2-5"
+    },
+    {
+     "job": 9,
+     "index": 5,
+     "toolgroup": "LITHO_01",
+     "proc_time": 72.2,
+     "step_id": "P2-6"
+    },
+    {
+     "job": 9,
+     "index": 6,
+     "toolgroup": "LITHO_01",
+     "proc_time": 93.6,
+     "step_id": "P2-7"
+    },
+    {
+     "job": 9,
+     "index": 7,
+     "toolgroup": "IMP_09",
+     "proc_time": 117.4,
+     "step_id": "P2-8"
+    },
+    {
+     "job": 9,
+     "index": 8,
+     "toolgroup": "LITHO_01",
+     "proc_time": 84.9,
+     "step_id": "P2-9"
+    },
+    {
+     "job": 9,
+     "index": 9,
+     "toolgroup": "CMP_04",
+     "proc_time": 93.9,
+     "step_id": "P2-10"
+    },
+    {
+     "job": 9,
+     "index": 10,
+     "toolgroup": "LITHO_07",
+     "proc_time": 51.3,
+     "step_id": "P2-11"
+    },
+    {
+     "job": 9,
+     "index": 11,
+     "toolgroup": "DIFF_06",
+     "proc_time": 76.9,
+     "step_id": "P2-12"
+    }
+   ]
+  }
+ ]
+}

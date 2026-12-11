@@ -1,0 +1,19 @@
+imitation: 6095 decisions from 80 teacher schedules
+  imitation epoch   0 loss 1.2554
+  imitation epoch  10 loss 0.9482
+  imitation epoch  14 loss 0.9321
+DAgger: 12178 decisions after one round with the policy
+  imitation epoch   0 loss 1.0598
+  imitation epoch  10 loss 1.0064
+  imitation epoch  14 loss 0.9876
+imitation done in 229s, validation 1.0260 (greedy / best rule)
+  ppo start eval 1.0260
+  ppo iter   4 group mean/best 1.0408 eval 1.0298
+  ppo iter   9 group mean/best 1.0279 eval 1.0259
+  ppo iter  14 group mean/best 1.0340 eval 1.0125
+  ppo iter  19 group mean/best 1.0085 eval 1.0142
+  ppo iter  24 group mean/best 1.0150 eval 1.0112
+  ppo iter  29 group mean/best 1.0270 eval 1.0103
+  ppo iter  34 group mean/best 1.0117 eval 1.0073
+  ppo iter  39 group mean/best 1.0133 eval 1.0112
+PPO done in 629s

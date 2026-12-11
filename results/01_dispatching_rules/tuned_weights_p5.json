@@ -1,0 +1,22 @@
+{
+  "w_pt": 0.0,
+  "w_wkr": 0.5,
+  "w_winq": 0.0,
+  "w_npt": 0.0,
+  "train_mean_gap_pct": 8.59,
+  "train_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "grid": [
+    0.0,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "products": 5,
+  "combinations_tried": 255
+}

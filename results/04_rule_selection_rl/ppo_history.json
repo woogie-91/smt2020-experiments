@@ -1,0 +1,1562 @@
+[
+ {
+  "iter": 0,
+  "mean_over_best_in_group": 1.0164261509839068,
+  "decisions": 2657
+ },
+ {
+  "iter": 1,
+  "mean_over_best_in_group": 1.010884503214508,
+  "decisions": 2740
+ },
+ {
+  "iter": 2,
+  "mean_over_best_in_group": 1.0242029508772246,
+  "decisions": 2130
+ },
+ {
+  "iter": 3,
+  "mean_over_best_in_group": 1.0184786297642798,
+  "decisions": 3221
+ },
+ {
+  "iter": 4,
+  "mean_over_best_in_group": 1.0152281284114753,
+  "decisions": 3207,
+  "eval": 1.0161354434887122
+ },
+ {
+  "iter": 5,
+  "mean_over_best_in_group": 1.0250203469250476,
+  "decisions": 2435
+ },
+ {
+  "iter": 6,
+  "mean_over_best_in_group": 1.0197703267689395,
+  "decisions": 2030
+ },
+ {
+  "iter": 7,
+  "mean_over_best_in_group": 1.018451813152276,
+  "decisions": 3113
+ },
+ {
+  "iter": 8,
+  "mean_over_best_in_group": 1.019930812939865,
+  "decisions": 2876
+ },
+ {
+  "iter": 9,
+  "mean_over_best_in_group": 1.018689192115821,
+  "decisions": 2094,
+  "eval": 1.0144573900602996
+ },
+ {
+  "iter": 10,
+  "mean_over_best_in_group": 1.0205817667633597,
+  "decisions": 1568
+ },
+ {
+  "iter": 11,
+  "mean_over_best_in_group": 1.0275328326132693,
+  "decisions": 2396
+ },
+ {
+  "iter": 12,
+  "mean_over_best_in_group": 1.0114606837258624,
+  "decisions": 2643
+ },
+ {
+  "iter": 13,
+  "mean_over_best_in_group": 1.0191981597228716,
+  "decisions": 2767
+ },
+ {
+  "iter": 14,
+  "mean_over_best_in_group": 1.010997403062448,
+  "decisions": 2015,
+  "eval": 1.0147183987319366
+ },
+ {
+  "iter": 15,
+  "mean_over_best_in_group": 1.0161807395645872,
+  "decisions": 1854
+ },
+ {
+  "iter": 16,
+  "mean_over_best_in_group": 1.0243585844498448,
+  "decisions": 2403
+ },
+ {
+  "iter": 17,
+  "mean_over_best_in_group": 1.0130213069804936,
+  "decisions": 2014
+ },
+ {
+  "iter": 18,
+  "mean_over_best_in_group": 1.0168491712753907,
+  "decisions": 1724
+ },
+ {
+  "iter": 19,
+  "mean_over_best_in_group": 1.0134840520099875,
+  "decisions": 2494,
+  "eval": 1.0119756712731018
+ },
+ {
+  "iter": 20,
+  "mean_over_best_in_group": 1.013193116589489,
+  "decisions": 1575
+ },
+ {
+  "iter": 21,
+  "mean_over_best_in_group": 1.0333341195827297,
+  "decisions": 2715
+ },
+ {
+  "iter": 22,
+  "mean_over_best_in_group": 1.0183633648091033,
+  "decisions": 2307
+ },
+ {
+  "iter": 23,
+  "mean_over_best_in_group": 1.0225841031318728,
+  "decisions": 2753
+ },
+ {
+  "iter": 24,
+  "mean_over_best_in_group": 1.018266497484948,
+  "decisions": 1996,
+  "eval": 1.0059885861428677
+ },
+ {
+  "iter": 25,
+  "mean_over_best_in_group": 1.007678422886709,
+  "decisions": 1564
+ },
+ {
+  "iter": 26,
+  "mean_over_best_in_group": 1.0085941095773585,
+  "decisions": 1452
+ },
+ {
+  "iter": 27,
+  "mean_over_best_in_group": 1.0185218098460314,
+  "decisions": 2684
+ },
+ {
+  "iter": 28,
+  "mean_over_best_in_group": 1.0119271078332357,
+  "decisions": 1317
+ },
+ {
+  "iter": 29,
+  "mean_over_best_in_group": 1.0153783723323044,
+  "decisions": 2598,
+  "eval": 1.0058497758729537
+ },
+ {
+  "iter": 30,
+  "mean_over_best_in_group": 1.0112415462315545,
+  "decisions": 2634
+ },
+ {
+  "iter": 31,
+  "mean_over_best_in_group": 1.0102156669801174,
+  "decisions": 979
+ },
+ {
+  "iter": 32,
+  "mean_over_best_in_group": 1.015361340888815,
+  "decisions": 1866
+ },
+ {
+  "iter": 33,
+  "mean_over_best_in_group": 1.016371664689034,
+  "decisions": 2287
+ },
+ {
+  "iter": 34,
+  "mean_over_best_in_group": 1.016126933340389,
+  "decisions": 2301,
+  "eval": 1.0077553100352554
+ },
+ {
+  "iter": 35,
+  "mean_over_best_in_group": 1.0285597558777175,
+  "decisions": 3019
+ },
+ {
+  "iter": 36,
+  "mean_over_best_in_group": 1.0073588585590894,
+  "decisions": 2837
+ },
+ {
+  "iter": 37,
+  "mean_over_best_in_group": 1.010592855710825,
+  "decisions": 1111
+ },
+ {
+  "iter": 38,
+  "mean_over_best_in_group": 1.0136097984682086,
+  "decisions": 2448
+ },
+ {
+  "iter": 39,
+  "mean_over_best_in_group": 1.0083520368622478,
+  "decisions": 2744,
+  "eval": 1.0084380563006137
+ },
+ {
+  "iter": 40,
+  "mean_over_best_in_group": 1.0097882770536315,
+  "decisions": 2020
+ },
+ {
+  "iter": 41,
+  "mean_over_best_in_group": 1.0182355440165711,
+  "decisions": 2266
+ },
+ {
+  "iter": 42,
+  "mean_over_best_in_group": 1.0193538146106167,
+  "decisions": 3191
+ },
+ {
+  "iter": 43,
+  "mean_over_best_in_group": 1.0090208053489675,
+  "decisions": 2330
+ },
+ {
+  "iter": 44,
+  "mean_over_best_in_group": 1.0112004698881885,
+  "decisions": 2174,
+  "eval": 1.006538113907451
+ },
+ {
+  "iter": 45,
+  "mean_over_best_in_group": 1.0170067953737305,
+  "decisions": 2627
+ },
+ {
+  "iter": 46,
+  "mean_over_best_in_group": 1.0078899936534702,
+  "decisions": 1714
+ },
+ {
+  "iter": 47,
+  "mean_over_best_in_group": 1.0114450435469766,
+  "decisions": 1594
+ },
+ {
+  "iter": 48,
+  "mean_over_best_in_group": 1.011988415548925,
+  "decisions": 2370
+ },
+ {
+  "iter": 49,
+  "mean_over_best_in_group": 1.0249319725053658,
+  "decisions": 3213,
+  "eval": 1.012463184905607
+ },
+ {
+  "iter": 50,
+  "mean_over_best_in_group": 1.0288651388352916,
+  "decisions": 2905
+ },
+ {
+  "iter": 51,
+  "mean_over_best_in_group": 1.0117208150692814,
+  "decisions": 2679
+ },
+ {
+  "iter": 52,
+  "mean_over_best_in_group": 1.0092970419475067,
+  "decisions": 2244
+ },
+ {
+  "iter": 53,
+  "mean_over_best_in_group": 1.010913453187163,
+  "decisions": 2333
+ },
+ {
+  "iter": 54,
+  "mean_over_best_in_group": 1.0137581232037958,
+  "decisions": 2102,
+  "eval": 1.0081425242521804
+ },
+ {
+  "iter": 55,
+  "mean_over_best_in_group": 1.0055906521215694,
+  "decisions": 3300
+ },
+ {
+  "iter": 56,
+  "mean_over_best_in_group": 1.019892850777158,
+  "decisions": 4176
+ },
+ {
+  "iter": 57,
+  "mean_over_best_in_group": 1.0158926056703097,
+  "decisions": 1993
+ },
+ {
+  "iter": 58,
+  "mean_over_best_in_group": 1.0094284523246164,
+  "decisions": 2140
+ },
+ {
+  "iter": 59,
+  "mean_over_best_in_group": 1.0227235847539449,
+  "decisions": 2632,
+  "eval": 1.0071349502195053
+ },
+ {
+  "iter": 60,
+  "mean_over_best_in_group": 1.0020291997973716,
+  "decisions": 1511
+ },
+ {
+  "iter": 61,
+  "mean_over_best_in_group": 1.014774283522983,
+  "decisions": 1241
+ },
+ {
+  "iter": 62,
+  "mean_over_best_in_group": 1.017396130424035,
+  "decisions": 3156
+ },
+ {
+  "iter": 63,
+  "mean_over_best_in_group": 1.0159528156135567,
+  "decisions": 1962
+ },
+ {
+  "iter": 64,
+  "mean_over_best_in_group": 1.0143326518937732,
+  "decisions": 3158,
+  "eval": 1.0216947555346694
+ },
+ {
+  "iter": 65,
+  "mean_over_best_in_group": 1.0158558313590347,
+  "decisions": 3275
+ },
+ {
+  "iter": 66,
+  "mean_over_best_in_group": 1.0149011420231302,
+  "decisions": 2630
+ },
+ {
+  "iter": 67,
+  "mean_over_best_in_group": 1.0200104021380447,
+  "decisions": 3254
+ },
+ {
+  "iter": 68,
+  "mean_over_best_in_group": 1.0078821852760613,
+  "decisions": 3020
+ },
+ {
+  "iter": 69,
+  "mean_over_best_in_group": 1.0275907502512511,
+  "decisions": 3145,
+  "eval": 1.0208811007481762
+ },
+ {
+  "iter": 70,
+  "mean_over_best_in_group": 1.0082992592310023,
+  "decisions": 2294
+ },
+ {
+  "iter": 71,
+  "mean_over_best_in_group": 1.006755922968603,
+  "decisions": 2357
+ },
+ {
+  "iter": 72,
+  "mean_over_best_in_group": 1.0083408163658911,
+  "decisions": 1500
+ },
+ {
+  "iter": 73,
+  "mean_over_best_in_group": 1.012370280319367,
+  "decisions": 1606
+ },
+ {
+  "iter": 74,
+  "mean_over_best_in_group": 1.008607363915941,
+  "decisions": 1652,
+  "eval": 1.0126339929708155
+ },
+ {
+  "iter": 75,
+  "mean_over_best_in_group": 1.013014238488752,
+  "decisions": 2180
+ },
+ {
+  "iter": 76,
+  "mean_over_best_in_group": 1.0180224074415063,
+  "decisions": 2964
+ },
+ {
+  "iter": 77,
+  "mean_over_best_in_group": 1.0068371095996316,
+  "decisions": 2099
+ },
+ {
+  "iter": 78,
+  "mean_over_best_in_group": 1.0046914576874613,
+  "decisions": 1602
+ },
+ {
+  "iter": 79,
+  "mean_over_best_in_group": 1.0111368425533187,
+  "decisions": 2419,
+  "eval": 1.0080876432625079
+ },
+ {
+  "iter": 80,
+  "mean_over_best_in_group": 1.0141581758515885,
+  "decisions": 3056
+ },
+ {
+  "iter": 81,
+  "mean_over_best_in_group": 1.016292464221784,
+  "decisions": 2433
+ },
+ {
+  "iter": 82,
+  "mean_over_best_in_group": 1.0133073896022686,
+  "decisions": 1793
+ },
+ {
+  "iter": 83,
+  "mean_over_best_in_group": 1.0208517649630755,
+  "decisions": 1942
+ },
+ {
+  "iter": 84,
+  "mean_over_best_in_group": 1.0096347471332705,
+  "decisions": 2920,
+  "eval": 1.0083668489405875
+ },
+ {
+  "iter": 85,
+  "mean_over_best_in_group": 1.029143948165416,
+  "decisions": 2352
+ },
+ {
+  "iter": 86,
+  "mean_over_best_in_group": 1.0157500428513304,
+  "decisions": 2246
+ },
+ {
+  "iter": 87,
+  "mean_over_best_in_group": 1.0081483575692718,
+  "decisions": 2667
+ },
+ {
+  "iter": 88,
+  "mean_over_best_in_group": 1.0104744420808138,
+  "decisions": 1320
+ },
+ {
+  "iter": 89,
+  "mean_over_best_in_group": 1.0181932715173014,
+  "decisions": 3983,
+  "eval": 1.0118645240395177
+ },
+ {
+  "iter": 90,
+  "mean_over_best_in_group": 1.0062252123290065,
+  "decisions": 454
+ },
+ {
+  "iter": 91,
+  "mean_over_best_in_group": 1.011617068191683,
+  "decisions": 2816
+ },
+ {
+  "iter": 92,
+  "mean_over_best_in_group": 1.0157363909277284,
+  "decisions": 1876
+ },
+ {
+  "iter": 93,
+  "mean_over_best_in_group": 1.035526040005305,
+  "decisions": 2234
+ },
+ {
+  "iter": 94,
+  "mean_over_best_in_group": 1.0145757421673007,
+  "decisions": 2432,
+  "eval": 1.0083668489405875
+ },
+ {
+  "iter": 95,
+  "mean_over_best_in_group": 1.0184008348785705,
+  "decisions": 1587
+ },
+ {
+  "iter": 96,
+  "mean_over_best_in_group": 1.007084994812128,
+  "decisions": 3028
+ },
+ {
+  "iter": 97,
+  "mean_over_best_in_group": 1.0117492297317157,
+  "decisions": 1639
+ },
+ {
+  "iter": 98,
+  "mean_over_best_in_group": 1.0119858456202064,
+  "decisions": 2606
+ },
+ {
+  "iter": 99,
+  "mean_over_best_in_group": 1.0112858043626993,
+  "decisions": 899,
+  "eval": 1.0118645240395177
+ },
+ {
+  "iter": 100,
+  "mean_over_best_in_group": 1.0169190034355937,
+  "decisions": 2139
+ },
+ {
+  "iter": 101,
+  "mean_over_best_in_group": 1.0104525895612235,
+  "decisions": 2760
+ },
+ {
+  "iter": 102,
+  "mean_over_best_in_group": 1.0291728568594731,
+  "decisions": 3507
+ },
+ {
+  "iter": 103,
+  "mean_over_best_in_group": 1.0169752851447051,
+  "decisions": 2232
+ },
+ {
+  "iter": 104,
+  "mean_over_best_in_group": 1.002460496093186,
+  "decisions": 658,
+  "eval": 1.0118645240395177
+ },
+ {
+  "iter": 105,
+  "mean_over_best_in_group": 1.0161941399698105,
+  "decisions": 2617
+ },
+ {
+  "iter": 106,
+  "mean_over_best_in_group": 1.0109693290260044,
+  "decisions": 3943
+ },
+ {
+  "iter": 107,
+  "mean_over_best_in_group": 1.0029640489446543,
+  "decisions": 1876
+ },
+ {
+  "iter": 108,
+  "mean_over_best_in_group": 1.0181380204658381,
+  "decisions": 2459
+ },
+ {
+  "iter": 109,
+  "mean_over_best_in_group": 1.0185647474160537,
+  "decisions": 3011,
+  "eval": 1.013384249218245
+ },
+ {
+  "iter": 110,
+  "mean_over_best_in_group": 1.0117609651503965,
+  "decisions": 3171
+ },
+ {
+  "iter": 111,
+  "mean_over_best_in_group": 1.014464197125023,
+  "decisions": 2106
+ },
+ {
+  "iter": 112,
+  "mean_over_best_in_group": 1.0148212939152614,
+  "decisions": 3382
+ },
+ {
+  "iter": 113,
+  "mean_over_best_in_group": 1.0089477083140415,
+  "decisions": 2870
+ },
+ {
+  "iter": 114,
+  "mean_over_best_in_group": 1.0105404572892147,
+  "decisions": 3374,
+  "eval": 1.0105247612858534
+ },
+ {
+  "iter": 115,
+  "mean_over_best_in_group": 1.0112185875774549,
+  "decisions": 1406
+ },
+ {
+  "iter": 116,
+  "mean_over_best_in_group": 1.0244531274919155,
+  "decisions": 3050
+ },
+ {
+  "iter": 117,
+  "mean_over_best_in_group": 1.023553731193598,
+  "decisions": 869
+ },
+ {
+  "iter": 118,
+  "mean_over_best_in_group": 1.018606083041461,
+  "decisions": 3133
+ },
+ {
+  "iter": 119,
+  "mean_over_best_in_group": 1.0035093049396773,
+  "decisions": 959,
+  "eval": 1.0096759476904935
+ },
+ {
+  "iter": 120,
+  "mean_over_best_in_group": 1.008652752468504,
+  "decisions": 2231
+ },
+ {
+  "iter": 121,
+  "mean_over_best_in_group": 1.0127327014937038,
+  "decisions": 2434
+ },
+ {
+  "iter": 122,
+  "mean_over_best_in_group": 1.0081054635430369,
+  "decisions": 1712
+ },
+ {
+  "iter": 123,
+  "mean_over_best_in_group": 1.0047782873541187,
+  "decisions": 2084
+ },
+ {
+  "iter": 124,
+  "mean_over_best_in_group": 1.0026993544091771,
+  "decisions": 2276,
+  "eval": 1.0068400170640357
+ },
+ {
+  "iter": 125,
+  "mean_over_best_in_group": 1.0217584538524,
+  "decisions": 2804
+ },
+ {
+  "iter": 126,
+  "mean_over_best_in_group": 1.0171292563976613,
+  "decisions": 2378
+ },
+ {
+  "iter": 127,
+  "mean_over_best_in_group": 1.0100506893200893,
+  "decisions": 2505
+ },
+ {
+  "iter": 128,
+  "mean_over_best_in_group": 1.0102341017895191,
+  "decisions": 2056
+ },
+ {
+  "iter": 129,
+  "mean_over_best_in_group": 1.0129593801095993,
+  "decisions": 1773,
+  "eval": 1.0058182048508166
+ },
+ {
+  "iter": 130,
+  "mean_over_best_in_group": 1.0144431725151304,
+  "decisions": 1934
+ },
+ {
+  "iter": 131,
+  "mean_over_best_in_group": 1.006299959704664,
+  "decisions": 1884
+ },
+ {
+  "iter": 132,
+  "mean_over_best_in_group": 1.0054181444813064,
+  "decisions": 1614
+ },
+ {
+  "iter": 133,
+  "mean_over_best_in_group": 1.0097433983339268,
+  "decisions": 2020
+ },
+ {
+  "iter": 134,
+  "mean_over_best_in_group": 1.0035518961916854,
+  "decisions": 801,
+  "eval": 1.0058182048508166
+ },
+ {
+  "iter": 135,
+  "mean_over_best_in_group": 1.0210448417956413,
+  "decisions": 3027
+ },
+ {
+  "iter": 136,
+  "mean_over_best_in_group": 1.022211967304447,
+  "decisions": 2703
+ },
+ {
+  "iter": 137,
+  "mean_over_best_in_group": 1.009423016299939,
+  "decisions": 1922
+ },
+ {
+  "iter": 138,
+  "mean_over_best_in_group": 1.025535548548324,
+  "decisions": 2070
+ },
+ {
+  "iter": 139,
+  "mean_over_best_in_group": 1.0068189903718094,
+  "decisions": 2961,
+  "eval": 1.006144400903008
+ },
+ {
+  "iter": 140,
+  "mean_over_best_in_group": 1.0039848810270915,
+  "decisions": 1587
+ },
+ {
+  "iter": 141,
+  "mean_over_best_in_group": 1.0070970766986347,
+  "decisions": 3359
+ },
+ {
+  "iter": 142,
+  "mean_over_best_in_group": 1.0125795041646684,
+  "decisions": 2621
+ },
+ {
+  "iter": 143,
+  "mean_over_best_in_group": 1.0101179171443109,
+  "decisions": 3707
+ },
+ {
+  "iter": 144,
+  "mean_over_best_in_group": 1.004251734105456,
+  "decisions": 1599,
+  "eval": 1.0058182048508166
+ },
+ {
+  "iter": 145,
+  "mean_over_best_in_group": 1.026618084073938,
+  "decisions": 3885
+ },
+ {
+  "iter": 146,
+  "mean_over_best_in_group": 1.008445219538904,
+  "decisions": 1351
+ },
+ {
+  "iter": 147,
+  "mean_over_best_in_group": 1.0103851442204959,
+  "decisions": 1812
+ },
+ {
+  "iter": 148,
+  "mean_over_best_in_group": 1.0065422080044044,
+  "decisions": 1981
+ },
+ {
+  "iter": 149,
+  "mean_over_best_in_group": 1.015159925239187,
+  "decisions": 3008,
+  "eval": 1.0058182048508166
+ },
+ {
+  "iter": 150,
+  "mean_over_best_in_group": 1.0227113407987163,
+  "decisions": 3265
+ },
+ {
+  "iter": 151,
+  "mean_over_best_in_group": 1.0070987953969914,
+  "decisions": 2086
+ },
+ {
+  "iter": 152,
+  "mean_over_best_in_group": 1.0055276385858183,
+  "decisions": 1469
+ },
+ {
+  "iter": 153,
+  "mean_over_best_in_group": 1.0143125226213283,
+  "decisions": 3094
+ },
+ {
+  "iter": 154,
+  "mean_over_best_in_group": 1.0121770536204624,
+  "decisions": 2356,
+  "eval": 1.008302313248274
+ },
+ {
+  "iter": 155,
+  "mean_over_best_in_group": 1.0203130895063355,
+  "decisions": 2319
+ },
+ {
+  "iter": 156,
+  "mean_over_best_in_group": 1.00573835016817,
+  "decisions": 2443
+ },
+ {
+  "iter": 157,
+  "mean_over_best_in_group": 1.0129484624293439,
+  "decisions": 2253
+ },
+ {
+  "iter": 158,
+  "mean_over_best_in_group": 1.0190749177731833,
+  "decisions": 3458
+ },
+ {
+  "iter": 159,
+  "mean_over_best_in_group": 1.0033632495939155,
+  "decisions": 378,
+  "eval": 1.006144400903008
+ },
+ {
+  "iter": 160,
+  "mean_over_best_in_group": 1.0072671024069846,
+  "decisions": 2590
+ },
+ {
+  "iter": 161,
+  "mean_over_best_in_group": 1.0214610376614297,
+  "decisions": 1856
+ },
+ {
+  "iter": 162,
+  "mean_over_best_in_group": 1.008881988687292,
+  "decisions": 2209
+ },
+ {
+  "iter": 163,
+  "mean_over_best_in_group": 1.0124901127729244,
+  "decisions": 1836
+ },
+ {
+  "iter": 164,
+  "mean_over_best_in_group": 1.0105916296287365,
+  "decisions": 2064,
+  "eval": 1.0058182048508166
+ },
+ {
+  "iter": 165,
+  "mean_over_best_in_group": 1.0215807663999537,
+  "decisions": 2650
+ },
+ {
+  "iter": 166,
+  "mean_over_best_in_group": 1.0163097861304968,
+  "decisions": 2229
+ },
+ {
+  "iter": 167,
+  "mean_over_best_in_group": 1.0142127149049183,
+  "decisions": 2413
+ },
+ {
+  "iter": 168,
+  "mean_over_best_in_group": 1.0103602981386988,
+  "decisions": 2772
+ },
+ {
+  "iter": 169,
+  "mean_over_best_in_group": 1.0147012013063572,
+  "decisions": 3288,
+  "eval": 1.0075160971224795
+ },
+ {
+  "iter": 170,
+  "mean_over_best_in_group": 1.008341310191665,
+  "decisions": 1692
+ },
+ {
+  "iter": 171,
+  "mean_over_best_in_group": 1.010170905888343,
+  "decisions": 1397
+ },
+ {
+  "iter": 172,
+  "mean_over_best_in_group": 1.0299103580491302,
+  "decisions": 3495
+ },
+ {
+  "iter": 173,
+  "mean_over_best_in_group": 1.0113391167944155,
+  "decisions": 3200
+ },
+ {
+  "iter": 174,
+  "mean_over_best_in_group": 1.0111846553250738,
+  "decisions": 2471,
+  "eval": 1.0145899239542397
+ },
+ {
+  "iter": 175,
+  "mean_over_best_in_group": 1.0125190268275763,
+  "decisions": 1437
+ },
+ {
+  "iter": 176,
+  "mean_over_best_in_group": 1.0195751291672899,
+  "decisions": 2806
+ },
+ {
+  "iter": 177,
+  "mean_over_best_in_group": 1.0104125706949085,
+  "decisions": 1628
+ },
+ {
+  "iter": 178,
+  "mean_over_best_in_group": 1.0043652083536727,
+  "decisions": 1547
+ },
+ {
+  "iter": 179,
+  "mean_over_best_in_group": 1.0105391619681132,
+  "decisions": 3466,
+  "eval": 1.004182965797105
+ },
+ {
+  "iter": 180,
+  "mean_over_best_in_group": 1.0086990362050796,
+  "decisions": 1790
+ },
+ {
+  "iter": 181,
+  "mean_over_best_in_group": 1.0060825948007224,
+  "decisions": 1647
+ },
+ {
+  "iter": 182,
+  "mean_over_best_in_group": 1.005137663485335,
+  "decisions": 3260
+ },
+ {
+  "iter": 183,
+  "mean_over_best_in_group": 1.0058974865616883,
+  "decisions": 1837
+ },
+ {
+  "iter": 184,
+  "mean_over_best_in_group": 1.0001799424184261,
+  "decisions": 155,
+  "eval": 1.006361864937802
+ },
+ {
+  "iter": 185,
+  "mean_over_best_in_group": 1.0219944543901747,
+  "decisions": 2338
+ },
+ {
+  "iter": 186,
+  "mean_over_best_in_group": 1.004002747771608,
+  "decisions": 1406
+ },
+ {
+  "iter": 187,
+  "mean_over_best_in_group": 1.006789030076901,
+  "decisions": 1953
+ },
+ {
+  "iter": 188,
+  "mean_over_best_in_group": 1.0127425044457143,
+  "decisions": 1852
+ },
+ {
+  "iter": 189,
+  "mean_over_best_in_group": 1.0145858710339972,
+  "decisions": 2257,
+  "eval": 1.004182965797105
+ },
+ {
+  "iter": 190,
+  "mean_over_best_in_group": 1.0141439237448298,
+  "decisions": 2738
+ },
+ {
+  "iter": 191,
+  "mean_over_best_in_group": 1.015661263507727,
+  "decisions": 3008
+ },
+ {
+  "iter": 192,
+  "mean_over_best_in_group": 1.014785266475062,
+  "decisions": 2065
+ },
+ {
+  "iter": 193,
+  "mean_over_best_in_group": 1.0186667328985453,
+  "decisions": 2822
+ },
+ {
+  "iter": 194,
+  "mean_over_best_in_group": 1.0125679645793793,
+  "decisions": 3545,
+  "eval": 1.0048102658974731
+ },
+ {
+  "iter": 195,
+  "mean_over_best_in_group": 1.0087271199035543,
+  "decisions": 3127
+ },
+ {
+  "iter": 196,
+  "mean_over_best_in_group": 1.0118889975330223,
+  "decisions": 2358
+ },
+ {
+  "iter": 197,
+  "mean_over_best_in_group": 1.006914693829757,
+  "decisions": 2126
+ },
+ {
+  "iter": 198,
+  "mean_over_best_in_group": 1.012194531184328,
+  "decisions": 2107
+ },
+ {
+  "iter": 199,
+  "mean_over_best_in_group": 1.0054793144075245,
+  "decisions": 1783,
+  "eval": 1.0022248601079444
+ },
+ {
+  "iter": 200,
+  "mean_over_best_in_group": 1.0134630628480297,
+  "decisions": 3665
+ },
+ {
+  "iter": 201,
+  "mean_over_best_in_group": 1.015451285521004,
+  "decisions": 1901
+ },
+ {
+  "iter": 202,
+  "mean_over_best_in_group": 1.0137312900102404,
+  "decisions": 1756
+ },
+ {
+  "iter": 203,
+  "mean_over_best_in_group": 1.0095719379468993,
+  "decisions": 3368
+ },
+ {
+  "iter": 204,
+  "mean_over_best_in_group": 1.0185641426224192,
+  "decisions": 4019,
+  "eval": 1.003814643050171
+ },
+ {
+  "iter": 205,
+  "mean_over_best_in_group": 1.01903991073899,
+  "decisions": 2158
+ },
+ {
+  "iter": 206,
+  "mean_over_best_in_group": 1.0161316360787012,
+  "decisions": 2011
+ },
+ {
+  "iter": 207,
+  "mean_over_best_in_group": 1.008710963557561,
+  "decisions": 2032
+ },
+ {
+  "iter": 208,
+  "mean_over_best_in_group": 1.0171476644152304,
+  "decisions": 2678
+ },
+ {
+  "iter": 209,
+  "mean_over_best_in_group": 1.0163085321572862,
+  "decisions": 3021,
+  "eval": 1.0032115055778055
+ },
+ {
+  "iter": 210,
+  "mean_over_best_in_group": 1.0216016837016975,
+  "decisions": 2577
+ },
+ {
+  "iter": 211,
+  "mean_over_best_in_group": 1.0192617480191875,
+  "decisions": 2688
+ },
+ {
+  "iter": 212,
+  "mean_over_best_in_group": 1.0152622070128383,
+  "decisions": 3407
+ },
+ {
+  "iter": 213,
+  "mean_over_best_in_group": 1.016384608849635,
+  "decisions": 3000
+ },
+ {
+  "iter": 214,
+  "mean_over_best_in_group": 1.0089727790014396,
+  "decisions": 3135,
+  "eval": 1.0033892927722252
+ },
+ {
+  "iter": 215,
+  "mean_over_best_in_group": 1.0274317405731628,
+  "decisions": 3439
+ },
+ {
+  "iter": 216,
+  "mean_over_best_in_group": 1.009233881009567,
+  "decisions": 1226
+ },
+ {
+  "iter": 217,
+  "mean_over_best_in_group": 1.0169813368261316,
+  "decisions": 2332
+ },
+ {
+  "iter": 218,
+  "mean_over_best_in_group": 1.022998259130206,
+  "decisions": 2708
+ },
+ {
+  "iter": 219,
+  "mean_over_best_in_group": 1.00745450888868,
+  "decisions": 1808,
+  "eval": 1.003814643050171
+ },
+ {
+  "iter": 220,
+  "mean_over_best_in_group": 1.0126532067040812,
+  "decisions": 3642
+ },
+ {
+  "iter": 221,
+  "mean_over_best_in_group": 1.0065411770366324,
+  "decisions": 1660
+ },
+ {
+  "iter": 222,
+  "mean_over_best_in_group": 1.0101778961714227,
+  "decisions": 2722
+ },
+ {
+  "iter": 223,
+  "mean_over_best_in_group": 1.0043481215744468,
+  "decisions": 813
+ },
+ {
+  "iter": 224,
+  "mean_over_best_in_group": 1.0113760981333269,
+  "decisions": 1849,
+  "eval": 1.0056297081326548
+ },
+ {
+  "iter": 225,
+  "mean_over_best_in_group": 1.009139413648058,
+  "decisions": 2669
+ },
+ {
+  "iter": 226,
+  "mean_over_best_in_group": 1.0227366176069494,
+  "decisions": 3997
+ },
+ {
+  "iter": 227,
+  "mean_over_best_in_group": 1.0082680590604376,
+  "decisions": 2927
+ },
+ {
+  "iter": 228,
+  "mean_over_best_in_group": 1.0113222584570647,
+  "decisions": 1851
+ },
+ {
+  "iter": 229,
+  "mean_over_best_in_group": 1.0023419327025536,
+  "decisions": 628,
+  "eval": 1.0050710360816821
+ },
+ {
+  "iter": 230,
+  "mean_over_best_in_group": 1.0055584981690289,
+  "decisions": 1582
+ },
+ {
+  "iter": 231,
+  "mean_over_best_in_group": 1.0122751795048202,
+  "decisions": 2115
+ },
+ {
+  "iter": 232,
+  "mean_over_best_in_group": 1.0077116719844184,
+  "decisions": 1884
+ },
+ {
+  "iter": 233,
+  "mean_over_best_in_group": 1.0129560292948687,
+  "decisions": 2206
+ },
+ {
+  "iter": 234,
+  "mean_over_best_in_group": 1.015446517886535,
+  "decisions": 2947,
+  "eval": 1.0029424183217779
+ },
+ {
+  "iter": 235,
+  "mean_over_best_in_group": 1.0184927611900465,
+  "decisions": 1588
+ },
+ {
+  "iter": 236,
+  "mean_over_best_in_group": 1.0157101792585337,
+  "decisions": 3335
+ },
+ {
+  "iter": 237,
+  "mean_over_best_in_group": 1.0143290668152585,
+  "decisions": 3604
+ },
+ {
+  "iter": 238,
+  "mean_over_best_in_group": 1.0124126011307668,
+  "decisions": 2460
+ },
+ {
+  "iter": 239,
+  "mean_over_best_in_group": 1.011630739454677,
+  "decisions": 3003,
+  "eval": 1.003674268438874
+ },
+ {
+  "iter": 240,
+  "mean_over_best_in_group": 1.0117653338690182,
+  "decisions": 3116
+ },
+ {
+  "iter": 241,
+  "mean_over_best_in_group": 1.006894838241062,
+  "decisions": 3229
+ },
+ {
+  "iter": 242,
+  "mean_over_best_in_group": 1.008273842968325,
+  "decisions": 1967
+ },
+ {
+  "iter": 243,
+  "mean_over_best_in_group": 1.0069500048461795,
+  "decisions": 1107
+ },
+ {
+  "iter": 244,
+  "mean_over_best_in_group": 1.009943207149293,
+  "decisions": 2982,
+  "eval": 1.0035455557941437
+ },
+ {
+  "iter": 245,
+  "mean_over_best_in_group": 1.0071423832546753,
+  "decisions": 2228
+ },
+ {
+  "iter": 246,
+  "mean_over_best_in_group": 1.0104270072166712,
+  "decisions": 3006
+ },
+ {
+  "iter": 247,
+  "mean_over_best_in_group": 1.014049436393221,
+  "decisions": 1436
+ },
+ {
+  "iter": 248,
+  "mean_over_best_in_group": 1.0197841273938717,
+  "decisions": 3012
+ },
+ {
+  "iter": 249,
+  "mean_over_best_in_group": 1.0125885141444448,
+  "decisions": 2619,
+  "eval": 1.0172180239995903
+ },
+ {
+  "iter": 250,
+  "mean_over_best_in_group": 1.020661675211975,
+  "decisions": 2009
+ },
+ {
+  "iter": 251,
+  "mean_over_best_in_group": 1.0179026290754876,
+  "decisions": 2134
+ },
+ {
+  "iter": 252,
+  "mean_over_best_in_group": 1.0228315769838552,
+  "decisions": 2754
+ },
+ {
+  "iter": 253,
+  "mean_over_best_in_group": 1.0107107240979576,
+  "decisions": 2468
+ },
+ {
+  "iter": 254,
+  "mean_over_best_in_group": 1.0101991663832373,
+  "decisions": 1030,
+  "eval": 1.0063569041574647
+ },
+ {
+  "iter": 255,
+  "mean_over_best_in_group": 1.0053747132149433,
+  "decisions": 1176
+ },
+ {
+  "iter": 256,
+  "mean_over_best_in_group": 1.0181485606852672,
+  "decisions": 2224
+ },
+ {
+  "iter": 257,
+  "mean_over_best_in_group": 1.0079019351497611,
+  "decisions": 2042
+ },
+ {
+  "iter": 258,
+  "mean_over_best_in_group": 1.0205317705404156,
+  "decisions": 3598
+ },
+ {
+  "iter": 259,
+  "mean_over_best_in_group": 1.0140615178622532,
+  "decisions": 2142,
+  "eval": 1.0110360261363383
+ },
+ {
+  "iter": 260,
+  "mean_over_best_in_group": 1.0070172795679626,
+  "decisions": 1405
+ },
+ {
+  "iter": 261,
+  "mean_over_best_in_group": 1.004041172890997,
+  "decisions": 1405
+ },
+ {
+  "iter": 262,
+  "mean_over_best_in_group": 1.0127943810281894,
+  "decisions": 3371
+ },
+ {
+  "iter": 263,
+  "mean_over_best_in_group": 1.0157750309733973,
+  "decisions": 1183
+ },
+ {
+  "iter": 264,
+  "mean_over_best_in_group": 1.0179447922375235,
+  "decisions": 2489,
+  "eval": 1.0091126643764001
+ },
+ {
+  "iter": 265,
+  "mean_over_best_in_group": 1.0116290895463915,
+  "decisions": 2301
+ },
+ {
+  "iter": 266,
+  "mean_over_best_in_group": 1.0080597558303201,
+  "decisions": 2017
+ },
+ {
+  "iter": 267,
+  "mean_over_best_in_group": 1.0180831718856662,
+  "decisions": 2006
+ },
+ {
+  "iter": 268,
+  "mean_over_best_in_group": 1.005271154686454,
+  "decisions": 1644
+ },
+ {
+  "iter": 269,
+  "mean_over_best_in_group": 1.0160131793176455,
+  "decisions": 2073,
+  "eval": 1.0063013160130792
+ },
+ {
+  "iter": 270,
+  "mean_over_best_in_group": 1.0113594374038046,
+  "decisions": 3321
+ },
+ {
+  "iter": 271,
+  "mean_over_best_in_group": 1.007373064259832,
+  "decisions": 604
+ },
+ {
+  "iter": 272,
+  "mean_over_best_in_group": 1.0067438443962162,
+  "decisions": 1842
+ },
+ {
+  "iter": 273,
+  "mean_over_best_in_group": 1.0156684838622292,
+  "decisions": 2360
+ },
+ {
+  "iter": 274,
+  "mean_over_best_in_group": 1.0094562545683183,
+  "decisions": 1724,
+  "eval": 1.0063013160130792
+ },
+ {
+  "iter": 275,
+  "mean_over_best_in_group": 1.0139628290320868,
+  "decisions": 3004
+ },
+ {
+  "iter": 276,
+  "mean_over_best_in_group": 1.0064409463297221,
+  "decisions": 1544
+ },
+ {
+  "iter": 277,
+  "mean_over_best_in_group": 1.0115389221386826,
+  "decisions": 1927
+ },
+ {
+  "iter": 278,
+  "mean_over_best_in_group": 1.0065763608553038,
+  "decisions": 1765
+ },
+ {
+  "iter": 279,
+  "mean_over_best_in_group": 1.0030646081728083,
+  "decisions": 1021,
+  "eval": 1.0039495058110293
+ },
+ {
+  "iter": 280,
+  "mean_over_best_in_group": 1.0170494101007312,
+  "decisions": 2312
+ },
+ {
+  "iter": 281,
+  "mean_over_best_in_group": 1.0119983411446758,
+  "decisions": 1244
+ },
+ {
+  "iter": 282,
+  "mean_over_best_in_group": 1.008421340140347,
+  "decisions": 1802
+ },
+ {
+  "iter": 283,
+  "mean_over_best_in_group": 1.010516415793453,
+  "decisions": 3656
+ },
+ {
+  "iter": 284,
+  "mean_over_best_in_group": 1.0136833553095665,
+  "decisions": 917,
+  "eval": 1.0015923832596498
+ },
+ {
+  "iter": 285,
+  "mean_over_best_in_group": 1.019047716677388,
+  "decisions": 3042
+ },
+ {
+  "iter": 286,
+  "mean_over_best_in_group": 1.0235224563126433,
+  "decisions": 1863
+ },
+ {
+  "iter": 287,
+  "mean_over_best_in_group": 1.0164762142889154,
+  "decisions": 2335
+ },
+ {
+  "iter": 288,
+  "mean_over_best_in_group": 1.0064524041308363,
+  "decisions": 1868
+ },
+ {
+  "iter": 289,
+  "mean_over_best_in_group": 1.0049677778963535,
+  "decisions": 3455,
+  "eval": 1.003602233422023
+ },
+ {
+  "iter": 290,
+  "mean_over_best_in_group": 1.0135190038307806,
+  "decisions": 2958
+ },
+ {
+  "iter": 291,
+  "mean_over_best_in_group": 1.0113730358093063,
+  "decisions": 2049
+ },
+ {
+  "iter": 292,
+  "mean_over_best_in_group": 1.0171143280010615,
+  "decisions": 3950
+ },
+ {
+  "iter": 293,
+  "mean_over_best_in_group": 1.0055025541913545,
+  "decisions": 2697
+ },
+ {
+  "iter": 294,
+  "mean_over_best_in_group": 1.0228660678599084,
+  "decisions": 2107,
+  "eval": 1.0052934538518212
+ },
+ {
+  "iter": 295,
+  "mean_over_best_in_group": 1.003132671098697,
+  "decisions": 1790
+ },
+ {
+  "iter": 296,
+  "mean_over_best_in_group": 1.0047393159424407,
+  "decisions": 1860
+ },
+ {
+  "iter": 297,
+  "mean_over_best_in_group": 1.005635790649352,
+  "decisions": 1402
+ },
+ {
+  "iter": 298,
+  "mean_over_best_in_group": 1.0133978820908138,
+  "decisions": 1061
+ },
+ {
+  "iter": 299,
+  "mean_over_best_in_group": 1.0073992385351536,
+  "decisions": 2188,
+  "eval": 1.0034374764600906
+ }
+]

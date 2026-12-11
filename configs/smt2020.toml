@@ -1,0 +1,26 @@
+# Column map from the raw SMT2020 files to this project's normalized tables.
+#
+# SMT2020 is published as Excel/ASCII files in a MIMAC-like format.
+# The sheet and column names below are placeholders: open your downloaded
+# files, check the real names, and edit this file once. Everything after the
+# conversion step reads only the normalized CSVs, so nothing else changes.
+
+[routes]
+# One file (or sheet) per product route. Glob is relative to the raw folder.
+files = "**/route_*.csv"
+product_from = "filename"   # "filename" or "column"
+product_column = "PRODUCT"  # used only when product_from = "column"
+step_column = "STEP"
+toolgroup_column = "TOOLGROUP"
+proc_time_column = "PROC_TIME"
+# How the processing time is given: "lot" (per lot), "wafer" (per wafer,
+# multiplied by wafers_per_lot) or "batch" (per batch, used as-is for now).
+proc_time_unit_column = ""  # leave empty if the unit is fixed
+proc_time_unit_default = "lot"
+time_scale_to_minutes = 1.0  # e.g. 60.0 if the file is in hours
+wafers_per_lot = 25
+
+[toolgroups]
+file = "**/toolgroups.csv"
+toolgroup_column = "TOOLGROUP"
+n_machines_column = "NUM_TOOLS"

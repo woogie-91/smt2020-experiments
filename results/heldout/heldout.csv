@@ -1,0 +1,1051 @@
+name,operations,method,ratio_to_best_rule
+toyfab_l6_p2_g10_r8_s300_h,48,fixed FIFO,1.0213133640552996
+toyfab_l6_p2_g10_r8_s300_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s300_h,48,fixed LPT,1.0213133640552996
+toyfab_l6_p2_g10_r8_s300_h,48,fixed MWKR,1.0150921658986174
+toyfab_l6_p2_g10_r8_s300_h,48,fixed LWKR,1.0673963133640556
+toyfab_l6_p2_g10_r8_s300_h,48,fixed MOR,1.0150921658986174
+toyfab_l6_p2_g10_r8_s300_h,48,fixed PT/TWKR,1.0150921658986174
+toyfab_l6_p2_g10_r8_s300_h,48,fixed MWKR-PT,1.0150921658986174
+toyfab_l6_p2_g10_r8_s300_h,48,fixed PT+WINQ,1.024078341013825
+toyfab_l6_p2_g10_r8_s300_h,48,fixed 2PT+WINQ+NPT,1.0673963133640556
+toyfab_l6_p2_g10_r8_s300_h,48,"03 machine policy, imitation",1.0150921658986174
+toyfab_l6_p2_g10_r8_s300_h,48,"03 machine policy, PPO only",1.0150921658986174
+toyfab_l6_p2_g10_r8_s300_h,48,04 RL rule selection,1.024078341013825
+toyfab_l6_p2_g10_r8_s300_h,48,"05 GNN, imitation",0.941820276497696
+toyfab_l6_p2_g10_r8_s300_h,48,"05 GNN, imitation + PPO",1.024078341013825
+toyfab_l6_p2_g10_r8_s301_h,48,fixed FIFO,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,fixed SPT,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s301_h,48,fixed MWKR,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,fixed LWKR,1.0
+toyfab_l6_p2_g10_r8_s301_h,48,fixed MOR,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,fixed PT/TWKR,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,fixed MWKR-PT,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s301_h,48,fixed 2PT+WINQ+NPT,1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,"03 machine policy, imitation",1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,"03 machine policy, PPO only",1.0051417270929466
+toyfab_l6_p2_g10_r8_s301_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s301_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s301_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s302_h,48,fixed FIFO,1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s302_h,48,fixed LPT,1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,fixed MWKR,1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,fixed LWKR,1.0
+toyfab_l6_p2_g10_r8_s302_h,48,fixed MOR,1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,fixed PT/TWKR,1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,fixed MWKR-PT,1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s302_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s302_h,48,"03 machine policy, imitation",1.1451380709331238
+toyfab_l6_p2_g10_r8_s302_h,48,"03 machine policy, PPO only",1.1423897395628844
+toyfab_l6_p2_g10_r8_s302_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s302_h,48,"05 GNN, imitation",1.1451380709331238
+toyfab_l6_p2_g10_r8_s302_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s303_h,48,fixed FIFO,1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,fixed SPT,1.022633744855967
+toyfab_l6_p2_g10_r8_s303_h,48,fixed LPT,1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,fixed MWKR,1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,fixed LWKR,1.022633744855967
+toyfab_l6_p2_g10_r8_s303_h,48,fixed MOR,1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,fixed PT/TWKR,1.022633744855967
+toyfab_l6_p2_g10_r8_s303_h,48,fixed MWKR-PT,1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,fixed PT+WINQ,1.022633744855967
+toyfab_l6_p2_g10_r8_s303_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s303_h,48,"03 machine policy, imitation",1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,"03 machine policy, PPO only",1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,04 RL rule selection,1.1074074074074074
+toyfab_l6_p2_g10_r8_s303_h,48,"05 GNN, imitation",1.022633744855967
+toyfab_l6_p2_g10_r8_s303_h,48,"05 GNN, imitation + PPO",1.022633744855967
+toyfab_l6_p2_g10_r8_s304_h,48,fixed FIFO,1.020342057527857
+toyfab_l6_p2_g10_r8_s304_h,48,fixed SPT,1.0513086291785436
+toyfab_l6_p2_g10_r8_s304_h,48,fixed LPT,1.0707437159885982
+toyfab_l6_p2_g10_r8_s304_h,48,fixed MWKR,1.0513086291785436
+toyfab_l6_p2_g10_r8_s304_h,48,fixed LWKR,1.0707437159885982
+toyfab_l6_p2_g10_r8_s304_h,48,fixed MOR,1.0707437159885982
+toyfab_l6_p2_g10_r8_s304_h,48,fixed PT/TWKR,1.0513086291785436
+toyfab_l6_p2_g10_r8_s304_h,48,fixed MWKR-PT,1.0513086291785436
+toyfab_l6_p2_g10_r8_s304_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s304_h,48,fixed 2PT+WINQ+NPT,1.0707437159885982
+toyfab_l6_p2_g10_r8_s304_h,48,"03 machine policy, imitation",1.0513086291785436
+toyfab_l6_p2_g10_r8_s304_h,48,"03 machine policy, PPO only",1.0513086291785436
+toyfab_l6_p2_g10_r8_s304_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s304_h,48,"05 GNN, imitation",1.020342057527857
+toyfab_l6_p2_g10_r8_s304_h,48,"05 GNN, imitation + PPO",1.020342057527857
+toyfab_l6_p2_g10_r8_s305_h,48,fixed FIFO,1.0316764132553609
+toyfab_l6_p2_g10_r8_s305_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,fixed LPT,1.0316764132553609
+toyfab_l6_p2_g10_r8_s305_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,fixed LWKR,1.0316764132553609
+toyfab_l6_p2_g10_r8_s305_h,48,fixed MOR,1.0316764132553609
+toyfab_l6_p2_g10_r8_s305_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s305_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s305_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s305_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s305_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed SPT,1.1180306787912189
+toyfab_l6_p2_g10_r8_s306_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed LWKR,1.1180306787912189
+toyfab_l6_p2_g10_r8_s306_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,fixed PT+WINQ,1.1180306787912189
+toyfab_l6_p2_g10_r8_s306_h,48,fixed 2PT+WINQ+NPT,1.1180306787912189
+toyfab_l6_p2_g10_r8_s306_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s306_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s306_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s306_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s306_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s307_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s307_h,48,fixed SPT,1.0485714285714283
+toyfab_l6_p2_g10_r8_s307_h,48,fixed LPT,1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,fixed MWKR,1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,fixed LWKR,1.0485714285714283
+toyfab_l6_p2_g10_r8_s307_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s307_h,48,fixed PT/TWKR,1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,fixed MWKR-PT,1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,fixed PT+WINQ,1.0485714285714283
+toyfab_l6_p2_g10_r8_s307_h,48,fixed 2PT+WINQ+NPT,1.046785714285714
+toyfab_l6_p2_g10_r8_s307_h,48,"03 machine policy, imitation",1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,"03 machine policy, PPO only",1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,04 RL rule selection,1.035238095238095
+toyfab_l6_p2_g10_r8_s307_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s307_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s308_h,48,fixed FIFO,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed SPT,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed LPT,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed MWKR,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed LWKR,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed MOR,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed PT/TWKR,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed MWKR-PT,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed PT+WINQ,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,fixed 2PT+WINQ+NPT,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,"03 machine policy, imitation",1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,"03 machine policy, PPO only",1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,04 RL rule selection,1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,"05 GNN, imitation",1.0274137931034482
+toyfab_l6_p2_g10_r8_s308_h,48,"05 GNN, imitation + PPO",1.0274137931034482
+toyfab_l6_p2_g10_r8_s309_h,48,fixed FIFO,1.0301484230055657
+toyfab_l6_p2_g10_r8_s309_h,48,fixed SPT,1.0301484230055657
+toyfab_l6_p2_g10_r8_s309_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s309_h,48,fixed MWKR,1.046034322820037
+toyfab_l6_p2_g10_r8_s309_h,48,fixed LWKR,1.0
+toyfab_l6_p2_g10_r8_s309_h,48,fixed MOR,1.0301484230055657
+toyfab_l6_p2_g10_r8_s309_h,48,fixed PT/TWKR,1.0301484230055657
+toyfab_l6_p2_g10_r8_s309_h,48,fixed MWKR-PT,1.046034322820037
+toyfab_l6_p2_g10_r8_s309_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s309_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s309_h,48,"03 machine policy, imitation",1.046034322820037
+toyfab_l6_p2_g10_r8_s309_h,48,"03 machine policy, PPO only",1.046034322820037
+toyfab_l6_p2_g10_r8_s309_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s309_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s309_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s310_h,48,fixed FIFO,1.0013816395455941
+toyfab_l6_p2_g10_r8_s310_h,48,fixed SPT,1.1252686521338655
+toyfab_l6_p2_g10_r8_s310_h,48,fixed LPT,1.0013816395455941
+toyfab_l6_p2_g10_r8_s310_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s310_h,48,fixed LWKR,1.1252686521338655
+toyfab_l6_p2_g10_r8_s310_h,48,fixed MOR,1.0013816395455941
+toyfab_l6_p2_g10_r8_s310_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s310_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s310_h,48,fixed PT+WINQ,1.1252686521338655
+toyfab_l6_p2_g10_r8_s310_h,48,fixed 2PT+WINQ+NPT,1.1252686521338655
+toyfab_l6_p2_g10_r8_s310_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s310_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s310_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s310_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s310_h,48,"05 GNN, imitation + PPO",1.0346945041449187
+toyfab_l6_p2_g10_r8_s311_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed LPT,1.0163563972882816
+toyfab_l6_p2_g10_r8_s311_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed LWKR,1.0163563972882816
+toyfab_l6_p2_g10_r8_s311_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,fixed 2PT+WINQ+NPT,1.0163563972882816
+toyfab_l6_p2_g10_r8_s311_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s311_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s311_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s311_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s311_h,48,"05 GNN, imitation + PPO",1.0069945119982782
+toyfab_l6_p2_g10_r8_s312_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,fixed LPT,1.0266483934825643
+toyfab_l6_p2_g10_r8_s312_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,fixed LWKR,1.0266483934825643
+toyfab_l6_p2_g10_r8_s312_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,fixed PT+WINQ,1.0266483934825643
+toyfab_l6_p2_g10_r8_s312_h,48,fixed 2PT+WINQ+NPT,1.0266483934825643
+toyfab_l6_p2_g10_r8_s312_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s312_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s312_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s312_h,48,"05 GNN, imitation",1.0266483934825643
+toyfab_l6_p2_g10_r8_s312_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed LWKR,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s313_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s313_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s313_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s313_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s314_h,48,fixed FIFO,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed SPT,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed LPT,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed MWKR,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed LWKR,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed MOR,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed PT/TWKR,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed MWKR-PT,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed PT+WINQ,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,fixed 2PT+WINQ+NPT,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,"03 machine policy, imitation",1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,"03 machine policy, PPO only",1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,04 RL rule selection,1.0082858622475401
+toyfab_l6_p2_g10_r8_s314_h,48,"05 GNN, imitation",1.0344381149663386
+toyfab_l6_p2_g10_r8_s314_h,48,"05 GNN, imitation + PPO",1.0082858622475401
+toyfab_l6_p2_g10_r8_s315_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s315_h,48,fixed SPT,1.1399548532731376
+toyfab_l6_p2_g10_r8_s315_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s315_h,48,fixed MWKR,1.0000000000000002
+toyfab_l6_p2_g10_r8_s315_h,48,fixed LWKR,1.1399548532731376
+toyfab_l6_p2_g10_r8_s315_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s315_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s315_h,48,fixed MWKR-PT,1.0000000000000002
+toyfab_l6_p2_g10_r8_s315_h,48,fixed PT+WINQ,1.1399548532731376
+toyfab_l6_p2_g10_r8_s315_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s315_h,48,"03 machine policy, imitation",1.0000000000000002
+toyfab_l6_p2_g10_r8_s315_h,48,"03 machine policy, PPO only",1.0000000000000002
+toyfab_l6_p2_g10_r8_s315_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s315_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s315_h,48,"05 GNN, imitation + PPO",1.0975784937410218
+toyfab_l6_p2_g10_r8_s316_h,48,fixed FIFO,1.0261073224495418
+toyfab_l6_p2_g10_r8_s316_h,48,fixed SPT,1.0103327133705309
+toyfab_l6_p2_g10_r8_s316_h,48,fixed LPT,1.3050216986980776
+toyfab_l6_p2_g10_r8_s316_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s316_h,48,fixed LWKR,1.2328993593717708
+toyfab_l6_p2_g10_r8_s316_h,48,fixed MOR,1.0261073224495418
+toyfab_l6_p2_g10_r8_s316_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s316_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s316_h,48,fixed PT+WINQ,1.0103327133705309
+toyfab_l6_p2_g10_r8_s316_h,48,fixed 2PT+WINQ+NPT,1.0103327133705309
+toyfab_l6_p2_g10_r8_s316_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s316_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s316_h,48,04 RL rule selection,1.0103327133705309
+toyfab_l6_p2_g10_r8_s316_h,48,"05 GNN, imitation",1.0896879520562097
+toyfab_l6_p2_g10_r8_s316_h,48,"05 GNN, imitation + PPO",1.0425018943307842
+toyfab_l6_p2_g10_r8_s317_h,48,fixed FIFO,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,fixed SPT,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,fixed LPT,1.0019073858217655
+toyfab_l6_p2_g10_r8_s317_h,48,fixed MWKR,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,fixed LWKR,1.0019073858217655
+toyfab_l6_p2_g10_r8_s317_h,48,fixed MOR,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,fixed PT/TWKR,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,fixed MWKR-PT,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,fixed PT+WINQ,1.0019073858217655
+toyfab_l6_p2_g10_r8_s317_h,48,fixed 2PT+WINQ+NPT,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,"03 machine policy, imitation",1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,"03 machine policy, PPO only",1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,04 RL rule selection,1.0223588004662498
+toyfab_l6_p2_g10_r8_s317_h,48,"05 GNN, imitation",1.0357105012186076
+toyfab_l6_p2_g10_r8_s317_h,48,"05 GNN, imitation + PPO",1.0223588004662498
+toyfab_l6_p2_g10_r8_s318_h,48,fixed FIFO,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed SPT,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed LPT,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed MWKR,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed LWKR,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed MOR,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed PT/TWKR,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed MWKR-PT,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed PT+WINQ,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,fixed 2PT+WINQ+NPT,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,"03 machine policy, imitation",1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,"03 machine policy, PPO only",1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,04 RL rule selection,1.0646805618486634
+toyfab_l6_p2_g10_r8_s318_h,48,"05 GNN, imitation",1.0741957408246487
+toyfab_l6_p2_g10_r8_s318_h,48,"05 GNN, imitation + PPO",1.0646805618486634
+toyfab_l6_p2_g10_r8_s319_h,48,fixed FIFO,1.0946714950853595
+toyfab_l6_p2_g10_r8_s319_h,48,fixed SPT,1.1550267287463356
+toyfab_l6_p2_g10_r8_s319_h,48,fixed LPT,1.004311088118641
+toyfab_l6_p2_g10_r8_s319_h,48,fixed MWKR,1.006207966890843
+toyfab_l6_p2_g10_r8_s319_h,48,fixed LWKR,1.1550267287463356
+toyfab_l6_p2_g10_r8_s319_h,48,fixed MOR,1.0946714950853595
+toyfab_l6_p2_g10_r8_s319_h,48,fixed PT/TWKR,1.1550267287463356
+toyfab_l6_p2_g10_r8_s319_h,48,fixed MWKR-PT,1.006207966890843
+toyfab_l6_p2_g10_r8_s319_h,48,fixed PT+WINQ,1.1550267287463356
+toyfab_l6_p2_g10_r8_s319_h,48,fixed 2PT+WINQ+NPT,1.006207966890843
+toyfab_l6_p2_g10_r8_s319_h,48,"03 machine policy, imitation",1.006207966890843
+toyfab_l6_p2_g10_r8_s319_h,48,"03 machine policy, PPO only",1.006207966890843
+toyfab_l6_p2_g10_r8_s319_h,48,04 RL rule selection,1.006207966890843
+toyfab_l6_p2_g10_r8_s319_h,48,"05 GNN, imitation",1.0903604069667183
+toyfab_l6_p2_g10_r8_s319_h,48,"05 GNN, imitation + PPO",1.0903604069667183
+toyfab_l6_p2_g10_r8_s320_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s320_h,48,fixed SPT,1.0867441633291002
+toyfab_l6_p2_g10_r8_s320_h,48,fixed LPT,1.042297548109798
+toyfab_l6_p2_g10_r8_s320_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s320_h,48,fixed LWKR,1.1896063299794863
+toyfab_l6_p2_g10_r8_s320_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s320_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s320_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s320_h,48,fixed PT+WINQ,1.0867441633291002
+toyfab_l6_p2_g10_r8_s320_h,48,fixed 2PT+WINQ+NPT,1.0867441633291002
+toyfab_l6_p2_g10_r8_s320_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s320_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s320_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s320_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s320_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s321_h,48,fixed FIFO,1.0131329994435174
+toyfab_l6_p2_g10_r8_s321_h,48,fixed SPT,1.0597662771285479
+toyfab_l6_p2_g10_r8_s321_h,48,fixed LPT,1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,fixed MWKR,1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,fixed LWKR,1.1006121313299946
+toyfab_l6_p2_g10_r8_s321_h,48,fixed MOR,1.0131329994435174
+toyfab_l6_p2_g10_r8_s321_h,48,fixed PT/TWKR,1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,fixed MWKR-PT,1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,fixed PT+WINQ,1.1006121313299946
+toyfab_l6_p2_g10_r8_s321_h,48,fixed 2PT+WINQ+NPT,1.1006121313299946
+toyfab_l6_p2_g10_r8_s321_h,48,"03 machine policy, imitation",1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,"03 machine policy, PPO only",1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,04 RL rule selection,1.0087924318308292
+toyfab_l6_p2_g10_r8_s321_h,48,"05 GNN, imitation",1.0094602114635507
+toyfab_l6_p2_g10_r8_s321_h,48,"05 GNN, imitation + PPO",1.108625486922649
+toyfab_l6_p2_g10_r8_s322_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,fixed SPT,1.0643882324954406
+toyfab_l6_p2_g10_r8_s322_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,fixed LWKR,1.123384346998652
+toyfab_l6_p2_g10_r8_s322_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,fixed PT+WINQ,1.0643882324954406
+toyfab_l6_p2_g10_r8_s322_h,48,fixed 2PT+WINQ+NPT,1.0643882324954406
+toyfab_l6_p2_g10_r8_s322_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s322_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s322_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s322_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s322_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s323_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s323_h,48,fixed SPT,1.0688875179930084
+toyfab_l6_p2_g10_r8_s323_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s323_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s323_h,48,fixed LWKR,1.0688875179930084
+toyfab_l6_p2_g10_r8_s323_h,48,fixed MOR,1.0290972650627186
+toyfab_l6_p2_g10_r8_s323_h,48,fixed PT/TWKR,1.0290972650627186
+toyfab_l6_p2_g10_r8_s323_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s323_h,48,fixed PT+WINQ,1.0688875179930084
+toyfab_l6_p2_g10_r8_s323_h,48,fixed 2PT+WINQ+NPT,1.0688875179930084
+toyfab_l6_p2_g10_r8_s323_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s323_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s323_h,48,04 RL rule selection,1.0290972650627184
+toyfab_l6_p2_g10_r8_s323_h,48,"05 GNN, imitation",1.0290972650627186
+toyfab_l6_p2_g10_r8_s323_h,48,"05 GNN, imitation + PPO",1.0290972650627186
+toyfab_l6_p2_g10_r8_s324_h,48,fixed FIFO,1.151859607139296
+toyfab_l6_p2_g10_r8_s324_h,48,fixed SPT,1.256456276797288
+toyfab_l6_p2_g10_r8_s324_h,48,fixed LPT,1.0029913251570444
+toyfab_l6_p2_g10_r8_s324_h,48,fixed MWKR,1.0953235616711536
+toyfab_l6_p2_g10_r8_s324_h,48,fixed LWKR,1.1371024030312096
+toyfab_l6_p2_g10_r8_s324_h,48,fixed MOR,1.151859607139296
+toyfab_l6_p2_g10_r8_s324_h,48,fixed PT/TWKR,1.0953235616711536
+toyfab_l6_p2_g10_r8_s324_h,48,fixed MWKR-PT,1.0953235616711536
+toyfab_l6_p2_g10_r8_s324_h,48,fixed PT+WINQ,1.1371024030312096
+toyfab_l6_p2_g10_r8_s324_h,48,fixed 2PT+WINQ+NPT,1.1371024030312096
+toyfab_l6_p2_g10_r8_s324_h,48,"03 machine policy, imitation",1.0953235616711536
+toyfab_l6_p2_g10_r8_s324_h,48,"03 machine policy, PPO only",1.0953235616711536
+toyfab_l6_p2_g10_r8_s324_h,48,04 RL rule selection,1.0029913251570444
+toyfab_l6_p2_g10_r8_s324_h,48,"05 GNN, imitation",1.0029913251570444
+toyfab_l6_p2_g10_r8_s324_h,48,"05 GNN, imitation + PPO",1.0029913251570444
+toyfab_l6_p2_g10_r8_s325_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,fixed SPT,1.018231114435303
+toyfab_l6_p2_g10_r8_s325_h,48,fixed LPT,1.1992333582647718
+toyfab_l6_p2_g10_r8_s325_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,fixed LWKR,1.1992333582647718
+toyfab_l6_p2_g10_r8_s325_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,fixed 2PT+WINQ+NPT,1.1992333582647718
+toyfab_l6_p2_g10_r8_s325_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s325_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s325_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s325_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s325_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s326_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s326_h,48,fixed SPT,1.0805369127516777
+toyfab_l6_p2_g10_r8_s326_h,48,fixed LPT,1.080536912751678
+toyfab_l6_p2_g10_r8_s326_h,48,fixed MWKR,1.009474930911962
+toyfab_l6_p2_g10_r8_s326_h,48,fixed LWKR,1.080536912751678
+toyfab_l6_p2_g10_r8_s326_h,48,fixed MOR,1.0094749309119622
+toyfab_l6_p2_g10_r8_s326_h,48,fixed PT/TWKR,1.009474930911962
+toyfab_l6_p2_g10_r8_s326_h,48,fixed MWKR-PT,1.009474930911962
+toyfab_l6_p2_g10_r8_s326_h,48,fixed PT+WINQ,1.0805369127516777
+toyfab_l6_p2_g10_r8_s326_h,48,fixed 2PT+WINQ+NPT,1.0805369127516777
+toyfab_l6_p2_g10_r8_s326_h,48,"03 machine policy, imitation",1.009474930911962
+toyfab_l6_p2_g10_r8_s326_h,48,"03 machine policy, PPO only",1.009474930911962
+toyfab_l6_p2_g10_r8_s326_h,48,04 RL rule selection,1.05497433872878
+toyfab_l6_p2_g10_r8_s326_h,48,"05 GNN, imitation",0.9999999999999999
+toyfab_l6_p2_g10_r8_s326_h,48,"05 GNN, imitation + PPO",1.05497433872878
+toyfab_l6_p2_g10_r8_s327_h,48,fixed FIFO,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed SPT,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed LPT,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed MWKR,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed LWKR,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed MOR,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed PT/TWKR,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed MWKR-PT,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed PT+WINQ,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,fixed 2PT+WINQ+NPT,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,"03 machine policy, imitation",1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,"03 machine policy, PPO only",1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,04 RL rule selection,1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,"05 GNN, imitation",1.0002858367871945
+toyfab_l6_p2_g10_r8_s327_h,48,"05 GNN, imitation + PPO",1.0002858367871945
+toyfab_l6_p2_g10_r8_s328_h,48,fixed FIFO,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed SPT,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed LPT,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed MWKR,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed LWKR,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed MOR,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed PT/TWKR,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed MWKR-PT,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed PT+WINQ,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,fixed 2PT+WINQ+NPT,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,"03 machine policy, imitation",1.0
+toyfab_l6_p2_g10_r8_s328_h,48,"03 machine policy, PPO only",1.0
+toyfab_l6_p2_g10_r8_s328_h,48,04 RL rule selection,1.0
+toyfab_l6_p2_g10_r8_s328_h,48,"05 GNN, imitation",1.0
+toyfab_l6_p2_g10_r8_s328_h,48,"05 GNN, imitation + PPO",1.0
+toyfab_l6_p2_g10_r8_s329_h,48,fixed FIFO,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed SPT,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed LPT,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed MWKR,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed LWKR,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed MOR,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed PT/TWKR,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed MWKR-PT,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed PT+WINQ,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,fixed 2PT+WINQ+NPT,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,"03 machine policy, imitation",1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,"03 machine policy, PPO only",1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,04 RL rule selection,1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,"05 GNN, imitation",1.041914076143905
+toyfab_l6_p2_g10_r8_s329_h,48,"05 GNN, imitation + PPO",1.041914076143905
+toyfab_l10_p2_g10_r12_s300_h,120,fixed FIFO,1.0147019513499063
+toyfab_l10_p2_g10_r12_s300_h,120,fixed SPT,1.0763164929163325
+toyfab_l10_p2_g10_r12_s300_h,120,fixed LPT,1.1393344025661585
+toyfab_l10_p2_g10_r12_s300_h,120,fixed MWKR,1.0169072440523923
+toyfab_l10_p2_g10_r12_s300_h,120,fixed LWKR,1.1937984496124028
+toyfab_l10_p2_g10_r12_s300_h,120,fixed MOR,1.0191793638064688
+toyfab_l10_p2_g10_r12_s300_h,120,fixed PT/TWKR,1.0169072440523923
+toyfab_l10_p2_g10_r12_s300_h,120,fixed MWKR-PT,1.0169072440523923
+toyfab_l10_p2_g10_r12_s300_h,120,fixed PT+WINQ,1.004544239508153
+toyfab_l10_p2_g10_r12_s300_h,120,fixed 2PT+WINQ+NPT,1.1361267040898155
+toyfab_l10_p2_g10_r12_s300_h,120,"03 machine policy, imitation",1.0185110932905639
+toyfab_l10_p2_g10_r12_s300_h,120,"03 machine policy, PPO only",1.0169072440523923
+toyfab_l10_p2_g10_r12_s300_h,120,04 RL rule selection,1.0191793638064688
+toyfab_l10_p2_g10_r12_s300_h,120,"05 GNN, imitation",1.0322106388666132
+toyfab_l10_p2_g10_r12_s300_h,120,"05 GNN, imitation + PPO",1.0175755145682972
+toyfab_l10_p2_g10_r12_s301_h,120,fixed FIFO,1.1110402945967
+toyfab_l10_p2_g10_r12_s301_h,120,fixed SPT,1.1284611571418455
+toyfab_l10_p2_g10_r12_s301_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s301_h,120,fixed MWKR,1.0861128815239713
+toyfab_l10_p2_g10_r12_s301_h,120,fixed LWKR,1.268040507046243
+toyfab_l10_p2_g10_r12_s301_h,120,fixed MOR,1.1110402945967
+toyfab_l10_p2_g10_r12_s301_h,120,fixed PT/TWKR,1.1178386799801714
+toyfab_l10_p2_g10_r12_s301_h,120,fixed MWKR-PT,1.0861128815239713
+toyfab_l10_p2_g10_r12_s301_h,120,fixed PT+WINQ,1.0142341193966433
+toyfab_l10_p2_g10_r12_s301_h,120,fixed 2PT+WINQ+NPT,1.043268890305219
+toyfab_l10_p2_g10_r12_s301_h,120,"03 machine policy, imitation",1.0821471567169463
+toyfab_l10_p2_g10_r12_s301_h,120,"03 machine policy, PPO only",1.0861128815239713
+toyfab_l10_p2_g10_r12_s301_h,120,04 RL rule selection,1.0300970186247431
+toyfab_l10_p2_g10_r12_s301_h,120,"05 GNN, imitation",1.033142128744423
+toyfab_l10_p2_g10_r12_s301_h,120,"05 GNN, imitation + PPO",1.0474470646554777
+toyfab_l10_p2_g10_r12_s302_h,120,fixed FIFO,1.0189029647807921
+toyfab_l10_p2_g10_r12_s302_h,120,fixed SPT,1.0084234264110898
+toyfab_l10_p2_g10_r12_s302_h,120,fixed LPT,1.0600915301452543
+toyfab_l10_p2_g10_r12_s302_h,120,fixed MWKR,1.0099489288319958
+toyfab_l10_p2_g10_r12_s302_h,120,fixed LWKR,1.051734429926378
+toyfab_l10_p2_g10_r12_s302_h,120,fixed MOR,1.0141274789414338
+toyfab_l10_p2_g10_r12_s302_h,120,fixed PT/TWKR,1.0099489288319958
+toyfab_l10_p2_g10_r12_s302_h,120,fixed MWKR-PT,1.0099489288319958
+toyfab_l10_p2_g10_r12_s302_h,120,fixed PT+WINQ,1.0732904423957021
+toyfab_l10_p2_g10_r12_s302_h,120,fixed 2PT+WINQ+NPT,1.0732904423957021
+toyfab_l10_p2_g10_r12_s302_h,120,"03 machine policy, imitation",1.012800955097168
+toyfab_l10_p2_g10_r12_s302_h,120,"03 machine policy, PPO only",1.0099489288319958
+toyfab_l10_p2_g10_r12_s302_h,120,04 RL rule selection,1.0096836240631428
+toyfab_l10_p2_g10_r12_s302_h,120,"05 GNN, imitation",1.001724480997546
+toyfab_l10_p2_g10_r12_s302_h,120,"05 GNN, imitation + PPO",1.0153876765934868
+toyfab_l10_p2_g10_r12_s303_h,120,fixed FIFO,1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,fixed SPT,1.1100021235931197
+toyfab_l10_p2_g10_r12_s303_h,120,fixed LPT,1.1974410702909324
+toyfab_l10_p2_g10_r12_s303_h,120,fixed MWKR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,fixed LWKR,1.1100021235931197
+toyfab_l10_p2_g10_r12_s303_h,120,fixed MOR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,fixed PT/TWKR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,fixed MWKR-PT,1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,fixed PT+WINQ,1.1100021235931197
+toyfab_l10_p2_g10_r12_s303_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s303_h,120,"03 machine policy, imitation",1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,"03 machine policy, PPO only",1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,04 RL rule selection,1.0000000000000002
+toyfab_l10_p2_g10_r12_s303_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s303_h,120,"05 GNN, imitation + PPO",1.0000000000000002
+toyfab_l10_p2_g10_r12_s304_h,120,fixed FIFO,1.0552524465229063
+toyfab_l10_p2_g10_r12_s304_h,120,fixed SPT,1.1591755434311939
+toyfab_l10_p2_g10_r12_s304_h,120,fixed LPT,1.1564042608469727
+toyfab_l10_p2_g10_r12_s304_h,120,fixed MWKR,1.0118645535636963
+toyfab_l10_p2_g10_r12_s304_h,120,fixed LWKR,1.1564042608469727
+toyfab_l10_p2_g10_r12_s304_h,120,fixed MOR,1.0118645535636963
+toyfab_l10_p2_g10_r12_s304_h,120,fixed PT/TWKR,1.0118645535636963
+toyfab_l10_p2_g10_r12_s304_h,120,fixed MWKR-PT,1.0118645535636963
+toyfab_l10_p2_g10_r12_s304_h,120,fixed PT+WINQ,1.1086862388499175
+toyfab_l10_p2_g10_r12_s304_h,120,fixed 2PT+WINQ+NPT,1.1564042608469727
+toyfab_l10_p2_g10_r12_s304_h,120,"03 machine policy, imitation",1.0196587858318178
+toyfab_l10_p2_g10_r12_s304_h,120,"03 machine policy, PPO only",1.0118645535636963
+toyfab_l10_p2_g10_r12_s304_h,120,04 RL rule selection,1.0378453277907682
+toyfab_l10_p2_g10_r12_s304_h,120,"05 GNN, imitation",1.039837187148177
+toyfab_l10_p2_g10_r12_s304_h,120,"05 GNN, imitation + PPO",1.0118645535636963
+toyfab_l10_p2_g10_r12_s305_h,120,fixed FIFO,1.0546175051688491
+toyfab_l10_p2_g10_r12_s305_h,120,fixed SPT,1.0541867677463816
+toyfab_l10_p2_g10_r12_s305_h,120,fixed LPT,1.0109407305306686
+toyfab_l10_p2_g10_r12_s305_h,120,fixed MWKR,1.0541867677463816
+toyfab_l10_p2_g10_r12_s305_h,120,fixed LWKR,1.0640075809786353
+toyfab_l10_p2_g10_r12_s305_h,120,fixed MOR,1.0461750516884907
+toyfab_l10_p2_g10_r12_s305_h,120,fixed PT/TWKR,1.0541867677463816
+toyfab_l10_p2_g10_r12_s305_h,120,fixed MWKR-PT,1.0541867677463816
+toyfab_l10_p2_g10_r12_s305_h,120,fixed PT+WINQ,1.0561681598897312
+toyfab_l10_p2_g10_r12_s305_h,120,fixed 2PT+WINQ+NPT,1.0561681598897312
+toyfab_l10_p2_g10_r12_s305_h,120,"03 machine policy, imitation",1.0818401102687802
+toyfab_l10_p2_g10_r12_s305_h,120,"03 machine policy, PPO only",1.0541867677463816
+toyfab_l10_p2_g10_r12_s305_h,120,04 RL rule selection,1.0561681598897312
+toyfab_l10_p2_g10_r12_s305_h,120,"05 GNN, imitation",1.0541867677463816
+toyfab_l10_p2_g10_r12_s305_h,120,"05 GNN, imitation + PPO",1.0424707098552721
+toyfab_l10_p2_g10_r12_s306_h,120,fixed FIFO,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed SPT,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed LPT,1.0292798733843314
+toyfab_l10_p2_g10_r12_s306_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed LWKR,1.0337641783170666
+toyfab_l10_p2_g10_r12_s306_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s306_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s306_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s306_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s306_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s307_h,120,fixed FIFO,1.022634643377001
+toyfab_l10_p2_g10_r12_s307_h,120,fixed SPT,1.0
+toyfab_l10_p2_g10_r12_s307_h,120,fixed LPT,1.0649199417758366
+toyfab_l10_p2_g10_r12_s307_h,120,fixed MWKR,1.0649199417758366
+toyfab_l10_p2_g10_r12_s307_h,120,fixed LWKR,1.0
+toyfab_l10_p2_g10_r12_s307_h,120,fixed MOR,1.0649199417758366
+toyfab_l10_p2_g10_r12_s307_h,120,fixed PT/TWKR,1.0403930131004364
+toyfab_l10_p2_g10_r12_s307_h,120,fixed MWKR-PT,1.0649199417758366
+toyfab_l10_p2_g10_r12_s307_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s307_h,120,fixed 2PT+WINQ+NPT,1.0526200873362441
+toyfab_l10_p2_g10_r12_s307_h,120,"03 machine policy, imitation",1.0649199417758366
+toyfab_l10_p2_g10_r12_s307_h,120,"03 machine policy, PPO only",1.0649199417758366
+toyfab_l10_p2_g10_r12_s307_h,120,04 RL rule selection,1.0526200873362441
+toyfab_l10_p2_g10_r12_s307_h,120,"05 GNN, imitation",1.0526200873362441
+toyfab_l10_p2_g10_r12_s307_h,120,"05 GNN, imitation + PPO",1.0649199417758366
+toyfab_l10_p2_g10_r12_s308_h,120,fixed FIFO,1.0836492890995262
+toyfab_l10_p2_g10_r12_s308_h,120,fixed SPT,1.1291469194312795
+toyfab_l10_p2_g10_r12_s308_h,120,fixed LPT,1.0105450236966826
+toyfab_l10_p2_g10_r12_s308_h,120,fixed MWKR,1.0154028436018958
+toyfab_l10_p2_g10_r12_s308_h,120,fixed LWKR,1.1152843601895737
+toyfab_l10_p2_g10_r12_s308_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s308_h,120,fixed PT/TWKR,1.0154028436018958
+toyfab_l10_p2_g10_r12_s308_h,120,fixed MWKR-PT,1.0154028436018958
+toyfab_l10_p2_g10_r12_s308_h,120,fixed PT+WINQ,1.1335308056872038
+toyfab_l10_p2_g10_r12_s308_h,120,fixed 2PT+WINQ+NPT,1.1110189573459717
+toyfab_l10_p2_g10_r12_s308_h,120,"03 machine policy, imitation",1.0299763033175355
+toyfab_l10_p2_g10_r12_s308_h,120,"03 machine policy, PPO only",1.0154028436018958
+toyfab_l10_p2_g10_r12_s308_h,120,04 RL rule selection,1.0105450236966826
+toyfab_l10_p2_g10_r12_s308_h,120,"05 GNN, imitation",1.0618483412322275
+toyfab_l10_p2_g10_r12_s308_h,120,"05 GNN, imitation + PPO",1.0452606635071091
+toyfab_l10_p2_g10_r12_s309_h,120,fixed FIFO,1.0
+toyfab_l10_p2_g10_r12_s309_h,120,fixed SPT,1.2638898949655923
+toyfab_l10_p2_g10_r12_s309_h,120,fixed LPT,1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,fixed MWKR,1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,fixed LWKR,1.2638898949655923
+toyfab_l10_p2_g10_r12_s309_h,120,fixed MOR,1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,fixed PT/TWKR,1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,fixed MWKR-PT,1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,fixed PT+WINQ,1.253458891705904
+toyfab_l10_p2_g10_r12_s309_h,120,fixed 2PT+WINQ+NPT,1.2638898949655923
+toyfab_l10_p2_g10_r12_s309_h,120,"03 machine policy, imitation",1.0448388265121336
+toyfab_l10_p2_g10_r12_s309_h,120,"03 machine policy, PPO only",1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,04 RL rule selection,1.0444766388989497
+toyfab_l10_p2_g10_r12_s309_h,120,"05 GNN, imitation",1.0448388265121336
+toyfab_l10_p2_g10_r12_s309_h,120,"05 GNN, imitation + PPO",1.0444766388989497
+toyfab_l10_p2_g10_r12_s310_h,120,fixed FIFO,1.1602044413112444
+toyfab_l10_p2_g10_r12_s310_h,120,fixed SPT,1.0609799083538949
+toyfab_l10_p2_g10_r12_s310_h,120,fixed LPT,1.2011808248149456
+toyfab_l10_p2_g10_r12_s310_h,120,fixed MWKR,1.0285512865703208
+toyfab_l10_p2_g10_r12_s310_h,120,fixed LWKR,1.2999647514980615
+toyfab_l10_p2_g10_r12_s310_h,120,fixed MOR,1.0285512865703208
+toyfab_l10_p2_g10_r12_s310_h,120,fixed PT/TWKR,1.0285512865703208
+toyfab_l10_p2_g10_r12_s310_h,120,fixed MWKR-PT,1.0285512865703208
+toyfab_l10_p2_g10_r12_s310_h,120,fixed PT+WINQ,1.0609799083538949
+toyfab_l10_p2_g10_r12_s310_h,120,fixed 2PT+WINQ+NPT,1.2493831512160734
+toyfab_l10_p2_g10_r12_s310_h,120,"03 machine policy, imitation",1.0660909411350017
+toyfab_l10_p2_g10_r12_s310_h,120,"03 machine policy, PPO only",1.0285512865703208
+toyfab_l10_p2_g10_r12_s310_h,120,04 RL rule selection,1.0285512865703208
+toyfab_l10_p2_g10_r12_s310_h,120,"05 GNN, imitation",1.1188755727881567
+toyfab_l10_p2_g10_r12_s310_h,120,"05 GNN, imitation + PPO",1.0661790623898486
+toyfab_l10_p2_g10_r12_s311_h,120,fixed FIFO,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,fixed SPT,1.1294433266264254
+toyfab_l10_p2_g10_r12_s311_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,fixed LWKR,1.1294433266264254
+toyfab_l10_p2_g10_r12_s311_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,fixed PT+WINQ,1.1294433266264254
+toyfab_l10_p2_g10_r12_s311_h,120,fixed 2PT+WINQ+NPT,1.1294433266264254
+toyfab_l10_p2_g10_r12_s311_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s311_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s311_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s311_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s311_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s312_h,120,fixed FIFO,1.1029860570881456
+toyfab_l10_p2_g10_r12_s312_h,120,fixed SPT,1.0086769193944107
+toyfab_l10_p2_g10_r12_s312_h,120,fixed LPT,1.085811740769553
+toyfab_l10_p2_g10_r12_s312_h,120,fixed MWKR,1.0661839506911615
+toyfab_l10_p2_g10_r12_s312_h,120,fixed LWKR,1.0306983424091913
+toyfab_l10_p2_g10_r12_s312_h,120,fixed MOR,1.0661839506911615
+toyfab_l10_p2_g10_r12_s312_h,120,fixed PT/TWKR,1.0673209263359464
+toyfab_l10_p2_g10_r12_s312_h,120,fixed MWKR-PT,1.0661839506911615
+toyfab_l10_p2_g10_r12_s312_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s312_h,120,fixed 2PT+WINQ+NPT,1.0448806175572973
+toyfab_l10_p2_g10_r12_s312_h,120,"03 machine policy, imitation",1.0661839506911615
+toyfab_l10_p2_g10_r12_s312_h,120,"03 machine policy, PPO only",1.0661839506911615
+toyfab_l10_p2_g10_r12_s312_h,120,04 RL rule selection,1.0296212075878164
+toyfab_l10_p2_g10_r12_s312_h,120,"05 GNN, imitation",1.134761534318712
+toyfab_l10_p2_g10_r12_s312_h,120,"05 GNN, imitation + PPO",1.028125187002573
+toyfab_l10_p2_g10_r12_s313_h,120,fixed FIFO,1.0274660366213821
+toyfab_l10_p2_g10_r12_s313_h,120,fixed SPT,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed LWKR,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,"03 machine policy, imitation",1.024414254774562
+toyfab_l10_p2_g10_r12_s313_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s313_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s313_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s313_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s314_h,120,fixed FIFO,1.040720720720721
+toyfab_l10_p2_g10_r12_s314_h,120,fixed SPT,1.098138138138138
+toyfab_l10_p2_g10_r12_s314_h,120,fixed LPT,1.0123723723723725
+toyfab_l10_p2_g10_r12_s314_h,120,fixed MWKR,1.042642642642643
+toyfab_l10_p2_g10_r12_s314_h,120,fixed LWKR,1.2027627627627628
+toyfab_l10_p2_g10_r12_s314_h,120,fixed MOR,1.042642642642643
+toyfab_l10_p2_g10_r12_s314_h,120,fixed PT/TWKR,1.042642642642643
+toyfab_l10_p2_g10_r12_s314_h,120,fixed MWKR-PT,1.042642642642643
+toyfab_l10_p2_g10_r12_s314_h,120,fixed PT+WINQ,1.0550150150150153
+toyfab_l10_p2_g10_r12_s314_h,120,fixed 2PT+WINQ+NPT,1.0550150150150153
+toyfab_l10_p2_g10_r12_s314_h,120,"03 machine policy, imitation",1.0444444444444447
+toyfab_l10_p2_g10_r12_s314_h,120,"03 machine policy, PPO only",1.042642642642643
+toyfab_l10_p2_g10_r12_s314_h,120,04 RL rule selection,1.0180180180180185
+toyfab_l10_p2_g10_r12_s314_h,120,"05 GNN, imitation",1.0099699699699702
+toyfab_l10_p2_g10_r12_s314_h,120,"05 GNN, imitation + PPO",0.9995195195195198
+toyfab_l10_p2_g10_r12_s315_h,120,fixed FIFO,1.0000000000000002
+toyfab_l10_p2_g10_r12_s315_h,120,fixed SPT,1.0000000000000002
+toyfab_l10_p2_g10_r12_s315_h,120,fixed LPT,1.246924607202306
+toyfab_l10_p2_g10_r12_s315_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s315_h,120,fixed LWKR,1.0075108602979987
+toyfab_l10_p2_g10_r12_s315_h,120,fixed MOR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s315_h,120,fixed PT/TWKR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s315_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s315_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s315_h,120,fixed 2PT+WINQ+NPT,1.0075108602979987
+toyfab_l10_p2_g10_r12_s315_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s315_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s315_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s315_h,120,"05 GNN, imitation",1.0000000000000002
+toyfab_l10_p2_g10_r12_s315_h,120,"05 GNN, imitation + PPO",1.0000000000000002
+toyfab_l10_p2_g10_r12_s316_h,120,fixed FIFO,1.1817096822318365
+toyfab_l10_p2_g10_r12_s316_h,120,fixed SPT,1.196964045949575
+toyfab_l10_p2_g10_r12_s316_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s316_h,120,fixed MWKR,1.2073698344025066
+toyfab_l10_p2_g10_r12_s316_h,120,fixed LWKR,1.1950246158436524
+toyfab_l10_p2_g10_r12_s316_h,120,fixed MOR,1.2073698344025066
+toyfab_l10_p2_g10_r12_s316_h,120,fixed PT/TWKR,1.2035655676562735
+toyfab_l10_p2_g10_r12_s316_h,120,fixed MWKR-PT,1.2073698344025066
+toyfab_l10_p2_g10_r12_s316_h,120,fixed PT+WINQ,1.116291212889751
+toyfab_l10_p2_g10_r12_s316_h,120,fixed 2PT+WINQ+NPT,1.0687005818290318
+toyfab_l10_p2_g10_r12_s316_h,120,"03 machine policy, imitation",1.2073698344025066
+toyfab_l10_p2_g10_r12_s316_h,120,"03 machine policy, PPO only",1.2073698344025066
+toyfab_l10_p2_g10_r12_s316_h,120,04 RL rule selection,1.0320378934805314
+toyfab_l10_p2_g10_r12_s316_h,120,"05 GNN, imitation",1.2073698344025066
+toyfab_l10_p2_g10_r12_s316_h,120,"05 GNN, imitation + PPO",1.0716097269879161
+toyfab_l10_p2_g10_r12_s317_h,120,fixed FIFO,1.0060525949631278
+toyfab_l10_p2_g10_r12_s317_h,120,fixed SPT,1.0733268401280087
+toyfab_l10_p2_g10_r12_s317_h,120,fixed LPT,1.00681786559065
+toyfab_l10_p2_g10_r12_s317_h,120,fixed MWKR,1.0087658271879782
+toyfab_l10_p2_g10_r12_s317_h,120,fixed LWKR,1.0475859190204535
+toyfab_l10_p2_g10_r12_s317_h,120,fixed MOR,1.00681786559065
+toyfab_l10_p2_g10_r12_s317_h,120,fixed PT/TWKR,1.0087658271879782
+toyfab_l10_p2_g10_r12_s317_h,120,fixed MWKR-PT,1.0087658271879782
+toyfab_l10_p2_g10_r12_s317_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s317_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s317_h,120,"03 machine policy, imitation",1.006678725476555
+toyfab_l10_p2_g10_r12_s317_h,120,"03 machine policy, PPO only",1.0087658271879782
+toyfab_l10_p2_g10_r12_s317_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s317_h,120,"05 GNN, imitation",1.00681786559065
+toyfab_l10_p2_g10_r12_s317_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s318_h,120,fixed FIFO,1.0092545852263166
+toyfab_l10_p2_g10_r12_s318_h,120,fixed SPT,1.017387402546413
+toyfab_l10_p2_g10_r12_s318_h,120,fixed LPT,1.0429076224129228
+toyfab_l10_p2_g10_r12_s318_h,120,fixed MWKR,1.0179482864995233
+toyfab_l10_p2_g10_r12_s318_h,120,fixed LWKR,1.0220427393572271
+toyfab_l10_p2_g10_r12_s318_h,120,fixed MOR,1.0057210163217232
+toyfab_l10_p2_g10_r12_s318_h,120,fixed PT/TWKR,1.0080206405294745
+toyfab_l10_p2_g10_r12_s318_h,120,fixed MWKR-PT,1.0179482864995233
+toyfab_l10_p2_g10_r12_s318_h,120,fixed PT+WINQ,1.0284929048179932
+toyfab_l10_p2_g10_r12_s318_h,120,fixed 2PT+WINQ+NPT,1.0263054574008637
+toyfab_l10_p2_g10_r12_s318_h,120,"03 machine policy, imitation",1.0160973694542599
+toyfab_l10_p2_g10_r12_s318_h,120,"03 machine policy, PPO only",1.0179482864995233
+toyfab_l10_p2_g10_r12_s318_h,120,04 RL rule selection,1.0014582982780862
+toyfab_l10_p2_g10_r12_s318_h,120,"05 GNN, imitation",1.07162488081216
+toyfab_l10_p2_g10_r12_s318_h,120,"05 GNN, imitation + PPO",1.005664927926412
+toyfab_l10_p2_g10_r12_s319_h,120,fixed FIFO,1.0279695395345527
+toyfab_l10_p2_g10_r12_s319_h,120,fixed SPT,1.1974236709131023
+toyfab_l10_p2_g10_r12_s319_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s319_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s319_h,120,fixed LWKR,1.1974236709131023
+toyfab_l10_p2_g10_r12_s319_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s319_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s319_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s319_h,120,fixed PT+WINQ,1.0901715180414207
+toyfab_l10_p2_g10_r12_s319_h,120,fixed 2PT+WINQ+NPT,1.0385737669916733
+toyfab_l10_p2_g10_r12_s319_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s319_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s319_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s319_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s319_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed FIFO,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed SPT,1.0776050366182708
+toyfab_l10_p2_g10_r12_s320_h,120,fixed LPT,1.2908261595785688
+toyfab_l10_p2_g10_r12_s320_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed LWKR,1.253886676088912
+toyfab_l10_p2_g10_r12_s320_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s320_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s320_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s320_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s320_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s321_h,120,fixed FIFO,1.0217957059206244
+toyfab_l10_p2_g10_r12_s321_h,120,fixed SPT,1.0219258295380609
+toyfab_l10_p2_g10_r12_s321_h,120,fixed LPT,1.137540663630449
+toyfab_l10_p2_g10_r12_s321_h,120,fixed MWKR,1.0364996746909563
+toyfab_l10_p2_g10_r12_s321_h,120,fixed LWKR,1.1268705270006507
+toyfab_l10_p2_g10_r12_s321_h,120,fixed MOR,1.0909564085881591
+toyfab_l10_p2_g10_r12_s321_h,120,fixed PT/TWKR,1.0909564085881591
+toyfab_l10_p2_g10_r12_s321_h,120,fixed MWKR-PT,1.0364996746909563
+toyfab_l10_p2_g10_r12_s321_h,120,fixed PT+WINQ,1.0219258295380609
+toyfab_l10_p2_g10_r12_s321_h,120,fixed 2PT+WINQ+NPT,1.0151594014313599
+toyfab_l10_p2_g10_r12_s321_h,120,"03 machine policy, imitation",1.0405335068314903
+toyfab_l10_p2_g10_r12_s321_h,120,"03 machine policy, PPO only",1.0364996746909563
+toyfab_l10_p2_g10_r12_s321_h,120,04 RL rule selection,1.022511385816526
+toyfab_l10_p2_g10_r12_s321_h,120,"05 GNN, imitation",1.0375406636304492
+toyfab_l10_p2_g10_r12_s321_h,120,"05 GNN, imitation + PPO",1.0395575797007157
+toyfab_l10_p2_g10_r12_s322_h,120,fixed FIFO,1.2105459365421258
+toyfab_l10_p2_g10_r12_s322_h,120,fixed SPT,1.219617264518267
+toyfab_l10_p2_g10_r12_s322_h,120,fixed LPT,1.2655123850550902
+toyfab_l10_p2_g10_r12_s322_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s322_h,120,fixed LWKR,1.219617264518267
+toyfab_l10_p2_g10_r12_s322_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s322_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s322_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s322_h,120,fixed PT+WINQ,1.1755446938944576
+toyfab_l10_p2_g10_r12_s322_h,120,fixed 2PT+WINQ+NPT,1.219617264518267
+toyfab_l10_p2_g10_r12_s322_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s322_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s322_h,120,04 RL rule selection,0.960939441636981
+toyfab_l10_p2_g10_r12_s322_h,120,"05 GNN, imitation",0.9971004887747494
+toyfab_l10_p2_g10_r12_s322_h,120,"05 GNN, imitation + PPO",1.0038936293596223
+toyfab_l10_p2_g10_r12_s323_h,120,fixed FIFO,1.0142726996659583
+toyfab_l10_p2_g10_r12_s323_h,120,fixed SPT,1.0142726996659581
+toyfab_l10_p2_g10_r12_s323_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s323_h,120,fixed MWKR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,fixed LWKR,1.0193845530924182
+toyfab_l10_p2_g10_r12_s323_h,120,fixed MOR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,fixed PT/TWKR,1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,fixed MWKR-PT,1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,fixed PT+WINQ,1.0142726996659581
+toyfab_l10_p2_g10_r12_s323_h,120,fixed 2PT+WINQ+NPT,1.0142726996659581
+toyfab_l10_p2_g10_r12_s323_h,120,"03 machine policy, imitation",1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,"03 machine policy, PPO only",1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,04 RL rule selection,1.0000000000000002
+toyfab_l10_p2_g10_r12_s323_h,120,"05 GNN, imitation",1.0142726996659583
+toyfab_l10_p2_g10_r12_s323_h,120,"05 GNN, imitation + PPO",1.0142726996659583
+toyfab_l10_p2_g10_r12_s324_h,120,fixed FIFO,1.0849595899862015
+toyfab_l10_p2_g10_r12_s324_h,120,fixed SPT,1.1638083973979894
+toyfab_l10_p2_g10_r12_s324_h,120,fixed LPT,1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,fixed MWKR,1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,fixed LWKR,1.1407451212300412
+toyfab_l10_p2_g10_r12_s324_h,120,fixed MOR,1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,fixed PT/TWKR,1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,fixed MWKR-PT,1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s324_h,120,fixed 2PT+WINQ+NPT,1.1638083973979894
+toyfab_l10_p2_g10_r12_s324_h,120,"03 machine policy, imitation",1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,"03 machine policy, PPO only",1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,04 RL rule selection,1.0073427951902225
+toyfab_l10_p2_g10_r12_s324_h,120,"05 GNN, imitation",1.0164596885472104
+toyfab_l10_p2_g10_r12_s324_h,120,"05 GNN, imitation + PPO",1.0164596885472104
+toyfab_l10_p2_g10_r12_s325_h,120,fixed FIFO,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,fixed SPT,1.026785337663981
+toyfab_l10_p2_g10_r12_s325_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,fixed LWKR,1.026785337663981
+toyfab_l10_p2_g10_r12_s325_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,fixed PT+WINQ,1.0185599190112626
+toyfab_l10_p2_g10_r12_s325_h,120,fixed 2PT+WINQ+NPT,1.0615851858100982
+toyfab_l10_p2_g10_r12_s325_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s325_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s325_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s325_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s325_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s326_h,120,fixed FIFO,1.194803532573915
+toyfab_l10_p2_g10_r12_s326_h,120,fixed SPT,1.143478817355689
+toyfab_l10_p2_g10_r12_s326_h,120,fixed LPT,1.1255599641622935
+toyfab_l10_p2_g10_r12_s326_h,120,fixed MWKR,1.0547164981441186
+toyfab_l10_p2_g10_r12_s326_h,120,fixed LWKR,1.0748112120824267
+toyfab_l10_p2_g10_r12_s326_h,120,fixed MOR,1.0547164981441186
+toyfab_l10_p2_g10_r12_s326_h,120,fixed PT/TWKR,1.0547164981441186
+toyfab_l10_p2_g10_r12_s326_h,120,fixed MWKR-PT,1.0547164981441186
+toyfab_l10_p2_g10_r12_s326_h,120,fixed PT+WINQ,1.143478817355689
+toyfab_l10_p2_g10_r12_s326_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s326_h,120,"03 machine policy, imitation",1.0547164981441186
+toyfab_l10_p2_g10_r12_s326_h,120,"03 machine policy, PPO only",1.0547164981441186
+toyfab_l10_p2_g10_r12_s326_h,120,04 RL rule selection,0.9845769870728273
+toyfab_l10_p2_g10_r12_s326_h,120,"05 GNN, imitation",1.0460770510687316
+toyfab_l10_p2_g10_r12_s326_h,120,"05 GNN, imitation + PPO",1.0460770510687316
+toyfab_l10_p2_g10_r12_s327_h,120,fixed FIFO,1.0146127618119822
+toyfab_l10_p2_g10_r12_s327_h,120,fixed SPT,1.0146127618119822
+toyfab_l10_p2_g10_r12_s327_h,120,fixed LPT,1.0000000000000002
+toyfab_l10_p2_g10_r12_s327_h,120,fixed MWKR,1.0
+toyfab_l10_p2_g10_r12_s327_h,120,fixed LWKR,1.0670415799495194
+toyfab_l10_p2_g10_r12_s327_h,120,fixed MOR,1.0
+toyfab_l10_p2_g10_r12_s327_h,120,fixed PT/TWKR,1.0
+toyfab_l10_p2_g10_r12_s327_h,120,fixed MWKR-PT,1.0
+toyfab_l10_p2_g10_r12_s327_h,120,fixed PT+WINQ,1.0146127618119825
+toyfab_l10_p2_g10_r12_s327_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s327_h,120,"03 machine policy, imitation",1.0
+toyfab_l10_p2_g10_r12_s327_h,120,"03 machine policy, PPO only",1.0
+toyfab_l10_p2_g10_r12_s327_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s327_h,120,"05 GNN, imitation",1.0
+toyfab_l10_p2_g10_r12_s327_h,120,"05 GNN, imitation + PPO",1.0
+toyfab_l10_p2_g10_r12_s328_h,120,fixed FIFO,1.0152374202693124
+toyfab_l10_p2_g10_r12_s328_h,120,fixed SPT,1.0412827781715093
+toyfab_l10_p2_g10_r12_s328_h,120,fixed LPT,1.0
+toyfab_l10_p2_g10_r12_s328_h,120,fixed MWKR,1.0412827781715095
+toyfab_l10_p2_g10_r12_s328_h,120,fixed LWKR,1.0300318922749823
+toyfab_l10_p2_g10_r12_s328_h,120,fixed MOR,1.0412827781715095
+toyfab_l10_p2_g10_r12_s328_h,120,fixed PT/TWKR,1.0412827781715095
+toyfab_l10_p2_g10_r12_s328_h,120,fixed MWKR-PT,1.0412827781715095
+toyfab_l10_p2_g10_r12_s328_h,120,fixed PT+WINQ,1.0
+toyfab_l10_p2_g10_r12_s328_h,120,fixed 2PT+WINQ+NPT,1.0
+toyfab_l10_p2_g10_r12_s328_h,120,"03 machine policy, imitation",1.0412827781715095
+toyfab_l10_p2_g10_r12_s328_h,120,"03 machine policy, PPO only",1.0412827781715095
+toyfab_l10_p2_g10_r12_s328_h,120,04 RL rule selection,1.0
+toyfab_l10_p2_g10_r12_s328_h,120,"05 GNN, imitation",1.0412827781715093
+toyfab_l10_p2_g10_r12_s328_h,120,"05 GNN, imitation + PPO",1.0412827781715093
+toyfab_l10_p2_g10_r12_s329_h,120,fixed FIFO,1.0130693830482416
+toyfab_l10_p2_g10_r12_s329_h,120,fixed SPT,1.0000960984047667
+toyfab_l10_p2_g10_r12_s329_h,120,fixed LPT,1.0453584470497788
+toyfab_l10_p2_g10_r12_s329_h,120,fixed MWKR,1.0729386892177586
+toyfab_l10_p2_g10_r12_s329_h,120,fixed LWKR,1.011531808571978
+toyfab_l10_p2_g10_r12_s329_h,120,fixed MOR,1.061022487026715
+toyfab_l10_p2_g10_r12_s329_h,120,fixed PT/TWKR,1.0641937343840093
+toyfab_l10_p2_g10_r12_s329_h,120,fixed MWKR-PT,1.0729386892177586
+toyfab_l10_p2_g10_r12_s329_h,120,fixed PT+WINQ,1.0405535268114552
+toyfab_l10_p2_g10_r12_s329_h,120,fixed 2PT+WINQ+NPT,1.059100518931386
+toyfab_l10_p2_g10_r12_s329_h,120,"03 machine policy, imitation",1.0635210455506439
+toyfab_l10_p2_g10_r12_s329_h,120,"03 machine policy, PPO only",1.0729386892177586
+toyfab_l10_p2_g10_r12_s329_h,120,04 RL rule selection,1.0328656544301362
+toyfab_l10_p2_g10_r12_s329_h,120,"05 GNN, imitation",1.0479531039784737
+toyfab_l10_p2_g10_r12_s329_h,120,"05 GNN, imitation + PPO",1.0485296944070728
+toyfab_l20_p2_g10_r20_s300_h,400,fixed FIFO,1.0962916796509816
+toyfab_l20_p2_g10_r20_s300_h,400,fixed SPT,1.0608912433779996
+toyfab_l20_p2_g10_r20_s300_h,400,fixed LPT,1.0096603303209721
+toyfab_l20_p2_g10_r20_s300_h,400,fixed MWKR,1.2597693985665313
+toyfab_l20_p2_g10_r20_s300_h,400,fixed LWKR,1.109192894982861
+toyfab_l20_p2_g10_r20_s300_h,400,fixed MOR,1.2597693985665313
+toyfab_l20_p2_g10_r20_s300_h,400,fixed PT/TWKR,1.2597693985665313
+toyfab_l20_p2_g10_r20_s300_h,400,fixed MWKR-PT,1.2597693985665313
+toyfab_l20_p2_g10_r20_s300_h,400,fixed PT+WINQ,1.1072296665627923
+toyfab_l20_p2_g10_r20_s300_h,400,fixed 2PT+WINQ+NPT,1.200997195387971
+toyfab_l20_p2_g10_r20_s300_h,400,"03 machine policy, imitation",1.2758491741975695
+toyfab_l20_p2_g10_r20_s300_h,400,"03 machine policy, PPO only",1.249485821128077
+toyfab_l20_p2_g10_r20_s300_h,400,04 RL rule selection,1.1169834839513868
+toyfab_l20_p2_g10_r20_s300_h,400,"05 GNN, imitation",1.2704580866313493
+toyfab_l20_p2_g10_r20_s300_h,400,"05 GNN, imitation + PPO",1.187659707073855
+toyfab_l20_p2_g10_r20_s301_h,400,fixed FIFO,1.1049532386560452
+toyfab_l20_p2_g10_r20_s301_h,400,fixed SPT,1.2210536259722276
+toyfab_l20_p2_g10_r20_s301_h,400,fixed LPT,1.0375665207670752
+toyfab_l20_p2_g10_r20_s301_h,400,fixed MWKR,1.202632490474542
+toyfab_l20_p2_g10_r20_s301_h,400,fixed LWKR,1.0229240797304533
+toyfab_l20_p2_g10_r20_s301_h,400,fixed MOR,1.202632490474542
+toyfab_l20_p2_g10_r20_s301_h,400,fixed PT/TWKR,1.202632490474542
+toyfab_l20_p2_g10_r20_s301_h,400,fixed MWKR-PT,1.202632490474542
+toyfab_l20_p2_g10_r20_s301_h,400,fixed PT+WINQ,1.088799319834998
+toyfab_l20_p2_g10_r20_s301_h,400,fixed 2PT+WINQ+NPT,1.0
+toyfab_l20_p2_g10_r20_s301_h,400,"03 machine policy, imitation",1.2039550335359144
+toyfab_l20_p2_g10_r20_s301_h,400,"03 machine policy, PPO only",1.202632490474542
+toyfab_l20_p2_g10_r20_s301_h,400,04 RL rule selection,1.071574770916649
+toyfab_l20_p2_g10_r20_s301_h,400,"05 GNN, imitation",1.1111251062757825
+toyfab_l20_p2_g10_r20_s301_h,400,"05 GNN, imitation + PPO",1.0832887237459465
+toyfab_l20_p2_g10_r20_s302_h,400,fixed FIFO,1.090679018240856
+toyfab_l20_p2_g10_r20_s302_h,400,fixed SPT,1.033998662973928
+toyfab_l20_p2_g10_r20_s302_h,400,fixed LPT,1.246347053767549
+toyfab_l20_p2_g10_r20_s302_h,400,fixed MWKR,1.0736796867538918
+toyfab_l20_p2_g10_r20_s302_h,400,fixed LWKR,1.099178683984338
+toyfab_l20_p2_g10_r20_s302_h,400,fixed MOR,1.0743481997898958
+toyfab_l20_p2_g10_r20_s302_h,400,fixed PT/TWKR,1.0661827905644161
+toyfab_l20_p2_g10_r20_s302_h,400,fixed MWKR-PT,1.0736796867538918
+toyfab_l20_p2_g10_r20_s302_h,400,fixed PT+WINQ,1.1503915576353743
+toyfab_l20_p2_g10_r20_s302_h,400,fixed 2PT+WINQ+NPT,1.151871836500812
+toyfab_l20_p2_g10_r20_s302_h,400,"03 machine policy, imitation",1.072915671855601
+toyfab_l20_p2_g10_r20_s302_h,400,"03 machine policy, PPO only",1.0736796867538918
+toyfab_l20_p2_g10_r20_s302_h,400,04 RL rule selection,1.0923264253652953
+toyfab_l20_p2_g10_r20_s302_h,400,"05 GNN, imitation",1.0692866010887219
+toyfab_l20_p2_g10_r20_s302_h,400,"05 GNN, imitation + PPO",1.1485770222519347
+toyfab_l20_p2_g10_r20_s303_h,400,fixed FIFO,1.0
+toyfab_l20_p2_g10_r20_s303_h,400,fixed SPT,1.082551545718243
+toyfab_l20_p2_g10_r20_s303_h,400,fixed LPT,1.0986489664724175
+toyfab_l20_p2_g10_r20_s303_h,400,fixed MWKR,1.14417121802075
+toyfab_l20_p2_g10_r20_s303_h,400,fixed LWKR,1.2482818093919044
+toyfab_l20_p2_g10_r20_s303_h,400,fixed MOR,1.0956698983458337
+toyfab_l20_p2_g10_r20_s303_h,400,fixed PT/TWKR,1.1517495492199552
+toyfab_l20_p2_g10_r20_s303_h,400,fixed MWKR-PT,1.1543627668748537
+toyfab_l20_p2_g10_r20_s303_h,400,fixed PT+WINQ,1.0817414482452246
+toyfab_l20_p2_g10_r20_s303_h,400,fixed 2PT+WINQ+NPT,1.0389369430579873
+toyfab_l20_p2_g10_r20_s303_h,400,"03 machine policy, imitation",1.1265842632032828
+toyfab_l20_p2_g10_r20_s303_h,400,"03 machine policy, PPO only",1.1543627668748537
+toyfab_l20_p2_g10_r20_s303_h,400,04 RL rule selection,1.0451825332531948
+toyfab_l20_p2_g10_r20_s303_h,400,"05 GNN, imitation",1.0332662607468577
+toyfab_l20_p2_g10_r20_s303_h,400,"05 GNN, imitation + PPO",1.0609925000653302
+toyfab_l20_p2_g10_r20_s304_h,400,fixed FIFO,1.0064384590621303
+toyfab_l20_p2_g10_r20_s304_h,400,fixed SPT,1.1831383911006192
+toyfab_l20_p2_g10_r20_s304_h,400,fixed LPT,1.1143899560038624
+toyfab_l20_p2_g10_r20_s304_h,400,fixed MWKR,1.0428515219801835
+toyfab_l20_p2_g10_r20_s304_h,400,fixed LWKR,1.1623207067997279
+toyfab_l20_p2_g10_r20_s304_h,400,fixed MOR,1.0843438137139176
+toyfab_l20_p2_g10_r20_s304_h,400,fixed PT/TWKR,1.060950745788175
+toyfab_l20_p2_g10_r20_s304_h,400,fixed MWKR-PT,1.0428515219801835
+toyfab_l20_p2_g10_r20_s304_h,400,fixed PT+WINQ,1.0157742247022212
+toyfab_l20_p2_g10_r20_s304_h,400,fixed 2PT+WINQ+NPT,1.0116965339628716
+toyfab_l20_p2_g10_r20_s304_h,400,"03 machine policy, imitation",1.0549415173301853
+toyfab_l20_p2_g10_r20_s304_h,400,"03 machine policy, PPO only",1.0428515219801835
+toyfab_l20_p2_g10_r20_s304_h,400,04 RL rule selection,0.9884107736881641
+toyfab_l20_p2_g10_r20_s304_h,400,"05 GNN, imitation",1.0300103730729337
+toyfab_l20_p2_g10_r20_s304_h,400,"05 GNN, imitation + PPO",1.021926530028258
+toyfab_l20_p2_g10_r20_s305_h,400,fixed FIFO,1.084402474763921
+toyfab_l20_p2_g10_r20_s305_h,400,fixed SPT,1.057635949202215
+toyfab_l20_p2_g10_r20_s305_h,400,fixed LPT,1.0219798111364382
+toyfab_l20_p2_g10_r20_s305_h,400,fixed MWKR,1.0547704330836871
+toyfab_l20_p2_g10_r20_s305_h,400,fixed LWKR,1.1062194724845331
+toyfab_l20_p2_g10_r20_s305_h,400,fixed MOR,1.0781830022793888
+toyfab_l20_p2_g10_r20_s305_h,400,fixed PT/TWKR,1.0819928362097047
+toyfab_l20_p2_g10_r20_s305_h,400,fixed MWKR-PT,1.0547704330836871
+toyfab_l20_p2_g10_r20_s305_h,400,fixed PT+WINQ,1.2012699446434394
+toyfab_l20_p2_g10_r20_s305_h,400,fixed 2PT+WINQ+NPT,1.2130901986323683
+toyfab_l20_p2_g10_r20_s305_h,400,"03 machine policy, imitation",1.060338651904918
+toyfab_l20_p2_g10_r20_s305_h,400,"03 machine policy, PPO only",1.0547704330836871
+toyfab_l20_p2_g10_r20_s305_h,400,04 RL rule selection,1.0065776619993492
+toyfab_l20_p2_g10_r20_s305_h,400,"05 GNN, imitation",1.0811136437642472
+toyfab_l20_p2_g10_r20_s305_h,400,"05 GNN, imitation + PPO",1.0555845001628141
+toyfab_l20_p2_g10_r20_s306_h,400,fixed FIFO,1.137067276856137
+toyfab_l20_p2_g10_r20_s306_h,400,fixed SPT,1.0961915162861648
+toyfab_l20_p2_g10_r20_s306_h,400,fixed LPT,1.0
+toyfab_l20_p2_g10_r20_s306_h,400,fixed MWKR,1.0136772583077633
+toyfab_l20_p2_g10_r20_s306_h,400,fixed LWKR,1.0961915162861648
+toyfab_l20_p2_g10_r20_s306_h,400,fixed MOR,1.0166935358052935
+toyfab_l20_p2_g10_r20_s306_h,400,fixed PT/TWKR,1.0160001386794244
+toyfab_l20_p2_g10_r20_s306_h,400,fixed MWKR-PT,1.0136772583077633
+toyfab_l20_p2_g10_r20_s306_h,400,fixed PT+WINQ,1.100681262676166
+toyfab_l20_p2_g10_r20_s306_h,400,fixed 2PT+WINQ+NPT,1.100681262676166
+toyfab_l20_p2_g10_r20_s306_h,400,"03 machine policy, imitation",1.0148386984935938
+toyfab_l20_p2_g10_r20_s306_h,400,"03 machine policy, PPO only",1.0136772583077633
+toyfab_l20_p2_g10_r20_s306_h,400,04 RL rule selection,1.0159481338949843
+toyfab_l20_p2_g10_r20_s306_h,400,"05 GNN, imitation",1.01575744968537
+toyfab_l20_p2_g10_r20_s306_h,400,"05 GNN, imitation + PPO",1.1447466500251353
+toyfab_l20_p2_g10_r20_s307_h,400,fixed FIFO,1.041738369549366
+toyfab_l20_p2_g10_r20_s307_h,400,fixed SPT,1.0093335277818287
+toyfab_l20_p2_g10_r20_s307_h,400,fixed LPT,1.173457780370424
+toyfab_l20_p2_g10_r20_s307_h,400,fixed MWKR,1.0574595304068837
+toyfab_l20_p2_g10_r20_s307_h,400,fixed LWKR,1.22695056147003
+toyfab_l20_p2_g10_r20_s307_h,400,fixed MOR,1.126702639638326
+toyfab_l20_p2_g10_r20_s307_h,400,fixed PT/TWKR,1.0539302902143797
+toyfab_l20_p2_g10_r20_s307_h,400,fixed MWKR-PT,1.0574595304068837
+toyfab_l20_p2_g10_r20_s307_h,400,fixed PT+WINQ,1.033571532740265
+toyfab_l20_p2_g10_r20_s307_h,400,fixed 2PT+WINQ+NPT,1.015750328131836
+toyfab_l20_p2_g10_r20_s307_h,400,"03 machine policy, imitation",1.0441009187691412
+toyfab_l20_p2_g10_r20_s307_h,400,"03 machine policy, PPO only",1.0574595304068837
+toyfab_l20_p2_g10_r20_s307_h,400,04 RL rule selection,1.0931311068980605
+toyfab_l20_p2_g10_r20_s307_h,400,"05 GNN, imitation",1.0601429196441585
+toyfab_l20_p2_g10_r20_s307_h,400,"05 GNN, imitation + PPO",1.0097418696222837
+toyfab_l20_p2_g10_r20_s308_h,400,fixed FIFO,1.0026482809004156
+toyfab_l20_p2_g10_r20_s308_h,400,fixed SPT,1.0436509748413316
+toyfab_l20_p2_g10_r20_s308_h,400,fixed LPT,1.1598557143509423
+toyfab_l20_p2_g10_r20_s308_h,400,fixed MWKR,1.000228300077622
+toyfab_l20_p2_g10_r20_s308_h,400,fixed LWKR,1.1881649239760743
+toyfab_l20_p2_g10_r20_s308_h,400,fixed MOR,1.000228300077622
+toyfab_l20_p2_g10_r20_s308_h,400,fixed PT/TWKR,1.0043377014748185
+toyfab_l20_p2_g10_r20_s308_h,400,fixed MWKR-PT,1.000228300077622
+toyfab_l20_p2_g10_r20_s308_h,400,fixed PT+WINQ,1.0431030546550386
+toyfab_l20_p2_g10_r20_s308_h,400,fixed 2PT+WINQ+NPT,1.003926761335099
+toyfab_l20_p2_g10_r20_s308_h,400,"03 machine policy, imitation",0.9917811972056069
+toyfab_l20_p2_g10_r20_s308_h,400,"03 machine policy, PPO only",1.000228300077622
+toyfab_l20_p2_g10_r20_s308_h,400,04 RL rule selection,0.990548376786448
+toyfab_l20_p2_g10_r20_s308_h,400,"05 GNN, imitation",1.01420026482809
+toyfab_l20_p2_g10_r20_s308_h,400,"05 GNN, imitation + PPO",1.0026026208848913
+toyfab_l20_p2_g10_r20_s309_h,400,fixed FIFO,1.004826053086584
+toyfab_l20_p2_g10_r20_s309_h,400,fixed SPT,1.0736638103019136
+toyfab_l20_p2_g10_r20_s309_h,400,fixed LPT,1.02950732458057
+toyfab_l20_p2_g10_r20_s309_h,400,fixed MWKR,1.0877999657996236
+toyfab_l20_p2_g10_r20_s309_h,400,fixed LWKR,1.0577606353669886
+toyfab_l20_p2_g10_r20_s309_h,400,fixed MOR,1.0877999657996236
+toyfab_l20_p2_g10_r20_s309_h,400,fixed PT/TWKR,1.0
+toyfab_l20_p2_g10_r20_s309_h,400,fixed MWKR-PT,1.0877999657996236
+toyfab_l20_p2_g10_r20_s309_h,400,fixed PT+WINQ,1.047785525640782
+toyfab_l20_p2_g10_r20_s309_h,400,fixed 2PT+WINQ+NPT,1.0248522733750067
+toyfab_l20_p2_g10_r20_s309_h,400,"03 machine policy, imitation",1.0877999657996236
+toyfab_l20_p2_g10_r20_s309_h,400,"03 machine policy, PPO only",1.0877999657996236
+toyfab_l20_p2_g10_r20_s309_h,400,04 RL rule selection,1.0
+toyfab_l20_p2_g10_r20_s309_h,400,"05 GNN, imitation",1.0
+toyfab_l20_p2_g10_r20_s309_h,400,"05 GNN, imitation + PPO",1.0

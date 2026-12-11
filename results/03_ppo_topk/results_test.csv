@@ -1,0 +1,127 @@
+name,operations,best_known,method,makespan,vars,top1_hit,top2_hit,top3_hit,status,seconds,gap_to_best_known_pct
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,rule MWKR-PT + earliest finish,818.5000000000001,,,,,,,7.091456234462923
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,best of all 20 rules,797.3000000000001,,,,,,,4.317676305115792
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,HiGHS full MILP (start: best rule),764.3000000000001,511.0,,,,,,0.0
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,CP-SAT full,764.3000000000001,,,,,,,0.0
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,IL greedy,818.5000000000001,,0.35555555555555557,0.6222222222222222,0.8666666666666667,,,7.091456234462923
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,IL Top-1 + HiGHS (start: policy),818.5000000000001,196.0,,,,optimal,0.0,7.091456234462923
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,IL Top-1 + rule machine + HiGHS (start: best),782.3000000000001,310.0,,,,optimal,0.2,2.3550961664267955
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,IL Top-2 + HiGHS (start: policy),764.3000000000001,375.0,,,,optimal,1.4,0.0
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,IL Top-2 + rule machine + HiGHS (start: best),764.3000000000001,423.0,,,,optimal,2.4,0.0
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,PPO only greedy,818.5000000000001,,0.35555555555555557,0.6,0.8888888888888888,,,7.091456234462923
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,PPO only Top-1 + HiGHS (start: policy),818.5000000000001,196.0,,,,optimal,0.0,7.091456234462923
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,PPO only Top-1 + rule machine + HiGHS (start: best),782.3000000000001,310.0,,,,optimal,0.2,2.3550961664267955
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,PPO only Top-2 + HiGHS (start: policy),764.3000000000001,399.0,,,,optimal,1.0,0.0
+toyfab_l6_p2_g10_r8_s0_h,48,764.3000000000001,PPO only Top-2 + rule machine + HiGHS (start: best),764.3000000000001,421.0,,,,optimal,2.2,0.0
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,rule MWKR-PT + earliest finish,878.4000000000001,,,,,,,7.713059472716144
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,best of all 20 rules,837.8000000000001,,,,,,,2.734518700183952
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,HiGHS full MILP (start: best rule),815.5,462.0,,,,,,0.0
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,CP-SAT full,815.5,,,,,,,0.0
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,IL greedy,878.4000000000001,,0.42857142857142855,0.8571428571428571,0.9761904761904762,,,7.713059472716144
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,IL Top-1 + HiGHS (start: policy),878.4000000000001,255.0,,,,optimal,0.2,7.713059472716144
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,IL Top-1 + rule machine + HiGHS (start: best),837.8000000000001,334.0,,,,optimal,0.6,2.734518700183952
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,IL Top-2 + HiGHS (start: policy),815.5,421.0,,,,time_limit,30.0,0.0
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,IL Top-2 + rule machine + HiGHS (start: best),815.5,423.0,,,,time_limit,30.0,0.0
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,PPO only greedy,878.4000000000001,,0.42857142857142855,0.8571428571428571,0.9761904761904762,,,7.713059472716144
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,PPO only Top-1 + HiGHS (start: policy),878.4000000000001,255.0,,,,optimal,0.2,7.713059472716144
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,PPO only Top-1 + rule machine + HiGHS (start: best),837.8000000000001,334.0,,,,optimal,0.6,2.734518700183952
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,PPO only Top-2 + HiGHS (start: policy),815.5,421.0,,,,time_limit,30.0,0.0
+toyfab_l6_p2_g10_r8_s1_h,48,815.5,PPO only Top-2 + rule machine + HiGHS (start: best),815.5,423.0,,,,time_limit,30.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,rule MWKR-PT + earliest finish,1335.0000000000002,,,,,,,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,best of all 20 rules,1335.0000000000002,,,,,,,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,HiGHS full MILP (start: best rule),1335.0000000000002,409.0,,,,,,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,CP-SAT full,1335.0000000000002,,,,,,,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,IL greedy,1335.0000000000002,,0.75,0.9583333333333334,1.0,,,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,IL Top-1 + HiGHS (start: policy),1335.0000000000002,289.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,IL Top-1 + rule machine + HiGHS (start: best),1335.0000000000002,315.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,IL Top-2 + HiGHS (start: policy),1335.0000000000002,391.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,IL Top-2 + rule machine + HiGHS (start: best),1335.0000000000002,392.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,PPO only greedy,1335.0000000000002,,0.75,1.0,1.0,,,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,PPO only Top-1 + HiGHS (start: policy),1335.0000000000002,273.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,PPO only Top-1 + rule machine + HiGHS (start: best),1335.0000000000002,311.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,PPO only Top-2 + HiGHS (start: policy),1335.0000000000002,391.0,,,,optimal,0.0,0.0
+toyfab_l6_p2_g10_r8_s2_h,48,1335.0000000000002,PPO only Top-2 + rule machine + HiGHS (start: best),1335.0000000000002,391.0,,,,optimal,0.0,0.0
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,rule MWKR-PT + earliest finish,1245.3000000000002,,,,,,,5.275171189449646
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,best of all 20 rules,1245.3000000000002,,,,,,,5.275171189449646
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,HiGHS full MILP (start: best rule),1245.3000000000002,2386.0,,,,,,5.275171189449646
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,CP-SAT full,1182.9000000000003,,,,,,,0.0
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,IL greedy,1298.5,,0.43478260869565216,0.7913043478260869,0.9391304347826087,,,9.772592780454792
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,IL Top-1 + HiGHS (start: policy),1251.8999999999999,935.0,,,,time_limit,30.0,5.833121988333723
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,IL Top-1 + rule machine + HiGHS (start: best),1232.2000000000003,949.0,,,,optimal,7.8,4.167723391664557
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,IL Top-2 + HiGHS (start: policy),1298.5,2050.0,,,,time_limit,30.0,9.772592780454792
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,IL Top-2 + rule machine + HiGHS (start: best),1245.3000000000002,2050.0,,,,time_limit,30.0,5.275171189449646
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,PPO only greedy,1245.3000000000002,,0.45217391304347826,0.7739130434782608,0.9478260869565217,,,5.275171189449646
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,PPO only Top-1 + HiGHS (start: policy),1232.2000000000003,891.0,,,,optimal,2.4,4.167723391664557
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,PPO only Top-1 + rule machine + HiGHS (start: best),1232.2000000000003,891.0,,,,optimal,2.6,4.167723391664557
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,PPO only Top-2 + HiGHS (start: policy),1231.5000000000002,2106.0,,,,time_limit,30.0,4.108546791782897
+toyfab_l10_p2_g10_r12_s0_h,120,1182.9000000000003,PPO only Top-2 + rule machine + HiGHS (start: best),1231.5000000000002,2106.0,,,,time_limit,30.0,4.108546791782897
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,rule MWKR-PT + earliest finish,1594.9999999999998,,,,,,,12.704918032786882
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,best of all 20 rules,1481.7,,,,,,,4.698982475975133
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,HiGHS full MILP (start: best rule),1481.7,2110.0,,,,,,4.698982475975133
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,CP-SAT full,1415.1999999999998,,,,,,,0.0
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,IL greedy,1594.9999999999998,,0.65,0.9,1.0,,,12.704918032786882
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,IL Top-1 + HiGHS (start: policy),1517.5999999999995,1110.0,,,,time_limit,30.0,7.23572639909551
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,IL Top-1 + rule machine + HiGHS (start: best),1481.7,1570.0,,,,time_limit,30.0,4.698982475975133
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,IL Top-2 + HiGHS (start: policy),1480.4000000000003,1990.0,,,,time_limit,30.0,4.607122668174135
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,IL Top-2 + rule machine + HiGHS (start: best),1481.7,1996.0,,,,time_limit,30.0,4.698982475975133
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,PPO only greedy,1594.9999999999998,,0.61,0.9,0.98,,,12.704918032786882
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,PPO only Top-1 + HiGHS (start: policy),1556.2999999999993,1118.0,,,,time_limit,30.0,9.970322215941163
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,PPO only Top-1 + rule machine + HiGHS (start: best),1481.7,1592.0,,,,time_limit,30.0,4.698982475975133
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,PPO only Top-2 + HiGHS (start: policy),1474.6999999999998,2004.0,,,,time_limit,30.0,4.204352741661954
+toyfab_l10_p2_g10_r12_s1_h,120,1415.1999999999998,PPO only Top-2 + rule machine + HiGHS (start: best),1481.7,2010.0,,,,time_limit,30.0,4.698982475975133
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,rule MWKR-PT + earliest finish,3093.2,,,,,,,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,best of all 20 rules,3083.9,,,,,,,1.447416033422111
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,HiGHS full MILP (start: best rule),3083.9,2436.0,,,,,,1.447416033422111
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,CP-SAT full,3039.900000000001,,,,,,,0.0
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,IL greedy,3093.2,,0.56,0.9466666666666667,1.0,,,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,IL Top-1 + HiGHS (start: policy),3093.2,1417.0,,,,time_limit,30.0,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,IL Top-1 + rule machine + HiGHS (start: best),3083.9,2004.0,,,,time_limit,30.0,1.447416033422111
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,IL Top-2 + HiGHS (start: policy),3093.2,2396.0,,,,time_limit,30.0,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,IL Top-2 + rule machine + HiGHS (start: best),3083.9,2399.0,,,,time_limit,30.0,1.447416033422111
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,PPO only greedy,3093.2,,0.5733333333333334,0.92,1.0,,,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,PPO only Top-1 + HiGHS (start: policy),3093.2,1419.0,,,,time_limit,30.0,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,PPO only Top-1 + rule machine + HiGHS (start: best),3083.9,1989.0,,,,time_limit,30.0,1.447416033422111
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,PPO only Top-2 + HiGHS (start: policy),3093.2,2396.0,,,,time_limit,30.0,1.7533471495772446
+toyfab_l10_p2_g10_r12_s2_h,120,3039.900000000001,PPO only Top-2 + rule machine + HiGHS (start: best),3083.9,2399.0,,,,time_limit,30.0,1.447416033422111
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,rule MWKR-PT + earliest finish,3879.7999999999997,,,,,,,8.223152022315228
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,best of all 20 rules,3708.6,,,,,,,3.4476987447698892
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,HiGHS full MILP (start: best rule),3708.6,19346.0,,,,,,3.4476987447698892
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,CP-SAT full,3584.999999999999,,,,,,,0.0
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,IL greedy,3921.1999999999985,,0.5135135135135135,0.8216216216216217,0.9405405405405406,,,9.377963737796357
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,IL Top-1 + HiGHS (start: policy),3921.1999999999985,8866.0,,,,time_limit,30.1,9.377963737796357
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,IL Top-1 + rule machine + HiGHS (start: best),3708.5999999999995,14823.0,,,,time_limit,30.0,3.4476987447698892
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,IL Top-2 + HiGHS (start: policy),3921.1999999999985,18182.0,,,,time_limit,30.0,9.377963737796357
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,IL Top-2 + rule machine + HiGHS (start: best),3708.5999999999995,18616.0,,,,time_limit,30.0,3.4476987447698892
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,PPO only greedy,3879.7999999999997,,0.5297297297297298,0.8297297297297297,0.9351351351351351,,,8.223152022315228
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,PPO only Top-1 + HiGHS (start: policy),3879.7999999999997,8726.0,,,,time_limit,30.0,8.223152022315228
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,PPO only Top-1 + rule machine + HiGHS (start: best),3708.5999999999995,14431.0,,,,time_limit,30.0,3.4476987447698892
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,PPO only Top-2 + HiGHS (start: policy),3879.7999999999997,18188.0,,,,time_limit,30.0,8.223152022315228
+toyfab_l20_p2_g10_r20_s0_h,400,3584.999999999999,PPO only Top-2 + rule machine + HiGHS (start: best),3708.5999999999995,18623.0,,,,time_limit,30.1,3.4476987447698892
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,rule MWKR-PT + earliest finish,4271.499999999998,,,,,,,8.686801862548045
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,best of all 20 rules,3930.099999999998,,,,,,,0.0
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,HiGHS full MILP (start: best rule),3930.099999999998,20285.0,,,,,,0.0
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,CP-SAT full,3930.099999999998,,,,,,,0.0
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,IL greedy,4210.900000000001,,0.5454545454545454,0.8909090909090909,0.990909090909091,,,7.144856364978058
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,IL Top-1 + HiGHS (start: policy),4210.900000000001,10678.0,,,,time_limit,30.1,7.144856364978058
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,IL Top-1 + rule machine + HiGHS (start: best),3930.099999999998,16850.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,IL Top-2 + HiGHS (start: policy),4210.900000000001,19910.0,,,,time_limit,30.0,7.144856364978058
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,IL Top-2 + rule machine + HiGHS (start: best),3930.099999999998,19970.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,PPO only greedy,4271.499999999998,,0.5454545454545454,0.9030303030303031,0.9878787878787879,,,8.686801862548045
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,PPO only Top-1 + HiGHS (start: policy),4271.499999999998,10392.0,,,,time_limit,30.0,8.686801862548045
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,PPO only Top-1 + rule machine + HiGHS (start: best),3930.099999999998,16552.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,PPO only Top-2 + HiGHS (start: policy),4271.499999999998,19878.0,,,,time_limit,30.1,8.686801862548045
+toyfab_l20_p2_g10_r20_s1_h,400,3930.099999999998,PPO only Top-2 + rule machine + HiGHS (start: best),3930.099999999998,19938.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,rule MWKR-PT + earliest finish,8757.400000000003,,,,,,,2.630992980112312
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,best of all 20 rules,8532.9,,,,,,,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,HiGHS full MILP (start: best rule),8532.9,19446.0,,,,,,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,CP-SAT full,8532.9,,,,,,,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,IL greedy,8739.900000000003,,0.604,0.964,1.0,,,2.425904440459914
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,IL Top-1 + HiGHS (start: policy),8739.900000000003,12012.0,,,,time_limit,30.2,2.425904440459914
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,IL Top-1 + rule machine + HiGHS (start: best),8532.9,16559.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,IL Top-2 + HiGHS (start: policy),8739.900000000003,19306.0,,,,time_limit,30.0,2.425904440459914
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,IL Top-2 + rule machine + HiGHS (start: best),8532.9,19315.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,PPO only greedy,8757.400000000003,,0.688,0.964,1.0,,,2.630992980112312
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,PPO only Top-1 + HiGHS (start: policy),8757.400000000003,12650.0,,,,time_limit,30.0,2.630992980112312
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,PPO only Top-1 + rule machine + HiGHS (start: best),8532.9,15842.0,,,,time_limit,30.0,0.0
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,PPO only Top-2 + HiGHS (start: policy),8757.400000000003,19306.0,,,,time_limit,30.0,2.630992980112312
+toyfab_l20_p2_g10_r20_s2_h,400,8532.9,PPO only Top-2 + rule machine + HiGHS (start: best),8532.9,19315.0,,,,time_limit,30.0,0.0
