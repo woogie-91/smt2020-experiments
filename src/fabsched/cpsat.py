@@ -32,6 +32,7 @@ def solve_cpsat(
     """``candidates`` limits machines per op as in ``build_model``.
     ``constrain(model, start, end, present, ticks)`` may add constraints
     (experiment 06 uses it to fix everything outside a neighbourhood)."""
+    inst.require_plain("CP-SAT")
     def ticks(t: float) -> int:
         return int(round(t * scale))
 

@@ -1,26 +1,103 @@
 # Column map from the raw SMT2020 files to this project's normalized tables.
 #
-# SMT2020 is published as Excel/ASCII files in a MIMAC-like format.
-# The sheet and column names below are placeholders: open your downloaded
-# files, check the real names, and edit this file once. Everything after the
-# conversion step reads only the normalized CSVs, so nothing else changes.
+# Matched to the "General Data" Excel files of the SMT2020 release
+# (SMT_2020_Model_Data_-_<dataset>.xlsx): one workbook per dataset, with a
+# "Toolgroups" sheet and one "Route_Product_<n>" sheet per product.
+# Everything after the conversion step reads only the normalized CSVs.
 
 [routes]
-# One file (or sheet) per product route. Glob is relative to the raw folder.
-files = "**/route_*.csv"
-product_from = "filename"   # "filename" or "column"
-product_column = "PRODUCT"  # used only when product_from = "column"
+# Glob is relative to the raw folder.
+files = "*.xlsx"
+# Route sheets to read. This list is for Dataset 1 (HV/LM). Other datasets
+# have other route sheets:
+#   Dataset 2 (LV/HM): Route_Product_1 .. Route_Product_10
+#   Dataset 3 (HV/LM_E): Route_Product_3, Route_Product_4 (+ Route_Product_E3)
+#   Dataset 4 (LV/HM_E): Route_Product_1 .. 10 (+ Route_Product_E1 .. E3)
+sheet = ["Route_Product_3", "Route_Product_4"]
+product_from = "sheet"      # "sheet"/"filename" (product = sheet name) or "column"
+product_column = "ROUTE"    # used only when product_from = "column"
 step_column = "STEP"
 toolgroup_column = "TOOLGROUP"
-proc_time_column = "PROC_TIME"
-# How the processing time is given: "lot" (per lot), "wafer" (per wafer,
-# multiplied by wafers_per_lot) or "batch" (per batch, used as-is for now).
-proc_time_unit_column = ""  # leave empty if the unit is fixed
+proc_time_column = "MEAN"   # mean of the PROCESSINGTIME DISTRIBUTION
+# "PROCESSING UNIT" is Lot, Wafer or Batch. Wafer times are multiplied by
+# wafers_per_lot; Lot and Batch times are used as-is.
+proc_time_unit_column = "PROCESSING UNIT"
 proc_time_unit_default = "lot"
-time_scale_to_minutes = 1.0  # e.g. 60.0 if the file is in hours
-wafers_per_lot = 25
+time_scale_to_minutes = 1.0  # "PT UNITS" is "min" on every route step
+wafers_per_lot = 25          # "WAFERS PER LOT" in the Lotrelease sheet
+# Batch steps (diffusion furnaces). Sizes are in wafers and become lots
+# (min rounded up, max rounded down). Leave batch_max_column empty to treat
+# every step as a single-lot step. Batch criterion is fixed in the code:
+# same product and same step, as in the Toolgroups sheet (BATCHCRITERION).
+batch_min_column = "BATCH MINIMUM"
+batch_max_column = "BATCH MAXIMUM"
+batch_size_unit = "wafer"    # "wafer" or "lot"
+# Cascading tools: the next wafer (per-wafer steps) or lot (per-lot steps)
+# may enter after this interval. Leave empty to ignore cascading.
+cascading_interval_column = "CASCADING INTERVAL"
+cascading_unit_column = "C Units"
+# Share of lots (%) that run a step; empty = 100. Mostly metrology steps.
+# Leave empty to run every step on every lot.
+sampling_column = "PROCESSING PROBABILITY in % (Sampling)"
+
+[releases]
+# Lot release plan. Products are matched to routes by route name, because
+# route products are named after their route sheets. Only constant
+# intervals are supported (every row of Dataset 1).
+file = "*.xlsx"
+sheet = "Lotrelease"
+product_column = "ROUTE NAME"
+lot_type_column = "LOT NAME/TYPE"
+priority_column = "PRIORITY"
+distribution_column = "RELEASE DISTRIBUTION"
+interval_column = "RELEASE INTERVAL"
+interval_unit_column = "R UNITS"
+lots_per_release_column = "LOTS PER RELEASE"
+start_column = "START DATE"
+# DUE DATE - START DATE = allowed time from release to completion (whole route).
+due_column = "DUE DATE"
 
 [toolgroups]
-file = "**/toolgroups.csv"
+file = "*.xlsx"
+sheet = "Toolgroups"
 toolgroup_column = "TOOLGROUP"
-n_machines_column = "NUM_TOOLS"
+n_machines_column = "NUMBER OF TOOLS"
+
+[downtime]
+# PM and breakdowns. Times are converted with their unit columns; counter-based
+# PMs (unit Wafer) count wafers processed per machine. Breakdowns valid for an
+# area apply to every tool group of that area (area_column of the tool group sheet).
+file = "*.xlsx"
+area_column = "AREA"
+
+[downtime.pm]
+sheet = "PM"
+name_column = "PM EVENT NAME"
+valid_for_column = "PM EVENT VALID FOR TYPE"
+target_column = "TYPE NAME"
+type_column = "PM TYPE"
+every_column = "MTBeforePM"
+every_unit_column = "MTBPM UNITS"
+repair_dist_column = "TTR DISTRIBUTION"
+repair_mean_column = "MEAN"
+repair_offset_column = "OFFSET"
+repair_unit_column = "TTR UNITS"
+first_dist_column = "FIRST ONE AT DISTRIBUTION"
+first_column = "FOA"
+first_unit_column = "FOA UNITS"
+
+[downtime.breakdown]
+sheet = "Breakdown"
+name_column = "DOWN EVENT NAME"
+valid_for_column = "DOWN EVENT VALID FOR TYPE"
+target_column = "TYPE NAME"
+type_column = "DOWN TYPE"
+every_column = "MTTF"
+every_unit_column = "MTTF UNITS"
+every_dist_column = "TTF DISTRIBUTION"
+repair_dist_column = "TTR DISTRIBUTION"
+repair_mean_column = "MTTR"
+repair_unit_column = "MTTR UNITS"
+first_dist_column = "FIRST ONE AT DISTRIBUTION"
+first_column = "FOA"
+first_unit_column = "FOA UNITS"

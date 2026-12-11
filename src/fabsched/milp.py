@@ -113,6 +113,7 @@ def allowed_machines(inst: Instance, groups, candidates: dict | None = None) -> 
 def build_model(
     inst: Instance, warm_start: Schedule | None = None, candidates: dict | None = None
 ) -> Model:
+    inst.require_plain("the MILP")
     groups = group_ops(inst)
     allowed = allowed_machines(inst, groups, candidates)
     md = Model(simple_lb=makespan_lower_bound(inst))

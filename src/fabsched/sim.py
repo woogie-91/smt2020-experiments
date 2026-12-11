@@ -24,11 +24,13 @@ EPS = 1e-9
 
 class SerialSim:
     def __init__(self, inst: Instance):
+        if inst.downtime:
+            raise NotImplementedError("SerialSim does not model PM or breakdowns; use dispatch()")
         self.inst = inst
         self.jobs = inst.jobs
         self.n = len(inst.jobs)
         self.next_idx = [0] * self.n
-        self.ready = [0.0] * self.n
+        self.ready = [j.release for j in inst.jobs]
         self.free = {m: 0.0 for ms in inst.machines.values() for m in ms}
         self.machine_order = {m: i for ms in inst.machines.values() for i, m in enumerate(ms)}
         self.suffix_work = [
@@ -94,7 +96,7 @@ class SerialSim:
         end = start + self.inst.proc(op, m)
         self.assignments.append(Assignment(j, op.index, m, start, end))
         self.ready[j] = end
-        self.free[m] = end
+        self.free[m] = start + self.inst.occupy(op, m)  # earlier than end on a cascading tool
         self.next_idx[j] += 1
         self.done_ops += 1
         return end
