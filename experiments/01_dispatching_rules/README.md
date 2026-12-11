@@ -24,7 +24,7 @@
 | MWKR>SPT | MWKR, 동률이면 SPT | 사전식 결합 |
 | WEIGHTED | w1·PT − w2·WKR + w3·WINQ + w4·NPT (평균값으로 정규화) | 가중치를 `tune.py`가 격자 탐색으로 찾음 |
 
-WEIGHTED의 가중치는 결과 보고에 쓰는 인스턴스(seed 0~2)가 아닌 학습용 인스턴스(seed 100~104)에서 찾습니다.
+WEIGHTED의 가중치는 결과 보고에 쓰는 인스턴스(seed 0\~2)가 아닌 학습용 인스턴스(seed 100\~104)에서 찾습니다.
 
 ## 실행
 
@@ -67,7 +67,7 @@ SMT2020 tool group 설정(Ranking 1 = Highest Lotpriority)에 맞춰 우선순�
 
 ## PM과 고장 (SMT2020)
 
-`data/processed/<dataset>/downtime.csv`의 PM과 고장을 시뮬레이션합니다(기본값). 설비와 이벤트마다 난수열을 따로 두고 시드는 sampling 시드와 같게 둡니다. 그래서 같은 인스턴스에서는 규칙이 달라도 같은 난수를 씁니다. 결과에는 정지 횟수(`down_events`)와 0~makespan 동안 설비 시간 중 정지 비율(`down_pct`)이 들어갑니다. `--no-downtime`을 주면 정지 없이 돌립니다(결과 파일 이름에 `_nodown`).
+`data/processed/<dataset>/downtime.csv`의 PM과 고장을 시뮬레이션합니다(기본값). 설비와 이벤트마다 난수열을 따로 두고 시드는 sampling 시드와 같게 둡니다. 그래서 같은 인스턴스에서는 규칙이 달라도 같은 난수를 씁니다. 결과에는 정지 횟수(`down_events`)와 0\~makespan 동안 설비 시간 중 정지 비율(`down_pct`)이 들어갑니다. `--no-downtime`을 주면 정지 없이 돌립니다(결과 파일 이름에 `_nodown`).
 
 ## Cascading 설비 (SMT2020)
 
@@ -84,7 +84,7 @@ python experiments/01_dispatching_rules/run.py ... --no-batching --tag lots50
 
 샘플링 공정(주로 계측)은 lot마다 seed로 거칠지 정합니다. 기본은 seed 0, 1, 2로 공정 수마다 인스턴스 3개를 만듭니다(`--sampling-seeds`). 비교용으로 `--no-sampling`을 주면 모든 lot이 모든 공정을 거칩니다(결과 파일 이름에 `_nosample`). `--n-steps`는 샘플링 전 route 공정 수라서, 같은 제품이라도 lot마다 연산 수가 다를 수 있습니다.
 
-배치는 이 실험의 이벤트 시뮬레이션(`dispatch`)에만 구현되어 있습니다. 실험 02~06에서는 다음과 같습니다.
+배치는 이 실험의 이벤트 시뮬레이션(`dispatch`)에만 구현되어 있습니다. 실험 02\~06에서는 다음과 같습니다.
 
 - MILP와 CP-SAT는 배치, 투입 시각, cascading, PM·고장이 있는 인스턴스를 받으면 `NotImplementedError`로 멈춥니다. 납기와 우선순위는 무시합니다.
 - `SerialSim`은 투입 시각과 cascading은 지키지만, 배치는 lot 하나씩 처리하는 것으로 계산합니다. PM·고장이 있으면 멈춥니다.

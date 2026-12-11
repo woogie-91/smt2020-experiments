@@ -7,7 +7,7 @@
 SMT2020은 FernUniversität in Hagen의 p2schedgen 사이트에서 Excel/ASCII 파일과 `Instructions.pdf`로 배포됩니다 (MIMAC 데이터셋과 비슷한 형식).
 
 - Dataset 1: High-Volume/Low-Mix (HV/LM), 제품 2종
-- Dataset 2: Low-Volume/High-Mix (LV/HM), 제품 10종, route당 242~583 공정
+- Dataset 2: Low-Volume/High-Mix (LV/HM), 제품 10종, route당 242\~583 공정
 
 내려받은 파일을 예를 들어 `data/raw/hvlm/`, `data/raw/lvhm/`에 둡니다. 사용 조건은 배포처 안내를 따릅니다.
 
@@ -29,7 +29,7 @@ python scripts/convert_smt2020.py data/raw/hvlm data/processed/hvlm --config con
 
 `batch_min`/`batch_max`는 배치 공정(diffusion furnace)의 배치 크기를 lot 수로 나타냅니다. 원본의 `BATCH MINIMUM`/`BATCH MAXIMUM`(wafer 단위)을 lot당 wafer 수로 나눠 min은 올림, max는 내림합니다. 배치가 아닌 공정은 1/1입니다.
 
-`sample_pct`는 그 공정을 거치는 lot의 비율(%)입니다(원본 `PROCESSING PROBABILITY in % (Sampling)`, 빈칸은 100). 주로 계측 공정이며 Dataset 1에서는 926개 공정 중 149개가 10~59%입니다. 인스턴스를 만들 때 lot마다 seed로 거칠지 정하고(`build_instance(..., sampling_seed=0)`), 건너뛴 공정은 그 lot의 route에서 빠집니다.
+`sample_pct`는 그 공정을 거치는 lot의 비율(%)입니다(원본 `PROCESSING PROBABILITY in % (Sampling)`, 빈칸은 100). 주로 계측 공정이며 Dataset 1에서는 926개 공정 중 149개가 10\~59%입니다. 인스턴스를 만들 때 lot마다 seed로 거칠지 정하고(`build_instance(..., sampling_seed=0)`), 건너뛴 공정은 그 lot의 route에서 빠집니다.
 
 `cascade_proc_min`/`cascade_occupy_min`은 cascading 설비(`CASCADING INTERVAL`, Dataset 1에서 926개 공정 중 379개)에서 lot이 끝나는 시간과 설비를 점유하는 시간입니다. wafer 단위 공정은 간격 c, lot당 wafer W, wafer당 시간 t일 때 점유 W·c, 완료 (W−1)·c + t입니다. lot 단위 공정은 점유 c, 완료 t입니다. `proc_time_min`은 cascading을 무시한 값 그대로 둡니다.
 
