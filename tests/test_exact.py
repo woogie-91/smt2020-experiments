@@ -1,3 +1,5 @@
+"""정확해 솔버(HiGHS, SCIP MILP와 CP-SAT) 테스트: 최적값을 손으로 알 수 있는 작은 인스턴스로 확인."""
+
 import pytest
 
 from fabsched import RULES, dispatch, make_toyfab
@@ -7,17 +9,19 @@ from fabsched.milp import build_model, solve_highs, solve_ortools_mip
 
 
 def flow_shop() -> Instance:
-    # Two lots, A (3 min) then B (2 min), one machine each: optimum is 3 + 3 + 2 = 8.
+    """lot 2개, A(3분) 다음 B(2분), 각 설비 1대: 최적값 3 + 3 + 2 = 8."""
     jobs = [Job(j, "P", [Operation(j, 0, "A", 3.0), Operation(j, 1, "B", 2.0)]) for j in range(2)]
     return Instance("flow", jobs, {"A": ["A#0"], "B": ["B#0"]})
 
 
 def best_rule(inst):
+    """모든 규칙 중 makespan이 가장 짧은 스케줄 (솔버의 warm start용)."""
     return min((dispatch(inst, r) for r in RULES if r != "RANDOM"), key=lambda s: s.makespan)
 
 
 @pytest.mark.parametrize("solver", ["highs", "scip", "cpsat"])
 def test_known_optimum(solver):
+    """솔버마다 최적값 8을 찾고 최적임을 증명하는지."""
     inst = flow_shop()
     if solver == "cpsat":
         res = solve_cpsat(inst, None, time_limit=10)
@@ -30,6 +34,7 @@ def test_known_optimum(solver):
 
 
 def test_solvers_agree_and_never_lose_to_warm_start():
+    """세 솔버가 같은 최적값을 내고, warm start보다 나빠지지 않는지."""
     inst = make_toyfab(n_lots=5, n_products=3, route_len=6, seed=7)
     warm = best_rule(inst)
     md = build_model(inst, warm)
@@ -43,14 +48,15 @@ def test_solvers_agree_and_never_lose_to_warm_start():
 
 
 def two_speed() -> Instance:
-    # One tool group with a fast (x0.5) and a slow (x1.5) machine, 3 lots of 4 min:
-    # fast machine runs two lots (2 + 2), slow runs one (6): optimum 6.
+    """tool group 하나에 빠른 설비(x0.5)와 느린 설비(x1.5), 4분짜리 lot 3개.
+    빠른 설비가 2개(2 + 2), 느린 설비가 1개(6)를 처리: 최적값 6."""
     jobs = [Job(j, "P", [Operation(j, 0, "A", 4.0)]) for j in range(3)]
     return Instance("speed", jobs, {"A": ["A#0", "A#1"]}, speed={"A#0": 0.5, "A#1": 1.5})
 
 
 @pytest.mark.parametrize("solver", ["highs", "scip", "cpsat"])
 def test_known_optimum_with_machine_speeds(solver):
+    """설비 속도가 달라도 솔버가 최적값 6을 찾는지."""
     inst = two_speed()
     if solver == "cpsat":
         res = solve_cpsat(inst, None, time_limit=10)
@@ -62,6 +68,7 @@ def test_known_optimum_with_machine_speeds(solver):
 
 
 def test_hetero_solvers_agree_and_candidates_restrict():
+    """속도가 다른 인스턴스에서 솔버들이 일치하고, 후보 설비 제한(Top-K)이 지켜지는지."""
     inst = make_toyfab(n_lots=5, n_products=3, route_len=6, seed=7, hetero=True)
     assert inst.speed and not all(inst.identical(g) for g in inst.used_toolgroups)
     warm = best_rule(inst)
@@ -73,7 +80,7 @@ def test_hetero_solvers_agree_and_candidates_restrict():
         assert r.makespan <= warm.makespan + 1e-6
     optimal = [r.makespan for r in results if r.status == "optimal"]
     assert optimal and max(optimal) - min(optimal) < 1e-6
-    # Top-1 candidates = the warm start's machines: the reduced model keeps it feasible.
+    # Top-1 후보 = warm start가 쓴 설비만: 줄인 모델에서도 warm start가 가능한 해로 남음.
     cand = {(a.job, a.op_index): [a.machine] for a in warm.assignments}
     md1 = build_model(inst, warm, candidates=cand)
     assert md1.warm is not None and len(md1.lb) < len(md.lb)

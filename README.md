@@ -152,6 +152,7 @@ SMT2020 실데이터로 돌린 디스패칭 규칙 결과(배치, 납기, cascad
 ```
 configs/smt2020.toml        원본 SMT2020 파일의 컬럼 매핑 (한 번만 맞추면 됨)
 data/                       원본 데이터는 커밋하지 않음 (data/README.md 참고)
+docs/formulations.md        MILP, CP-SAT, 하한, LNS, 학습 손실의 수식과 설명
 scripts/convert_smt2020.py  원본 → 정규화 CSV (routes.csv, toolgroups.csv)
 src/fabsched/
   instance.py               FJSP 인스턴스 모델, makespan 하한
@@ -172,6 +173,8 @@ tests/                      pytest
 ```
 
 모든 방법은 같은 `Instance`를 입력받아 같은 `Schedule`을 내고, `Schedule.validate()`로 실행 가능성을 검사한 뒤에만 결과에 들어갑니다.
+
+MILP와 CP-SAT 정식화를 비롯한 수식은 [docs/formulations.md](docs/formulations.md)에 변수 정의, 제약별 의미와 함께 정리했습니다. 코드에도 같은 번호((M1), (C1) 등)로 한글 주석을 달아 수식과 코드 줄을 맞춰 볼 수 있습니다.
 
 ## 실행
 

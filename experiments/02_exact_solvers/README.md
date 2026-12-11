@@ -21,6 +21,8 @@ HiGHS와 SCIP에는 완전히 같은 MILP를 넣습니다 (`build_model`이 한 
 - 대칭 제거: 같은 tool group 설비는 똑같아서, 정해진 순서의 k번째 공정은 설비 0..k만 사용
 - 시작해: 실험 01 규칙 중 가장 좋은 스케줄 (WEIGHTED 제외)을 warm start/hint로 전달
 
+변수, 제약 (M1)\~(M6), CP-SAT 제약 (C1)\~(C5)의 전체 수식과 설명은 [docs/formulations.md](../../docs/formulations.md)에 있습니다.
+
 솔버 해는 설비 배정과 설비별 순서만 받아 시작 시각을 다시 계산합니다. 수치 오차를 없애고, makespan은 같거나 짧아집니다. 모든 스케줄은 `Schedule.validate()`를 통과해야 기록됩니다.
 
 ## 실행

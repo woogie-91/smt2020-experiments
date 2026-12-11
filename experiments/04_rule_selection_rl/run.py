@@ -1,10 +1,8 @@
-"""Experiment 04: reinforcement learning that picks a dispatching rule at
-every decision (PPO, trained from scratch on makespan).
+"""실험 04: 결정마다 디스패칭 규칙을 고르는 강화학습 (PPO, makespan으로 처음부터 학습).
 
-Compared on the test set with each fixed rule in the same builder, the best
-fixed rule per instance (chosen after the fact), a random rule per decision,
-the best of all 20 rules of experiments 01/03, CP-SAT (30 s) and the best
-known schedule.
+시험 세트에서 다음과 비교합니다: 같은 빌더의 고정 규칙 각각, 인스턴스마다 사후에 고른
+최선의 고정 규칙, 결정마다 무작위 규칙, 실험 01/03의 20개 규칙 중 최선,
+CP-SAT(30초), 지금까지 가장 좋은 해.
 
     python experiments/04_rule_selection_rl/run.py
 """
@@ -21,6 +19,7 @@ from pathlib import Path
 import pandas as pd
 import torch
 
+# 같은 폴더의 rulesel.py를 import하기 위해 경로 추가
 sys.path.insert(0, str(Path(__file__).parent))
 from rulesel import N_FEATURES, RULE_NAMES, rollout  # noqa: E402
 
@@ -31,7 +30,7 @@ from fabsched.report import to_markdown  # noqa: E402
 from fabsched.toyfab import BENCHMARK_SIZES  # noqa: E402
 
 OUT = ROOT / "results" / "04_rule_selection_rl"
-VAL_SEEDS = range(200, 208)
+VAL_SEEDS = range(200, 208)  # 검증용 seed (최선 가중치 선택)
 
 
 def main() -> None:
@@ -49,13 +48,16 @@ def main() -> None:
         log_lines.append(msg)
 
     train = train_set()
+    # 검증 세트와 기준값 (가장 좋은 규칙)
     val = [make(lots, steps, s) for lots, steps in BENCHMARK_SIZES[:2] for s in VAL_SEEDS]
     val_ref = {i.name: best_rule(i)[1].makespan for i in val}
 
     def evaluate(policy) -> float:
+        """검증 점수 = 평균(greedy makespan / 가장 좋은 규칙). 작을수록 좋음."""
         with torch.no_grad():
             return statistics.mean(rollout(i, policy, "greedy")[1].makespan / val_ref[i.name] for i in val)
 
+    # PPO 학습. rollout 결과 (결정, 스케줄, 횟수)를 ppo()가 받는 (결정, makespan)으로 바꿔 넘김
     torch.manual_seed(args.seed)
     net = SetScorer(N_FEATURES)
     t0 = time.perf_counter()
@@ -66,6 +68,7 @@ def main() -> None:
     torch.save(net.state_dict(), OUT / "policy.pt")
     json.dump(hist, open(OUT / "ppo_history.json", "w"), indent=1)
 
+    # 시험: 비교 대상들과 학습한 정책
     ref = pd.read_csv(BENCH / "test_reference.csv").set_index("name")
     rows, usage = [], {r: 0 for r in RULE_NAMES}
     for inst in test_set():
@@ -78,16 +81,17 @@ def main() -> None:
             fixed[rule] = s.makespan
             rows.append({**base, "method": f"fixed {rule}", "makespan": s.makespan})
         rows.append({**base, "method": "best fixed rule (after the fact)", "makespan": min(fixed.values())})
-        rnd = [rollout(inst, None, "random", seed=k)[1].makespan for k in range(10)]
+        rnd = [rollout(inst, None, "random", seed=k)[1].makespan for k in range(10)]  # 10번 평균
         rows.append({**base, "method": "random rule each decision (mean of 10)", "makespan": statistics.mean(rnd)})
         with torch.no_grad():
             _, s, counts = rollout(inst, net, "greedy")
         s.validate(inst)
         for k, v in counts.items():
-            usage[k] += v
+            usage[k] += v  # 학습한 정책이 실제로 어떤 규칙을 고르는지 집계
         rows.append({**base, "method": "RL rule selection (greedy)", "makespan": s.makespan})
         rows.append({**base, "method": "best of all 20 rules (exp 01 + 03)", "makespan": r.best_rule_makespan})
         rows.append({**base, "method": "CP-SAT 30 s", "makespan": r.cpsat_makespan})
+    # 결과 표
     df = pd.DataFrame(rows)
     df["gap_to_best_known_pct"] = 100 * (df.makespan / df.best_known - 1)
     df.to_csv(OUT / "results_test.csv", index=False)
