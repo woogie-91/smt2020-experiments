@@ -9,7 +9,7 @@
 달라져 "어느 설비를 고르느냐"가 중요해집니다 (실험 03부터 사용).
 
 SMT2020 시뮬레이션(실험 01)에서는 배치, 투입 시각, 납기, cascading 설비,
-PM·고장까지 이 모델로 표현합니다. 정확한 솔버(MILP, CP-SAT)는 그중 일부를
+PM·고장까지 이 모델로 표현합니다. 최적해 솔버(MILP, CP-SAT)는 그중 일부를
 표현하지 못하므로 ``require_plain``으로 거절합니다.
 """
 
@@ -174,7 +174,7 @@ class Instance:
         """``method``가 표현하지 못하는 요소가 있으면 예외를 냅니다.
 
         배치, 투입 시각, cascading 설비, PM·고장은 ``dispatch``(그리고 투입 시각은
-        ``SerialSim``)만 다룹니다. 정확한 솔버에 이런 인스턴스를 넣으면 틀린 "최적"을
+        ``SerialSim``)만 다룹니다. 최적해 솔버에 이런 인스턴스를 넣으면 틀린 "최적"을
         내게 되므로 처음부터 막습니다."""
         if any(op.is_batch for j in self.jobs for op in j.ops):
             raise NotImplementedError(f"{method} does not model batch operations; build with batching=False")

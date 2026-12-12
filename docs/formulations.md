@@ -33,7 +33,7 @@
 
 목적은 $C_{\max}$ 최소화입니다.
 
-실험 01에서 06의 정확해 모델(MILP, CP-SAT)은 반송시간, 셋업, 배치, 투입 시각, cascading, PM·고장이 없는 "순수한" 인스턴스만 받습니다(`Instance.require_plain`). 이 기능들은 실험 01의 이벤트 시뮬레이션(`dispatch.py`)에만 있습니다.
+실험 01에서 06의 최적해 모델(MILP, CP-SAT)은 반송시간, 셋업, 배치, 투입 시각, cascading, PM·고장이 없는 "순수한" 인스턴스만 받습니다(`Instance.require_plain`). 이 기능들은 실험 01의 이벤트 시뮬레이션(`dispatch.py`)에만 있습니다.
 
 ---
 

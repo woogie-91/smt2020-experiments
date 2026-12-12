@@ -97,7 +97,7 @@ SINGLE_RULES: dict[str, PriorityKey] = {
     "MWKR": lambda e, c: (-e.remaining_work, e.arrival, e.job),  # 남은 작업 많은 것
     "LWKR": lambda e, c: (e.remaining_work, e.arrival, e.job),  # 남은 작업 적은 것
     "MOR": lambda e, c: (-e.remaining_ops, e.arrival, e.job),  # 남은 공정 수 많은 것
-    "RANDOM": lambda e, c: (e.tiebreak, e.job),  # 무작위 (비교 기준선)
+    "RANDOM": lambda e, c: (e.tiebreak, e.job),  # 무작위 (비교용)
     # 납기 빠른 것 (납기 없는 lot은 맨 뒤, 그다음 FIFO)
     "EDD": lambda e, c: (e.due, e.arrival, e.job),
 }

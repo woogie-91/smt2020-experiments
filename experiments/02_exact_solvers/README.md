@@ -1,4 +1,4 @@
-# 02. 정확해 풀이: HiGHS, OR-Tools (SCIP, CP-SAT)
+# 02. 최적해 풀이: HiGHS, OR-Tools (SCIP, CP-SAT)
 
 디스패칭 규칙이 최적해에서 얼마나 떨어져 있는지 재고, 솔버끼리 풀이 속도를 비교합니다.
 

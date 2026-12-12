@@ -16,7 +16,7 @@
 2. ``build_instance``: 정리된 표 + lot 구성 + step 구간
    -> 모든 실험이 쓰는 FJSP ``Instance``.
 
-SMT2020 route 하나는 step이 수백 개라 정확한 MILP로 풀기에는 너무 큽니다.
+SMT2020 route 하나는 step이 수백 개라 MILP로 최적해를 구하기에는 너무 큽니다.
 step 구간(``first_step``, ``n_steps``)으로 route의 일부만 잘라 쓰면,
 인스턴스 크기를 작은 장난감 크기부터 fab 전체 크기까지 단계적으로 키울 수 있습니다.
 """

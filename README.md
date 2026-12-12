@@ -1,13 +1,13 @@
 # SMT2020 반도체 팹 스케줄링 실험
 
 공개 반도체 팹 테스트베드 **SMT2020**으로 makespan 최소화 스케줄링 방법을 단계별로 비교하는 개인 실험 저장소입니다.
-디스패칭 규칙 기준선에서 시작해 MILP(HiGHS, OR-Tools) 최적해를 구하고, 그 해를 교사 데이터로 쓰는 학습 방법(모방학습 + PPO Top-K 설비 추림, 규칙 선택 RL, GNN 정책, RL이 고르는 구간을 CP-SAT이 다시 푸는 이웃 탐색)까지 차례로 쌓아 갑니다.
+규칙기반 디스패칭에서 시작해 MILP(HiGHS, OR-Tools)로 최적해를 구하고, 그 해를 교사 데이터로 쓰는 강화학습 활용 방법(모방학습 + PPO Top-K 설비 추림, 규칙 선택 RL, GNN 정책, RL이 고르는 구간을 CP-SAT이 다시 푸는 이웃 탐색)까지 차례로 쌓아 갑니다.
 
 ## 문제 정의
 
 - **문제:** Flexible Job Shop (FJSP). 각 lot은 제품 route의 공정을 순서대로 거치고, 각 공정은 해당 tool group 안의 설비 중 하나에서 처리됩니다.
 - **목적함수:** makespan (모든 lot의 마지막 공정 종료 시각) 최소화. SMT2020 인스턴스처럼 lot에 납기가 있으면 (1) 납기 내 완료 lot 수 최대, (2) makespan 최소 순으로 봅니다.
-- **현재 단순화:** 반송시간과 셋업은 제외. 배치 공정, 투입 계획, 납기와 우선순위, cascading 설비, 샘플링, PM·고장은 실험 01의 SMT2020 이벤트 시뮬레이션에만 들어 있고, 정확해 솔버(MILP, CP-SAT)는 이런 인스턴스를 받으면 멈춥니다. toy fab에서는 실험 01\~02는 같은 tool group 안의 설비가 동일 처리시간이고, 실험 03부터는 설비별 처리속도(0.7\~1.4배)를 더해 설비 선택이 결과에 영향을 주도록 했습니다.
+- **현재 단순화:** 반송시간과 셋업은 제외. 배치 공정, 투입 계획, 납기와 우선순위, cascading 설비, 샘플링, PM·고장은 실험 01의 SMT2020 이벤트 시뮬레이션에만 들어 있고, 최적해 솔버(MILP, CP-SAT)는 이런 인스턴스를 받으면 멈춥니다. toy fab에서는 실험 01\~02는 같은 tool group 안의 설비가 동일 처리시간이고, 실험 03부터는 설비별 처리속도(0.7\~1.4배)를 더해 설비 선택이 결과에 영향을 주도록 했습니다.
 - **규모 조절:** SMT2020 route는 수백 공정이라 MILP로 바로 풀 수 없어서, route의 일부 구간(step window)과 lot 수로 인스턴스 크기를 조절합니다.
 
 ## 실험 목록
@@ -15,7 +15,7 @@
 | # | 실험 | 상태 | 내용 |
 |---|---|---|---|
 | 01 | [디스패칭 규칙](experiments/01_dispatching_rules) | 동작함 (toy fab, SMT2020) | 단일 규칙 7개, 합성 규칙 5개, 가중치를 따로 찾은 가중합 규칙 1개 비교 |
-| 02 | [정확해 솔버](experiments/02_exact_solvers) | 동작함 (toy fab) | 같은 MILP를 HiGHS와 OR-Tools(SCIP)로, 그리고 OR-Tools CP-SAT으로 풀어 규칙과의 격차와 풀이 속도 비교 |
+| 02 | [최적해 솔버](experiments/02_exact_solvers) | 동작함 (toy fab) | 같은 MILP를 HiGHS와 OR-Tools(SCIP)로, 그리고 OR-Tools CP-SAT으로 풀어 규칙과의 격차와 풀이 속도 비교 |
 | 03 | [모방학습 + PPO Top-K](experiments/03_ppo_topk) | 동작함 (속도 다른 toy fab) | 최선해로 설비 선택 모방학습 → PPO 미세조정 → 설비 Top-K만 남긴 축소 MILP를 HiGHS로 풀이 |
 | 04 | [규칙 선택 RL](experiments/04_rule_selection_rl) | 동작함 (속도 다른 toy fab) | 결정 시점마다 PPO 정책이 디스패칭 규칙 10개 중 하나를 고름 |
 | 05 | [GNN 디스패칭](experiments/05_gnn_dispatching) | 동작함 (속도 다른 toy fab) | operation 그래프 위 GNN이 (lot, 설비)를 직접 고름. 모방학습 + PPO |
@@ -48,7 +48,7 @@ toy fab 12개 인스턴스(48\~1,500 operation), 제품 2종과 5종 두 가지 
 
 여기서 하한은 단순 하한(최장 lot 작업량, tool group 부하/설비 수)이라 실제 최적 격차보다 크게 나옵니다.
 
-### 실험 02: 정확해 솔버
+### 실험 02: 최적해 솔버
 
 toy fab 작은 세 크기(48, 120, 400 operation) × seed 3개 × 제품 2종/5종 = 18개 인스턴스, 솔버마다 스레드 1개와 30초 제한.
 상세: [제품 2종](results/02_exact_solvers/results_toyfab_p2.md), [제품 5종](results/02_exact_solvers/results_toyfab_p5.md)

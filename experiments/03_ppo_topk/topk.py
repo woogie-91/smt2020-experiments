@@ -71,7 +71,7 @@ def rollout(inst, policy, mode: str, lot_rule: str, teacher: dict | None = None,
       'teacher': 교사의 설비를 쓰고 라벨로도 기록 (모방학습 데이터)
       'dagger': 정책이 greedy로 고르고, 교사의 설비를 라벨로 기록
                 (정책이 실제로 가는 상태에서 교사 답을 모음, DAgger)
-      'eft': 가장 빨리 끝나는 설비 (정책 없이 기준선)
+      'eft': 가장 빨리 끝나는 설비 (정책 없는 규칙기반 비교용)
     ``topk`` > 0이면 결정마다 정책 점수 상위 k개 설비도 돌려줍니다
     (축소 MILP의 후보 목록).
     """

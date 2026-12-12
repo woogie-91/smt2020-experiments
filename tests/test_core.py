@@ -509,7 +509,7 @@ def test_validate_rejects_lot_during_downtime():
 
 
 def test_downtime_blocks_exact_methods_and_serial_sim(tmp_path):
-    """정지가 있는 인스턴스를 정확해 솔버와 SerialSim이 거부하고, JSON 저장 때 정지 정보가 유지되는지."""
+    """정지가 있는 인스턴스를 최적해 솔버와 SerialSim이 거부하고, JSON 저장 때 정지 정보가 유지되는지."""
     from fabsched.sim import SerialSim
 
     inst = down_machine(1, 5.0, [Downtime("PM", "A", "calendar", 100, 0, 5)])

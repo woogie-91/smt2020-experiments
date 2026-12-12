@@ -1,4 +1,4 @@
-"""정확해 솔버(HiGHS, SCIP MILP와 CP-SAT) 테스트: 최적값을 손으로 알 수 있는 작은 인스턴스로 확인."""
+"""최적해 솔버(HiGHS, SCIP MILP와 CP-SAT) 테스트: 최적값을 손으로 알 수 있는 작은 인스턴스로 확인."""
 
 import pytest
 

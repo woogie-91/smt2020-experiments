@@ -1,7 +1,7 @@
-"""실험 02: 정확해 솔버 vs 디스패칭 규칙.
+"""실험 02: 최적해 솔버 vs 규칙기반 디스패칭.
 
 toy fab 인스턴스마다:
-  1. 실험 01의 모든 디스패칭 규칙을 돌려 가장 좋은 것을 정확해 솔버의 초기해(warm start)와
+  1. 실험 01의 모든 디스패칭 규칙을 돌려 가장 좋은 것을 최적해 솔버의 초기해(warm start)와
      big-M 값으로 씁니다 (big-M = 그 규칙의 makespan, 최적 makespan보다 작을 수 없음),
   2. 같은 MILP를 HiGHS와 OR-Tools(SCIP 백엔드)로 풉니다 (수식: src/fabsched/milp.py),
   3. OR-Tools의 CP-SAT 스케줄링 모델로 풉니다 (수식: src/fabsched/cpsat.py),
